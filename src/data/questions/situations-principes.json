@@ -1,0 +1,1232 @@
+[
+  {
+    "id": "spr-001",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Dans votre entreprise, une femme et un homme font exactement le même travail. La femme gagne moins que l'homme. Que dit la loi ?",
+    "choix": [
+      "L'employeur peut payer les hommes plus cher",
+      "C'est autorisé si la femme est plus jeune",
+      "À travail égal, le salaire doit être égal",
+      "C'est autorisé dans les petites entreprises"
+    ],
+    "bonne": 2,
+    "explication": "En France, l'égalité entre les femmes et les hommes s'applique aussi au salaire. Pour un même travail, l'employeur doit payer la même chose, quel que soit le sexe.",
+    "reference": "Code du travail, art. L3221-2"
+  },
+  {
+    "id": "spr-002",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Votre voisin affirme que sa femme doit lui demander la permission pour travailler. A-t-il raison ?",
+    "choix": [
+      "Oui, c'est le mari qui décide pour le couple",
+      "Oui, si le couple a des enfants",
+      "Oui, si la femme n'est pas encore française",
+      "Non, une femme peut travailler sans l'accord de son mari"
+    ],
+    "bonne": 3,
+    "explication": "Depuis 1965, une femme mariée peut travailler et ouvrir un compte bancaire sans l'autorisation de son mari. Dans le couple, la femme et l'homme ont les mêmes droits.",
+    "reference": "Loi du 13 juillet 1965 ; Code civil, art. 223"
+  },
+  {
+    "id": "spr-003",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Au travail, un collègue dit qu'un poste de chef « n'est pas fait pour une femme ». Que dit la loi ?",
+    "choix": [
+      "Les postes de chef sont réservés aux hommes",
+      "L'employeur choisit selon le sexe s'il le veut",
+      "Les femmes et les hommes ont accès aux mêmes emplois",
+      "Une femme peut être chef seulement dans le public"
+    ],
+    "bonne": 2,
+    "explication": "L'égalité femmes-hommes est un principe de la République. Choisir ou refuser quelqu'un pour un poste à cause de son sexe est une discrimination interdite.",
+    "reference": "Préambule de 1946, al. 3 ; Code du travail, art. L1132-1"
+  },
+  {
+    "id": "spr-004",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une entreprise refuse un candidat seulement parce que son nom a une consonance étrangère. Qu'en pensez-vous ?",
+    "choix": [
+      "C'est le libre choix de l'employeur",
+      "C'est permis si le poste est en contact avec des clients",
+      "C'est permis si le candidat n'est pas français",
+      "C'est une discrimination interdite et punie par la loi"
+    ],
+    "bonne": 3,
+    "explication": "Refuser un emploi à cause de l'origine ou du nom d'une personne est une discrimination. La loi la punit de peines d'amende et de prison.",
+    "reference": "Code pénal, art. 225-1 et 225-2"
+  },
+  {
+    "id": "spr-005",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un propriétaire refuse de vous louer son appartement parce que vous êtes musulman, juif ou chrétien. Que dit la loi ?",
+    "choix": [
+      "C'est une discrimination interdite, vous pouvez la signaler",
+      "Le propriétaire choisit librement selon la religion",
+      "C'est autorisé si le logement est meublé",
+      "C'est autorisé si le propriétaire vit dans l'immeuble"
+    ],
+    "bonne": 0,
+    "explication": "Refuser un logement à cause de la religion est une discrimination punie par la loi. Vous pouvez porter plainte ou contacter le Défenseur des droits.",
+    "reference": "Code pénal, art. 225-1 et 225-2"
+  },
+  {
+    "id": "spr-006",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Le soir, un videur refuse l'entrée d'une discothèque à un groupe à cause de la couleur de leur peau. Que dit la loi ?",
+    "choix": [
+      "C'est une discrimination punie par la loi",
+      "C'est permis, la discothèque est un lieu privé",
+      "C'est permis si la salle est presque pleine",
+      "C'est permis si le patron l'a demandé"
+    ],
+    "bonne": 0,
+    "explication": "Refuser l'accès à un lieu ouvert au public à cause de l'origine ou de la couleur de peau est une discrimination. Le videur et l'établissement peuvent être poursuivis.",
+    "reference": "Code pénal, art. 225-1 et 225-2"
+  },
+  {
+    "id": "spr-007",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un restaurant refuse de servir une cliente parce qu'elle est en fauteuil roulant. Que dit la loi ?",
+    "choix": [
+      "Le restaurant peut choisir ses clients comme il veut",
+      "C'est permis si le restaurant est petit",
+      "C'est permis si elle vient sans accompagnateur",
+      "C'est une discrimination liée au handicap, punie par la loi"
+    ],
+    "bonne": 3,
+    "explication": "Le handicap fait partie des critères de discrimination interdits. On ne peut pas refuser un service à quelqu'un à cause de son handicap.",
+    "reference": "Code pénal, art. 225-1 et 225-2"
+  },
+  {
+    "id": "spr-008",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Dans le bus, un homme insulte une passagère à cause de la couleur de sa peau. Que dit la loi ?",
+    "choix": [
+      "C'est une opinion protégée par la liberté d'expression",
+      "C'est puni seulement si la victime est française",
+      "C'est une injure raciste, punie par la loi",
+      "Ce n'est pas puni dans les transports"
+    ],
+    "bonne": 2,
+    "explication": "La liberté d'expression a des limites. Insulter quelqu'un à cause de son origine ou de sa couleur de peau est une injure raciste, punie par la loi.",
+    "reference": "Loi du 29 juillet 1881, art. 33"
+  },
+  {
+    "id": "spr-009",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Des inscriptions antisémites sont peintes sur le mur d'une synagogue. Que fait la République ?",
+    "choix": [
+      "Elle laisse faire, c'est la liberté d'expression",
+      "Elle protège le lieu de culte et poursuit les auteurs",
+      "Elle demande aux fidèles de nettoyer seuls",
+      "Elle ferme la synagogue pour éviter les problèmes"
+    ],
+    "bonne": 1,
+    "explication": "Les actes antisémites sont des délits. L'État protège tous les lieux de culte et poursuit les personnes qui commettent des actes racistes ou antisémites.",
+    "reference": "Code pénal, art. 132-76 ; loi du 9 décembre 1905"
+  },
+  {
+    "id": "spr-010",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un élève est insulté dans la cour de son école parce qu'il est juif. Que doit faire l'école ?",
+    "choix": [
+      "Ne rien faire, ce sont des disputes d'enfants",
+      "Demander à l'élève de changer d'école",
+      "Attendre que les parents règlent le problème",
+      "Réagir, protéger l'élève et sanctionner les auteurs"
+    ],
+    "bonne": 3,
+    "explication": "Un acte antisémite à l'école n'est jamais une simple dispute. L'école doit protéger l'élève victime, sanctionner les auteurs et, si besoin, prévenir la justice.",
+    "reference": "Code pénal, art. 132-76 ; Charte de la laïcité à l'école"
+  },
+  {
+    "id": "spr-011",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Dans la rue, deux hommes se tiennent la main. Un passant les insulte à cause de leur orientation sexuelle. Que dit la loi ?",
+    "choix": [
+      "Le passant a le droit de dire ce qu'il pense",
+      "Les insultes homophobes sont punies par la loi",
+      "C'est puni seulement s'il y a des coups",
+      "Les deux hommes n'ont pas le droit de se tenir la main"
+    ],
+    "bonne": 1,
+    "explication": "En France, chacun est libre d'aimer qui il veut. Insulter quelqu'un à cause de son orientation sexuelle est puni, comme une injure raciste.",
+    "reference": "Loi du 29 juillet 1881, art. 33"
+  },
+  {
+    "id": "spr-012",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Deux femmes vivent ensemble et veulent se marier à la mairie. Est-ce possible ?",
+    "choix": [
+      "Oui, le mariage est ouvert aux couples de même sexe",
+      "Non, le mariage est réservé à un homme et une femme",
+      "Oui, mais seulement à l'étranger",
+      "Non, elles peuvent seulement vivre ensemble"
+    ],
+    "bonne": 0,
+    "explication": "Depuis la loi du 17 mai 2013, deux personnes de même sexe peuvent se marier à la mairie, avec les mêmes droits que les autres couples.",
+    "reference": "Loi du 17 mai 2013 ; Code civil, art. 143"
+  },
+  {
+    "id": "spr-013",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un propriétaire refuse de louer son appartement à un couple de deux femmes. Que dit la loi ?",
+    "choix": [
+      "C'est permis, le propriétaire choisit ses locataires",
+      "C'est permis si le couple n'est pas marié",
+      "C'est permis dans les petites villes",
+      "C'est une discrimination interdite par la loi"
+    ],
+    "bonne": 3,
+    "explication": "L'orientation sexuelle fait partie des critères de discrimination interdits. Un propriétaire ne peut pas refuser un logement pour cette raison.",
+    "reference": "Code pénal, art. 225-1 et 225-2"
+  },
+  {
+    "id": "spr-014",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Vous voulez critiquer la politique du gouvernement sur les réseaux sociaux, sans insulter personne. En avez-vous le droit ?",
+    "choix": [
+      "Non, c'est interdit pour les étrangers",
+      "Oui, c'est la liberté d'expression",
+      "Oui, mais avec l'accord de la préfecture",
+      "Non, critiquer le gouvernement est interdit"
+    ],
+    "bonne": 1,
+    "explication": "En France, chacun peut donner son opinion, y compris pour critiquer le gouvernement. Il faut seulement respecter la loi : pas d'insulte, pas de mensonge sur une personne, pas d'appel à la haine.",
+    "reference": "DDHC, art. 11"
+  },
+  {
+    "id": "spr-015",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une manifestation déclarée a lieu dans votre ville. Vous êtes étranger et vous voulez y participer pacifiquement. Est-ce possible ?",
+    "choix": [
+      "Non, c'est réservé aux Français",
+      "Oui, mais seulement avec une carte de résident",
+      "Oui, la liberté de manifester concerne tout le monde",
+      "Non, les manifestations sont interdites en France"
+    ],
+    "bonne": 2,
+    "explication": "La liberté de réunion et de manifestation est une liberté publique. Toute personne qui vit en France peut y participer, dans le calme et le respect de la loi.",
+    "reference": "DDHC, art. 10 et 11"
+  },
+  {
+    "id": "spr-016",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une collègue a changé de religion. Un autre collègue dit que c'est interdit. A-t-il raison ?",
+    "choix": [
+      "Oui, on garde la religion de ses parents",
+      "Non, chacun est libre de changer de religion",
+      "Oui, sauf avec une autorisation religieuse",
+      "Oui, il faut le déclarer à la mairie"
+    ],
+    "bonne": 1,
+    "explication": "La laïcité protège la liberté de conscience : on peut croire, ne pas croire ou changer de religion. Personne ne peut vous l'interdire.",
+    "reference": "DDHC, art. 10 ; loi du 9 décembre 1905, art. 1"
+  },
+  {
+    "id": "spr-017",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Votre famille vous reproche de ne croire en aucune religion. Que dit la loi en France ?",
+    "choix": [
+      "Tout le monde doit avoir une religion",
+      "Il faut choisir une religion à 18 ans",
+      "Seuls les Français peuvent ne pas croire",
+      "Chacun a le droit de n'avoir aucune religion"
+    ],
+    "bonne": 3,
+    "explication": "En France, la liberté de conscience permet de croire, de ne pas croire ou de ne plus croire. C'est un choix personnel, que la loi protège.",
+    "reference": "Loi du 9 décembre 1905, art. 1"
+  },
+  {
+    "id": "spr-018",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Vous voulez aller prier dans le lieu de culte de votre choix. Que dit la République ?",
+    "choix": [
+      "Seules certaines religions sont autorisées",
+      "C'est votre droit, la République garantit le libre exercice des cultes",
+      "Il faut d'abord s'inscrire à la mairie",
+      "C'est autorisé seulement le week-end"
+    ],
+    "bonne": 1,
+    "explication": "La loi de 1905 garantit le libre exercice des cultes, dans le respect de l'ordre public. Chacun peut pratiquer sa religion librement.",
+    "reference": "Loi du 9 décembre 1905, art. 1"
+  },
+  {
+    "id": "spr-019",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une élève veut porter un foulard islamique en classe dans un collège public. Est-ce autorisé ?",
+    "choix": [
+      "Oui, c'est autorisé dans tous les établissements",
+      "Oui, si les parents signent une autorisation",
+      "Non, les signes religieux visibles sont interdits aux élèves",
+      "Non, mais seulement au lycée"
+    ],
+    "bonne": 2,
+    "explication": "Depuis la loi de 2004, les élèves des écoles, collèges et lycées publics ne peuvent pas porter de signes religieux ostensibles (grande croix, kippa, foulard…). C'est la même règle pour toutes les religions.",
+    "reference": "Loi du 15 mars 2004 ; Code de l'éducation, art. L141-5-1"
+  },
+  {
+    "id": "spr-020",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un parent demande que son enfant ne suive pas le cours de sciences au collège public, pour des raisons religieuses. Est-ce possible ?",
+    "choix": [
+      "Non, l'élève doit suivre tous les cours obligatoires",
+      "Oui, les parents choisissent les cours",
+      "Oui, si l'enfant a plus de 12 ans",
+      "Oui, s'il apporte un mot du responsable religieux"
+    ],
+    "bonne": 0,
+    "explication": "À l'école publique, aucun élève ne peut refuser un enseignement à cause de ses croyances. Les programmes sont les mêmes pour tous.",
+    "reference": "Charte de la laïcité à l'école, art. 12 et 13"
+  },
+  {
+    "id": "spr-021",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Au collège public, un professeur dit à ses élèves que sa religion est la meilleure. A-t-il le droit ?",
+    "choix": [
+      "Oui, c'est sa liberté d'expression",
+      "Non, un enseignant doit rester neutre",
+      "Oui, s'il parle aussi des autres religions",
+      "Oui, si les parents sont d'accord"
+    ],
+    "bonne": 1,
+    "explication": "Les enseignants de l'école publique sont des agents publics. Ils doivent être neutres et ne pas faire la promotion d'une religion devant les élèves.",
+    "reference": "Charte de la laïcité à l'école, art. 11"
+  },
+  {
+    "id": "spr-022",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "À la mairie, l'agent qui vous reçoit au guichet porte un signe religieux bien visible. Est-ce permis ?",
+    "choix": [
+      "Oui, chacun s'habille comme il veut au travail",
+      "Oui, si le maire est d'accord",
+      "Non, un agent public doit respecter la neutralité",
+      "Non, sauf le vendredi et le dimanche"
+    ],
+    "bonne": 2,
+    "explication": "Les agents des services publics représentent l'État ou la commune. Ils doivent être neutres et ne pas montrer leur religion pendant leur travail.",
+    "reference": "Code général de la fonction publique, art. L121-2"
+  },
+  {
+    "id": "spr-023",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Vous portez un signe religieux et vous allez à la préfecture pour une démarche. Pouvez-vous le garder ?",
+    "choix": [
+      "Non, c'est interdit dans tous les bâtiments publics",
+      "Oui, mais seulement si vous êtes français",
+      "Non, il faut l'enlever dès l'entrée",
+      "Oui, un usager du service public peut porter un signe religieux"
+    ],
+    "bonne": 3,
+    "explication": "La neutralité s'applique aux agents, pas aux usagers. Un usager peut porter un signe religieux, mais il doit respecter les règles communes : par exemple, montrer son visage pour un contrôle d'identité.",
+    "reference": "Charte de la laïcité dans les services publics"
+  },
+  {
+    "id": "spr-024",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Lors d'une cérémonie officielle, on joue La Marseillaise. Quel comportement est attendu ?",
+    "choix": [
+      "Continuer à discuter avec ses voisins",
+      "Rester assis en regardant son téléphone",
+      "Écouter avec respect, debout et en silence",
+      "Siffler pendant la musique"
+    ],
+    "bonne": 2,
+    "explication": "La Marseillaise est l'hymne national, un symbole de la République. Aucune loi n'oblige à se lever, mais l'usage est de l'écouter debout et en silence. En revanche, outrager l'hymne lors d'une cérémonie organisée par les autorités publiques est puni par la loi.",
+    "reference": "Constitution, art. 2 ; Code pénal, art. 433-5-1"
+  },
+  {
+    "id": "spr-025",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Pendant une canicule, votre voisine âgée vit seule et ne sort plus de chez elle. Quelle attitude montre la fraternité ?",
+    "choix": [
+      "Ne rien faire, ce n'est pas votre problème",
+      "Prendre de ses nouvelles et lui proposer de l'aide",
+      "Attendre que sa famille s'en occupe",
+      "Demander au propriétaire de la faire partir"
+    ],
+    "bonne": 1,
+    "explication": "La fraternité, c'est voir en l'autre un semblable et s'entraider. En cas de canicule, on peut aussi signaler les personnes isolées à la mairie.",
+    "reference": "Constitution, art. 2 (devise)"
+  },
+  {
+    "id": "spr-026",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Après une inondation dans votre ville, des habitants qui ne se connaissent pas s'organisent pour aider les familles touchées. Quelle valeur de la République montrent-ils ?",
+    "choix": [
+      "La fraternité",
+      "La laïcité",
+      "La souveraineté",
+      "La neutralité"
+    ],
+    "bonne": 0,
+    "explication": "La fraternité est le troisième mot de la devise « Liberté, égalité, fraternité ». Elle se voit dans l'entraide et la solidarité entre les personnes.",
+    "reference": "Constitution, art. 2"
+  },
+  {
+    "id": "spr-027",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Vous voulez créer une association de quartier avec vos voisins. Vous êtes étranger. Est-ce possible ?",
+    "choix": [
+      "Oui, la liberté d'association concerne aussi les étrangers",
+      "Non, il faut être français",
+      "Oui, mais avec l'accord du maire",
+      "Non, il faut vivre en France depuis dix ans"
+    ],
+    "bonne": 0,
+    "explication": "Depuis la loi de 1901, chacun peut créer une association. Depuis 1981, les étrangers ont le même droit que les Français pour créer ou diriger une association.",
+    "reference": "Loi du 1er juillet 1901"
+  },
+  {
+    "id": "spr-028",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un ami vous demande s'il a le droit de parler sa langue maternelle à la maison avec ses enfants. Que lui répondez-vous ?",
+    "choix": [
+      "Oui, c'est libre ; le français est la langue des démarches officielles",
+      "Non, il faut parler seulement français en France",
+      "Oui, mais seulement le week-end",
+      "Non, sauf avec l'accord de l'école"
+    ],
+    "bonne": 0,
+    "explication": "« La langue de la République est le français » : elle est utilisée dans les services publics et les documents officiels. À la maison, chacun parle la langue qu'il veut.",
+    "reference": "Constitution, art. 2"
+  },
+  {
+    "id": "spr-029",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un homme déjà marié veut se marier avec une deuxième femme à la mairie. Est-ce possible ?",
+    "choix": [
+      "Oui, si sa première femme est d'accord",
+      "Non, la polygamie est interdite en France",
+      "Oui, si le mariage a lieu à l'étranger",
+      "Oui, s'il a assez d'argent"
+    ],
+    "bonne": 1,
+    "explication": "En France, on ne peut pas se marier une deuxième fois tant que le premier mariage n'est pas dissous (par un divorce ou un décès). La polygamie est interdite et punie.",
+    "reference": "Code civil, art. 147 ; Code pénal, art. 433-20"
+  },
+  {
+    "id": "spr-030",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Les parents d'une jeune femme de 19 ans veulent la marier avec un homme qu'elle ne veut pas épouser. Que dit la loi ?",
+    "choix": [
+      "Le mariage est impossible sans son libre consentement",
+      "Les parents décident pour leur fille",
+      "C'est possible si la famille est d'accord",
+      "C'est possible si elle habite chez ses parents"
+    ],
+    "bonne": 0,
+    "explication": "En France, le mariage exige le consentement libre des deux futurs époux. Un mariage forcé est interdit et peut être annulé ; la victime peut demander de l'aide.",
+    "reference": "Code civil, art. 146"
+  },
+  {
+    "id": "spr-031",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une salariée annonce à son employeur qu'elle est enceinte. Il veut la licencier pour cette raison. Que dit la loi ?",
+    "choix": [
+      "C'est permis pendant la période d'essai",
+      "C'est permis si l'entreprise a moins de 50 salariés",
+      "C'est interdit : la grossesse est un motif de discrimination",
+      "C'est permis si elle n'a pas encore un an d'ancienneté"
+    ],
+    "bonne": 2,
+    "explication": "Licencier ou écarter une femme parce qu'elle est enceinte est une discrimination. Le Code du travail protège particulièrement les salariées enceintes.",
+    "reference": "Code du travail, art. L1132-1 et L1225-1"
+  },
+  {
+    "id": "spr-032",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une offre d'emploi de vendeur précise : « hommes uniquement ». Que dit la loi ?",
+    "choix": [
+      "C'est interdit, sauf rares métiers où le sexe est indispensable",
+      "C'est permis, l'employeur choisit librement",
+      "C'est permis si le salaire est élevé",
+      "C'est permis si l'offre est publiée en ligne"
+    ],
+    "bonne": 0,
+    "explication": "Une offre d'emploi ne peut pas être réservée à un sexe. Il existe de rares exceptions, quand le sexe est une condition indispensable (par exemple un rôle d'acteur ou de mannequin).",
+    "reference": "Code du travail, art. L1142-1, L1142-2 et R1142-1"
+  },
+  {
+    "id": "spr-033",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Au bureau, un collègue fait sans cesse des remarques à caractère sexuel à une collègue, qui lui a demandé d'arrêter. Comment la loi qualifie-t-elle ce comportement ?",
+    "choix": [
+      "De l'humour, autorisé entre collègues",
+      "Une faute seulement si un client se plaint",
+      "Un simple désaccord à régler entre eux",
+      "Du harcèlement sexuel, puni par la loi"
+    ],
+    "bonne": 3,
+    "explication": "Des propos ou comportements à connotation sexuelle répétés, imposés à une personne, sont du harcèlement sexuel. C'est un délit, et l'employeur doit protéger la victime.",
+    "reference": "Code pénal, art. 222-33 ; Code du travail, art. L1153-1"
+  },
+  {
+    "id": "spr-034",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Vous entendez votre voisine crier : son mari la frappe. Que devez-vous faire ?",
+    "choix": [
+      "Ne pas intervenir, c'est une affaire de couple",
+      "Attendre le lendemain pour en parler avec elle",
+      "Appeler la police au 17",
+      "Prévenir seulement le propriétaire"
+    ],
+    "bonne": 2,
+    "explication": "Les violences conjugales sont un délit, ce ne sont pas des affaires privées. En cas de danger, on appelle le 17. Le 3919 écoute et conseille les femmes victimes de violences.",
+    "reference": "Code pénal, art. 222-13"
+  },
+  {
+    "id": "spr-035",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un collègue fait chaque jour des « blagues » sur votre origine devant les autres. Que pouvez-vous faire ?",
+    "choix": [
+      "Le signaler à l'employeur, qui doit agir, ou au Défenseur des droits",
+      "Rien, car ce ne sont que des blagues",
+      "Quitter votre emploi, c'est la seule solution",
+      "Répondre par des insultes sur son origine"
+    ],
+    "bonne": 0,
+    "explication": "Des propos racistes répétés au travail peuvent être du harcèlement discriminatoire. L'employeur a l'obligation de protéger ses salariés ; le Défenseur des droits peut aussi vous aider.",
+    "reference": "Code du travail, art. L1132-1 et L4121-1"
+  },
+  {
+    "id": "spr-036",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un propriétaire refuse votre dossier de location et vous pensez que c'est à cause de votre origine. Que pouvez-vous faire ?",
+    "choix": [
+      "Saisir le Défenseur des droits ou porter plainte",
+      "Rien, le propriétaire n'a pas à se justifier",
+      "Écrire au maire pour qu'il impose la location",
+      "Attendre un an avant de pouvoir agir"
+    ],
+    "bonne": 0,
+    "explication": "Le Défenseur des droits lutte contre les discriminations ; on peut le saisir gratuitement. On peut aussi porter plainte, car la discrimination est un délit.",
+    "reference": "Loi organique du 29 mars 2011 ; Code pénal, art. 225-2"
+  },
+  {
+    "id": "spr-037",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Sur Facebook, une personne écrit que son voisin est « un voleur », sans aucune preuve. Comment la loi peut-elle qualifier ce message ?",
+    "choix": [
+      "Une opinion protégée par la liberté d'expression",
+      "Un message privé sans conséquence",
+      "Une simple critique autorisée sur Internet",
+      "Une diffamation, punie par la loi"
+    ],
+    "bonne": 3,
+    "explication": "Accuser publiquement quelqu'un d'un fait précis qui porte atteinte à son honneur, comme un vol, est une diffamation. Internet n'échappe pas à la loi.",
+    "reference": "Loi du 29 juillet 1881, art. 29 et 32"
+  },
+  {
+    "id": "spr-038",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une vidéo en ligne appelle à frapper les personnes d'une certaine religion. Que dit la loi ?",
+    "choix": [
+      "C'est permis au nom de la liberté d'expression",
+      "C'est permis si la vidéo est humoristique",
+      "C'est une provocation à la haine ou à la violence, punie par la loi",
+      "C'est puni seulement si quelqu'un est frappé"
+    ],
+    "bonne": 2,
+    "explication": "La liberté d'expression ne permet pas d'appeler à la haine ou à la violence contre des personnes à cause de leur religion ou de leur origine. On peut signaler ces contenus sur la plateforme Pharos.",
+    "reference": "Loi du 29 juillet 1881, art. 24"
+  },
+  {
+    "id": "spr-039",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un homme affirme publiquement que la Shoah n'a jamais existé. Que dit la loi ?",
+    "choix": [
+      "C'est un délit : nier ce crime contre l'humanité est puni",
+      "C'est une opinion historique autorisée",
+      "C'est interdit seulement à l'école",
+      "C'est puni seulement dans un livre"
+    ],
+    "bonne": 0,
+    "explication": "Contester publiquement l'existence de la Shoah, crime contre l'humanité, est puni depuis la loi Gayssot de 1990. C'est une forme d'antisémitisme.",
+    "reference": "Loi du 13 juillet 1990 ; loi du 29 juillet 1881, art. 24 bis"
+  },
+  {
+    "id": "spr-040",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un journal publie un dessin qui se moque d'une religion, sans viser ni insulter ses croyants. Que dit la loi ?",
+    "choix": [
+      "C'est interdit par la loi de 1905",
+      "C'est permis : le blasphème n'est pas un délit en France",
+      "Le journal doit demander l'accord des responsables religieux",
+      "C'est puni de prison"
+    ],
+    "bonne": 1,
+    "explication": "En France, on peut critiquer ou se moquer d'une religion. En revanche, insulter ou appeler à la haine contre des personnes à cause de leur religion est puni.",
+    "reference": "Loi du 29 juillet 1881 ; DDHC, art. 11"
+  },
+  {
+    "id": "spr-041",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un groupe menace un homme parce qu'il a quitté sa religion. Que dit la loi ?",
+    "choix": [
+      "C'est une affaire privée, l'État n'intervient pas",
+      "Faire pression sur quelqu'un pour sa religion est puni",
+      "C'est permis si la religion l'exige",
+      "C'est puni seulement s'il est français"
+    ],
+    "bonne": 1,
+    "explication": "La loi protège la liberté de croire ou de ne plus croire. Menacer quelqu'un pour le forcer à pratiquer ou à abandonner une religion est puni.",
+    "reference": "Loi du 9 décembre 1905, art. 31"
+  },
+  {
+    "id": "spr-042",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une étudiante porte un foulard dans une université publique. Est-ce autorisé ?",
+    "choix": [
+      "Non, c'est interdit dans toute l'éducation publique",
+      "Oui, seulement en dehors des cours",
+      "Oui, la loi de 2004 ne s'applique pas à l'université",
+      "Non, sauf avec l'accord du président de l'université"
+    ],
+    "bonne": 2,
+    "explication": "L'interdiction des signes religieux ostensibles concerne les élèves des écoles, collèges et lycées publics. Les étudiants sont des adultes : ils peuvent porter un signe religieux, dans le respect de l'ordre et du fonctionnement de l'université.",
+    "reference": "Loi du 15 mars 2004 ; Code de l'éducation, art. L811-1"
+  },
+  {
+    "id": "spr-043",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un élève de lycée public refuse d'écouter un cours d'histoire sur une religion qui n'est pas la sienne. Que dit la règle ?",
+    "choix": [
+      "Il peut sortir de la classe pendant ce cours",
+      "Il ne peut pas contester un enseignement à cause de ses convictions",
+      "Il peut demander un autre programme",
+      "Il peut refuser si ses parents écrivent un mot"
+    ],
+    "bonne": 1,
+    "explication": "La Charte de la laïcité à l'école précise qu'aucun élève ne peut invoquer une conviction religieuse ou politique pour contester une question du programme.",
+    "reference": "Charte de la laïcité à l'école, art. 12"
+  },
+  {
+    "id": "spr-044",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Des parents exigent que la cantine de l'école publique serve des repas conformes à leur religion. Que dit le droit ?",
+    "choix": [
+      "La commune doit servir des menus pour chaque religion",
+      "Les parents choisissent le menu de la cantine",
+      "La commune n'est pas obligée de proposer des menus religieux",
+      "Les élèves croyants n'ont pas le droit d'aller à la cantine"
+    ],
+    "bonne": 2,
+    "explication": "Aucune loi n'oblige une commune à servir des repas adaptés à une religion. Le Conseil d'État a jugé en 2020 que la commune n'est pas obligée de proposer un menu de remplacement, mais qu'elle peut le faire : la laïcité ne l'interdit pas. Elle doit tenir compte de l'intérêt des enfants.",
+    "reference": "Conseil d'État, 11 décembre 2020, Commune de Chalon-sur-Saône"
+  },
+  {
+    "id": "spr-045",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une infirmière d'un hôpital public veut porter un signe religieux pendant son service. Est-ce autorisé ?",
+    "choix": [
+      "Oui, l'hôpital est un lieu de soins, pas d'école",
+      "Oui, si les patients sont d'accord",
+      "Oui, si elle travaille la nuit",
+      "Non, elle est agent public et doit rester neutre"
+    ],
+    "bonne": 3,
+    "explication": "Toutes les personnes qui travaillent pour un service public, y compris à l'hôpital public, doivent respecter la neutralité religieuse pendant leur service.",
+    "reference": "Code général de la fonction publique, art. L121-2"
+  },
+  {
+    "id": "spr-046",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Aux urgences d'un hôpital public, un patient refuse d'être examiné par un médecin parce que c'est une femme. Que dit la règle ?",
+    "choix": [
+      "L'hôpital doit trouver un médecin homme",
+      "Il ne peut pas refuser un agent public à cause de son sexe",
+      "Le médecin doit appeler un responsable religieux",
+      "Il peut choisir son médecin selon ses croyances"
+    ],
+    "bonne": 1,
+    "explication": "Les usagers des services publics ne peuvent pas refuser un agent public à cause de son sexe ou de sa religion, ni exiger une adaptation du service à cause de leurs convictions. Le libre choix du médecin existe, mais à l'hôpital, et surtout aux urgences, il est limité par l'organisation du service.",
+    "reference": "Charte de la laïcité dans les services publics ; Code de la santé publique, art. L1110-8"
+  },
+  {
+    "id": "spr-047",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un patient hospitalisé dans un hôpital public souhaite recevoir la visite d'un représentant de sa religion. Est-ce possible ?",
+    "choix": [
+      "Non, la laïcité interdit toute religion à l'hôpital",
+      "Oui, les hôpitaux publics ont des aumôneries pour cela",
+      "Oui, mais seulement pour une religion chrétienne",
+      "Non, il doit sortir de l'hôpital pour pratiquer"
+    ],
+    "bonne": 1,
+    "explication": "La loi de 1905 prévoit des aumôneries dans les lieux fermés comme les hôpitaux, les prisons ou les internats. Ainsi, les personnes qui ne peuvent pas sortir peuvent pratiquer leur culte.",
+    "reference": "Loi du 9 décembre 1905, art. 2"
+  },
+  {
+    "id": "spr-048",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Dans une usine privée, le règlement intérieur interdit les vêtements longs et flottants près des machines, pour des raisons de sécurité. Un salarié veut porter une tenue religieuse ample. Que dit le droit ?",
+    "choix": [
+      "L'employeur ne peut jamais limiter une pratique religieuse",
+      "Le salarié peut ignorer le règlement intérieur",
+      "La restriction est permise car elle est justifiée par la sécurité",
+      "La règle doit s'appliquer seulement aux femmes"
+    ],
+    "bonne": 2,
+    "explication": "Dans une entreprise privée, la liberté religieuse est la règle, mais l'employeur peut la limiter si c'est justifié (sécurité, hygiène, bon fonctionnement) et proportionné au but recherché.",
+    "reference": "Code du travail, art. L1121-1 et L1321-2-1"
+  },
+  {
+    "id": "spr-049",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Dans une entreprise privée, un salarié quitte régulièrement son poste pour prier, sans prévenir, ce qui bloque le travail de son équipe. Que peut faire l'employeur ?",
+    "choix": [
+      "Rien, la liberté religieuse passe avant tout",
+      "Le licencier à cause de sa religion",
+      "Obliger toute l'équipe à faire une pause en même temps",
+      "Exiger qu'il respecte ses horaires de travail, et le sanctionner sinon"
+    ],
+    "bonne": 3,
+    "explication": "Un salarié peut avoir des convictions religieuses, mais il doit respecter ses horaires et l'organisation du travail. L'employeur peut sanctionner l'abandon de poste, pas la religion elle-même.",
+    "reference": "Code du travail, art. L1121-1"
+  },
+  {
+    "id": "spr-050",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Dans la rue, une personne porte une tenue qui cache entièrement son visage. Que dit la loi ?",
+    "choix": [
+      "C'est autorisé partout",
+      "C'est interdit seulement dans les écoles",
+      "C'est autorisé si la personne est majeure",
+      "C'est interdit dans l'espace public"
+    ],
+    "bonne": 3,
+    "explication": "Depuis la loi du 11 octobre 2010, nul ne peut porter dans l'espace public une tenue destinée à cacher son visage. C'est puni d'une amende. Il existe des exceptions (raisons de santé ou professionnelles, casque de moto, fêtes traditionnelles…).",
+    "reference": "Loi du 11 octobre 2010"
+  },
+  {
+    "id": "spr-051",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une association religieuse demande à la commune de payer le salaire de son responsable religieux. Que dit la loi de 1905 ?",
+    "choix": [
+      "La commune doit payer tous les responsables religieux",
+      "La commune paie seulement les religions les plus anciennes",
+      "La République ne salarie aucun culte",
+      "L'État paie la moitié du salaire"
+    ],
+    "bonne": 2,
+    "explication": "L'article 2 de la loi de 1905 dit que la République ne reconnaît, ne salarie ni ne subventionne aucun culte. Il existe une exception historique en Alsace et en Moselle.",
+    "reference": "Loi du 9 décembre 1905, art. 2"
+  },
+  {
+    "id": "spr-052",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un officier d'état civil refuse de célébrer le mariage d'un couple de même sexe, pour des raisons religieuses personnelles. Que dit le droit ?",
+    "choix": [
+      "Il ne peut pas refuser : il doit appliquer la loi à tous",
+      "Il peut refuser au nom de sa liberté de conscience",
+      "Il peut refuser si la commune est petite",
+      "Il peut demander au couple d'aller dans une autre commune"
+    ],
+    "bonne": 0,
+    "explication": "Le maire et ses adjoints, quand ils célèbrent un mariage, agissent au nom de la loi. En 2013, le Conseil constitutionnel a jugé qu'ils n'ont pas de « clause de conscience » : ils doivent célébrer les mariages prévus par la loi, en restant neutres.",
+    "reference": "Conseil constitutionnel, décision 2013-353 QPC"
+  },
+  {
+    "id": "spr-053",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Lors d'un mariage à la mairie, la future épouse répond « non » quand l'officier d'état civil lui demande si elle veut se marier. Que se passe-t-il ?",
+    "choix": [
+      "Le mariage ne peut pas être célébré",
+      "Le mariage est célébré si les familles insistent",
+      "Le père peut répondre à sa place",
+      "Le mariage est célébré, elle pourra divorcer plus tard"
+    ],
+    "bonne": 0,
+    "explication": "Il n'y a pas de mariage sans consentement. Chacun des futurs époux doit dire « oui » lui-même, librement, devant l'officier d'état civil.",
+    "reference": "Code civil, art. 75 et 146"
+  },
+  {
+    "id": "spr-054",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un couple souhaite se marier dans un lieu de culte, sans passer par la mairie. Que dit la loi ?",
+    "choix": [
+      "Le mariage religieux suffit pour être marié",
+      "On peut se marier à la mairie dans les dix ans",
+      "Le mariage civil à la mairie doit avoir lieu avant toute cérémonie religieuse",
+      "Le mariage religieux remplace le mariage civil"
+    ],
+    "bonne": 2,
+    "explication": "En France, seul le mariage civil, célébré à la mairie, a une valeur légale. Une cérémonie religieuse ne peut avoir lieu qu'après le mariage civil : le responsable religieux qui célèbre un mariage sans acte de mariage civil est puni par la loi.",
+    "reference": "Code civil, art. 165 ; Code pénal, art. 433-21"
+  },
+  {
+    "id": "spr-055",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Pendant une cérémonie officielle du 14 juillet, une personne déchire volontairement le drapeau tricolore en public. Que dit la loi ?",
+    "choix": [
+      "C'est permis, c'est la liberté d'expression",
+      "C'est puni seulement si le drapeau est neuf",
+      "C'est seulement interdit dans les écoles",
+      "C'est un outrage au drapeau, puni par la loi"
+    ],
+    "bonne": 3,
+    "explication": "Outrager publiquement le drapeau tricolore ou l'hymne national lors d'une manifestation organisée par les autorités publiques est un délit puni d'une amende.",
+    "reference": "Code pénal, art. 433-5-1"
+  },
+  {
+    "id": "spr-056",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Votre employeur vous menace de licenciement si vous adhérez à un syndicat. Que dit la loi ?",
+    "choix": [
+      "C'est permis dans une entreprise privée",
+      "C'est interdit : la liberté syndicale est protégée",
+      "C'est permis si vous êtes en CDD",
+      "C'est permis si vous êtes étranger"
+    ],
+    "bonne": 1,
+    "explication": "Chacun peut adhérer au syndicat de son choix. Sanctionner ou licencier un salarié pour son activité syndicale est une discrimination interdite.",
+    "reference": "Préambule de 1946, al. 6 ; Code du travail, art. L2141-5"
+  },
+  {
+    "id": "spr-057",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un ami refuse de payer ses impôts parce qu'il n'a pas d'enfants à l'école. Que lui répondez-vous ?",
+    "choix": [
+      "Il a raison, on paie seulement pour ce qu'on utilise",
+      "Les impôts sont facultatifs en France",
+      "Il peut payer seulement pour l'hôpital",
+      "Les impôts financent les services publics pour tous : c'est la solidarité"
+    ],
+    "bonne": 3,
+    "explication": "Payer ses impôts est un devoir. Ils financent l'école, l'hôpital, la police ou les routes pour toute la population : c'est une forme de solidarité nationale.",
+    "reference": "DDHC, art. 13"
+  },
+  {
+    "id": "spr-058",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Vous voulez devenir bénévole dans une association d'aide alimentaire. Vous n'êtes pas français. Est-ce possible ?",
+    "choix": [
+      "Non, il faut être de nationalité française",
+      "Oui, tout le monde peut s'engager comme bénévole",
+      "Oui, mais seulement avec une carte de résident",
+      "Non, le bénévolat est réservé aux retraités"
+    ],
+    "bonne": 1,
+    "explication": "L'engagement associatif est ouvert à tous. Être bénévole est une belle façon de vivre la fraternité et de participer à la vie locale.",
+    "reference": "Loi du 1er juillet 1901"
+  },
+  {
+    "id": "spr-059",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Vous êtes étranger et parent d'élève. On vous propose d'être candidat aux élections des représentants de parents d'élèves. Pouvez-vous l'être ?",
+    "choix": [
+      "Non, il faut être français",
+      "Oui, mais seulement pour voter, pas pour être élu",
+      "Non, il faut être citoyen européen",
+      "Oui, la nationalité n'est pas une condition pour voter ou être candidat"
+    ],
+    "bonne": 3,
+    "explication": "Les élections des représentants de parents d'élèves sont ouvertes aux parents sans condition de nationalité : ils peuvent voter et être candidats. C'est une forme d'engagement local.",
+    "reference": "Code de l'éducation (élections des représentants de parents d'élèves)"
+  },
+  {
+    "id": "spr-060",
+    "theme": "principes",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Pour une démarche en préfecture, vous devez fournir un acte de naissance écrit dans une langue étrangère. Que faut-il faire en général ?",
+    "choix": [
+      "Le faire traduire en français par un traducteur agréé",
+      "Le donner tel quel, l'agent le traduira",
+      "Le traduire soi-même avec un logiciel",
+      "Le faire signer par un ami français"
+    ],
+    "bonne": 0,
+    "explication": "Le français est la langue de la République et des démarches administratives. Les documents étrangers doivent en général être accompagnés d'une traduction faite par un traducteur agréé (expert près une cour d'appel).",
+    "reference": "Constitution, art. 2 ; CESEDA"
+  }
+]

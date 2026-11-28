@@ -1,0 +1,1581 @@
+[
+  {
+    "id": "pri-001",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "À quoi correspond la date du 14 juillet ?",
+    "choix": [
+      "À l'armistice de la Première Guerre mondiale",
+      "À la fin de la Seconde Guerre mondiale en Europe",
+      "À la fête du Travail",
+      "À la fête nationale française"
+    ],
+    "bonne": 3,
+    "explication": "Le 14 juillet est la fête nationale. Il rappelle la prise de la Bastille (14 juillet 1789) et la fête de la Fédération (14 juillet 1790). L'armistice de 1918, c'est le 11 novembre ; la victoire de 1945, le 8 mai.",
+    "reference": "Loi du 6 juillet 1880"
+  },
+  {
+    "id": "pri-002",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel est l’un des symboles de la République française ?",
+    "choix": [
+      "La fleur de lys",
+      "Marianne",
+      "La tour Eiffel",
+      "L'aigle"
+    ],
+    "bonne": 1,
+    "explication": "Marianne, une femme coiffée d'un bonnet phrygien, représente la République. La fleur de lys était le symbole des rois de France, et la tour Eiffel est un monument, pas un symbole de la République.",
+    "reference": "Symboles de la République (elysee.fr)"
+  },
+  {
+    "id": "pri-003",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Le principe d’égalité signifie que :",
+    "choix": [
+      "les citoyens ont tous le même salaire",
+      "tous les citoyens sont égaux devant la loi",
+      "les hommes ont plus de droits que les femmes",
+      "seuls les Français de naissance ont des droits"
+    ],
+    "bonne": 1,
+    "explication": "L'égalité veut dire que la loi est la même pour tous, sans distinction d'origine, de sexe ou de religion. C'est écrit à l'article 1er de la Constitution et dans la Déclaration de 1789.",
+    "reference": "Constitution, art. 1er ; DDHC, art. 1er et 6"
+  },
+  {
+    "id": "pri-004",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "« Liberté, égalité, fraternité », c’est :",
+    "choix": [
+      "le premier couplet de La Marseillaise",
+      "le nom d'un parti politique",
+      "la devise de la République française",
+      "la devise de l'Union européenne"
+    ],
+    "bonne": 2,
+    "explication": "« Liberté, égalité, fraternité » est la devise de la République, inscrite à l'article 2 de la Constitution. La devise de l'Union européenne est « Unie dans la diversité ».",
+    "reference": "Constitution, art. 2"
+  },
+  {
+    "id": "pri-005",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "A-t-on le droit d'insulter publiquement quelqu’un parce qu’il est différent (handicap, apparence physique, sexe…) ?",
+    "choix": [
+      "Oui, au nom de la liberté d'expression",
+      "Oui, si on ne cite pas son nom",
+      "Non, sauf sur les réseaux sociaux",
+      "Non, c'est interdit et puni par la loi"
+    ],
+    "bonne": 3,
+    "explication": "Insulter quelqu'un à cause de son handicap, de son sexe, de son origine ou de sa religion est une injure discriminatoire punie par la loi. La liberté d'expression a des limites, aussi sur internet.",
+    "reference": "Loi du 29 juillet 1881 sur la liberté de la presse, art. 33"
+  },
+  {
+    "id": "pri-006",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Certains métiers peuvent-ils être réservés aux hommes ?",
+    "choix": [
+      "Non, les femmes et les hommes ont accès aux mêmes métiers",
+      "Oui, les métiers du bâtiment",
+      "Oui, si l'employeur le décide",
+      "Oui, les métiers de la police et de l'armée"
+    ],
+    "bonne": 0,
+    "explication": "En France, les femmes et les hommes ont accès aux mêmes métiers : un employeur ne peut pas refuser un poste à une femme parce qu'elle est une femme. Il y a aujourd'hui des femmes policières, militaires ou maçonnes. La loi prévoit seulement de très rares exceptions, quand le sexe est indispensable pour l'emploi (par exemple un rôle d'acteur ou un mannequin).",
+    "reference": "Code du travail, art. L1142-1 et L1142-2"
+  },
+  {
+    "id": "pri-007",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "De quand date la Constitution de la Ve République ?",
+    "choix": [
+      "1789",
+      "1946",
+      "1958",
+      "1962"
+    ],
+    "bonne": 2,
+    "explication": "La Constitution de la Ve République a été adoptée par référendum et promulguée le 4 octobre 1958, à l'initiative du général de Gaulle. En 1962, elle a été modifiée pour élire le président au suffrage universel direct.",
+    "reference": "Constitution du 4 octobre 1958"
+  },
+  {
+    "id": "pri-008",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Le régime de la France est :",
+    "choix": [
+      "une monarchie constitutionnelle",
+      "un empire",
+      "une dictature militaire",
+      "une République démocratique"
+    ],
+    "bonne": 3,
+    "explication": "La France est une République : le chef de l'État est élu et le pouvoir appartient au peuple. Il n'y a plus de roi ni d'empereur depuis 1870.",
+    "reference": "Constitution, art. 1er"
+  },
+  {
+    "id": "pri-009",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Lequel de ces symboles représente officiellement la République française ?",
+    "choix": [
+      "La fleur de lys",
+      "La tour Eiffel",
+      "Le béret",
+      "Le drapeau bleu, blanc, rouge"
+    ],
+    "bonne": 3,
+    "explication": "Le drapeau tricolore bleu, blanc, rouge est l'emblème national inscrit dans la Constitution. La fleur de lys représentait la monarchie ; la tour Eiffel et le béret ne sont pas des symboles officiels.",
+    "reference": "Constitution, art. 2"
+  },
+  {
+    "id": "pri-010",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Où peut-on voir la devise de la République ?",
+    "choix": [
+      "Sur les tickets de caisse des magasins",
+      "Sur les panneaux routiers",
+      "Sur les plaques d'immatriculation",
+      "Sur le fronton des mairies et des écoles publiques"
+    ],
+    "bonne": 3,
+    "explication": "La devise « Liberté, égalité, fraternité » est inscrite sur la façade des écoles publiques (c'est obligatoire depuis 2013) et, par tradition, sur le fronton des mairies et de nombreux bâtiments publics. On la voit aussi sur les documents officiels.",
+    "reference": "Constitution, art. 2 ; Code de l'éducation, art. L111-1-1"
+  },
+  {
+    "id": "pri-011",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quels sont des symboles officiels de la République française ?",
+    "choix": [
+      "La tour Eiffel, la baguette et le béret",
+      "La fleur de lys, la couronne et le sceptre",
+      "Le Louvre, Versailles et le Mont-Saint-Michel",
+      "Le drapeau tricolore, La Marseillaise et la devise"
+    ],
+    "bonne": 3,
+    "explication": "La Constitution cite le drapeau bleu, blanc, rouge, l'hymne La Marseillaise et la devise « Liberté, égalité, fraternité ». Marianne, le 14 juillet et le coq sont aussi des symboles de la République.",
+    "reference": "Constitution, art. 2"
+  },
+  {
+    "id": "pri-012",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qu’est-ce que l’égalité ?",
+    "choix": [
+      "Tout le monde doit gagner le même salaire",
+      "Chacun peut faire ce qu'il veut sans limite",
+      "Les citoyens les plus riches ont plus de droits",
+      "Tous ont les mêmes droits et les mêmes devoirs devant la loi"
+    ],
+    "bonne": 3,
+    "explication": "L'égalité signifie que la loi est la même pour tous : mêmes droits et mêmes devoirs, quels que soient l'origine, le sexe ou la religion. Elle ne veut pas dire que tout le monde a le même salaire.",
+    "reference": "DDHC, art. 1er et 6"
+  },
+  {
+    "id": "pri-013",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Que signifie la liberté ?",
+    "choix": [
+      "Pouvoir faire tout ce qu'on veut, sans aucune règle",
+      "Obéir sans discuter à sa famille",
+      "Pouvoir faire tout ce qui ne nuit pas aux autres",
+      "Ne pas avoir à respecter les lois"
+    ],
+    "bonne": 2,
+    "explication": "Selon la Déclaration des droits de l'homme de 1789, « la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui ». Ma liberté s'arrête là où commence celle des autres.",
+    "reference": "DDHC, art. 4"
+  },
+  {
+    "id": "pri-014",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Que signifie le mot « fraternité » dans la devise française ?",
+    "choix": [
+      "L'obligation d'avoir des frères et sœurs",
+      "L'union des personnes d'une même religion",
+      "Le respect des personnes de sa famille seulement",
+      "La solidarité et l'entraide entre les citoyens"
+    ],
+    "bonne": 3,
+    "explication": "La fraternité, c'est voir en chaque personne un semblable et s'entraider. Elle se traduit par la solidarité : impôts, Sécurité sociale, aide aux plus fragiles. En 2018, le Conseil constitutionnel a reconnu que la fraternité est un principe constitutionnel : elle donne la liberté d'aider autrui dans un but humanitaire.",
+    "reference": "Constitution, art. 2 ; Conseil constitutionnel, décision 2018-717/718 QPC"
+  },
+  {
+    "id": "pri-015",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel animal est un symbole de la France ?",
+    "choix": [
+      "Le lion",
+      "L'aigle",
+      "Le coq",
+      "L'ours"
+    ],
+    "bonne": 2,
+    "explication": "Le coq est un symbole traditionnel de la France. Il vient du mot latin « gallus », qui veut dire à la fois « coq » et « Gaulois ». On le voit souvent sur les maillots des équipes sportives françaises.",
+    "reference": "Symboles de la République (elysee.fr)"
+  },
+  {
+    "id": "pri-016",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel est l’un des rôles des associations ?",
+    "choix": [
+      "Voter les lois du pays",
+      "Collecter les impôts",
+      "Réunir des personnes autour d'un projet commun",
+      "Juger les personnes qui ont commis un délit"
+    ],
+    "bonne": 2,
+    "explication": "Une association rassemble des personnes qui partagent un projet sans chercher à faire des bénéfices : sport, culture, solidarité, quartier… La loi de 1901 garantit la liberté d'association.",
+    "reference": "Loi du 1er juillet 1901"
+  },
+  {
+    "id": "pri-017",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel est le nom de l'hymne national ?",
+    "choix": [
+      "Le Chant des partisans",
+      "L'Internationale",
+      "La Marseillaise",
+      "Le Chant du départ"
+    ],
+    "bonne": 2,
+    "explication": "L'hymne national est La Marseillaise. Elle a été écrite par Rouget de Lisle en 1792 et la Constitution en fait l'hymne de la République.",
+    "reference": "Constitution, art. 2"
+  },
+  {
+    "id": "pri-018",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel symbole de la République française est tricolore ?",
+    "choix": [
+      "Le drapeau",
+      "Marianne",
+      "Le coq",
+      "La devise"
+    ],
+    "bonne": 0,
+    "explication": "Le drapeau français a trois couleurs : bleu, blanc, rouge. C'est pour cela qu'on l'appelle le drapeau tricolore.",
+    "reference": "Constitution, art. 2"
+  },
+  {
+    "id": "pri-019",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est la date de la fête nationale française ?",
+    "choix": [
+      "Le 14 juillet",
+      "Le 11 novembre",
+      "Le 8 mai",
+      "Le 1er mai"
+    ],
+    "bonne": 0,
+    "explication": "La fête nationale a lieu chaque année le 14 juillet, en souvenir de la prise de la Bastille en 1789 et de la fête de la Fédération en 1790.",
+    "reference": "Loi du 6 juillet 1880"
+  },
+  {
+    "id": "pri-020",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est la devise de la République française ?",
+    "choix": [
+      "Liberté, égalité, fraternité",
+      "Travail, famille, patrie",
+      "Unité, progrès, justice",
+      "Paix, travail, patrie"
+    ],
+    "bonne": 0,
+    "explication": "La devise « Liberté, égalité, fraternité » est inscrite à l'article 2 de la Constitution. On la voit sur les mairies, les écoles et les bâtiments publics. « Travail, famille, patrie » était la devise du régime de Vichy.",
+    "reference": "Constitution, art. 2"
+  },
+  {
+    "id": "pri-021",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est la langue officielle de la République française ?",
+    "choix": [
+      "Le français et l'anglais",
+      "L'anglais",
+      "Le latin",
+      "Le français"
+    ],
+    "bonne": 3,
+    "explication": "L'article 2 de la Constitution dit : « La langue de la République est le français. » C'est la langue de l'administration, de la justice et de l'école.",
+    "reference": "Constitution, art. 2"
+  },
+  {
+    "id": "pri-022",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est la place de la langue française dans la République ?",
+    "choix": [
+      "C'est une langue parmi d'autres, sans statut particulier",
+      "C'est la langue de la République, inscrite dans la Constitution",
+      "Elle est obligatoire seulement à Paris",
+      "Elle est utilisée seulement à l'école"
+    ],
+    "bonne": 1,
+    "explication": "La Constitution dit : « La langue de la République est le français. » Les services publics, la justice et l'école utilisent le français. Les langues régionales font partie du patrimoine de la France.",
+    "reference": "Constitution, art. 2 et 75-1"
+  },
+  {
+    "id": "pri-023",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quelle liberté permet à chacun d’exprimer ses idées ?",
+    "choix": [
+      "La liberté de circulation",
+      "La liberté d'association",
+      "La liberté d'expression",
+      "La liberté du commerce"
+    ],
+    "bonne": 2,
+    "explication": "La liberté d'expression permet de dire, d'écrire et de publier ses opinions. Elle est protégée par la Déclaration de 1789, dans les limites fixées par la loi.",
+    "reference": "DDHC, art. 11"
+  },
+  {
+    "id": "pri-024",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quelle proposition est correcte ? La liberté d'expression :",
+    "choix": [
+      "permet de tout dire, sans aucune limite",
+      "est réservée aux journalistes",
+      "existe seulement pour les citoyens français",
+      "a des limites fixées par la loi"
+    ],
+    "bonne": 3,
+    "explication": "On peut exprimer ses opinions, mais la loi interdit par exemple l'injure, la diffamation et l'appel à la haine ou à la violence. Ces limites protègent les autres personnes.",
+    "reference": "DDHC, art. 11 ; loi du 29 juillet 1881"
+  },
+  {
+    "id": "pri-025",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quelles sont les couleurs du drapeau français ?",
+    "choix": [
+      "Bleu, blanc, vert",
+      "Rouge, blanc, noir",
+      "Vert, blanc, rouge",
+      "Bleu, blanc, rouge"
+    ],
+    "bonne": 3,
+    "explication": "Le drapeau français est bleu, blanc, rouge, avec trois bandes verticales. Le bleu est du côté du mât. Vert, blanc, rouge, c'est le drapeau italien.",
+    "reference": "Constitution, art. 2"
+  },
+  {
+    "id": "pri-026",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est-ce que la Marseillaise ?",
+    "choix": [
+      "Une fête traditionnelle de Marseille",
+      "L'hymne national de la France",
+      "Le nom du drapeau français",
+      "Une recette de cuisine provençale"
+    ],
+    "bonne": 1,
+    "explication": "La Marseillaise est l'hymne national. Écrite en 1792 par Rouget de Lisle, elle a pris ce nom car des volontaires venus de Marseille la chantaient en arrivant à Paris.",
+    "reference": "Constitution, art. 2"
+  },
+  {
+    "id": "pri-027",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est-ce qui est traditionnellement organisé sur les Champs-Élysées le 14 juillet pour célébrer la fête nationale ?",
+    "choix": [
+      "Une course cycliste",
+      "Un défilé militaire",
+      "Un grand marché de Noël",
+      "Un marathon international"
+    ],
+    "bonne": 1,
+    "explication": "Chaque 14 juillet, un grand défilé militaire a lieu sur les Champs-Élysées à Paris, en présence du président de la République. Le soir, des feux d'artifice sont tirés dans de nombreuses villes.",
+    "reference": "Fête nationale (elysee.fr)"
+  },
+  {
+    "id": "pri-028",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui est Marianne ?",
+    "choix": [
+      "La première femme présidente de la République",
+      "Une reine de France",
+      "Une figure féminine qui représente la République",
+      "Une sainte catholique"
+    ],
+    "bonne": 2,
+    "explication": "Marianne est une femme symbolique, coiffée d'un bonnet phrygien, qui représente la République française. Son buste se trouve dans les mairies et son visage sur les timbres.",
+    "reference": "Symboles de la République (elysee.fr)"
+  },
+  {
+    "id": "pri-029",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Une personne peut-elle changer librement de religion ?",
+    "choix": [
+      "Oui, c'est un droit garanti par la liberté de conscience",
+      "Non, il faut l'accord de sa famille",
+      "Non, on garde la religion de ses parents",
+      "Oui, mais seulement avec l'accord du maire"
+    ],
+    "bonne": 0,
+    "explication": "La liberté de conscience permet de croire, de ne pas croire, de changer de religion ou d'en quitter une. Personne, ni la famille ni l'État, ne peut l'interdire.",
+    "reference": "Loi du 9 décembre 1905, art. 1er ; DDHC, art. 10"
+  },
+  {
+    "id": "pri-030",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "« La France est une République indivisible, ..., démocratique et sociale ». Complétez cette phrase extraite de l'article 1er de la Constitution :",
+    "choix": [
+      "chrétienne",
+      "fédérale",
+      "laïque",
+      "monarchique"
+    ],
+    "bonne": 2,
+    "explication": "L'article 1er de la Constitution dit : « La France est une République indivisible, laïque, démocratique et sociale. » La laïcité est donc un principe de la Constitution.",
+    "reference": "Constitution, art. 1er"
+  },
+  {
+    "id": "pri-031",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "En quelle année la loi de séparation des Églises et de l'État a-t-elle été votée ?",
+    "choix": [
+      "1789",
+      "1881",
+      "1905",
+      "1958"
+    ],
+    "bonne": 2,
+    "explication": "La loi de séparation des Églises et de l'État date du 9 décembre 1905. Elle garantit la liberté de conscience et le libre exercice des cultes.",
+    "reference": "Loi du 9 décembre 1905"
+  },
+  {
+    "id": "pri-032",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Que permet le principe de laïcité ?",
+    "choix": [
+      "D'imposer sa religion aux autres",
+      "De croire ou de ne pas croire, librement",
+      "D'avoir une religion officielle d'État",
+      "D'interdire toutes les religions"
+    ],
+    "bonne": 1,
+    "explication": "La laïcité garantit la liberté de conscience : chacun peut avoir une religion, ne pas en avoir ou en changer. L'État n'a pas de religion officielle et n'interdit aucune religion.",
+    "reference": "Loi du 9 décembre 1905, art. 1er"
+  },
+  {
+    "id": "pri-033",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel droit est garanti par la laïcité ?",
+    "choix": [
+      "Le droit de vote",
+      "La liberté de conscience",
+      "Le droit de grève",
+      "Le droit au logement"
+    ],
+    "bonne": 1,
+    "explication": "La laïcité garantit la liberté de conscience : liberté de croire, de ne pas croire ou de changer de religion. Le droit de vote, le droit de grève et le droit au logement existent, mais ne viennent pas de la laïcité.",
+    "reference": "Loi du 9 décembre 1905, art. 1er"
+  },
+  {
+    "id": "pri-034",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Pourquoi le principe de laïcité doit-il être respecté à l'école ?",
+    "choix": [
+      "Pour interdire aux élèves d'avoir une religion",
+      "Pour enseigner une seule religion à tous",
+      "Pour permettre aux parents de choisir les cours",
+      "Pour protéger les élèves de toute pression religieuse"
+    ],
+    "bonne": 3,
+    "explication": "L'école publique est un lieu neutre : elle protège les élèves de toute pression et leur permet d'apprendre ensemble, quelles que soient leurs croyances. Les élèves gardent le droit d'avoir une religion.",
+    "reference": "Charte de la laïcité à l'école (2013)"
+  },
+  {
+    "id": "pri-035",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est-ce que la laïcité ?",
+    "choix": [
+      "L'interdiction de toutes les religions",
+      "La séparation entre l'État et les religions",
+      "L'obligation d'avoir une religion",
+      "La religion officielle de la France"
+    ],
+    "bonne": 1,
+    "explication": "La laïcité sépare l'État et les religions : l'État est neutre, il ne favorise et n'interdit aucune religion. Elle garantit à chacun la liberté de croire ou de ne pas croire.",
+    "reference": "Loi du 9 décembre 1905 ; Constitution, art. 1er"
+  },
+  {
+    "id": "pri-036",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Un enfant peut-il refuser d’aller à l’école pour une raison religieuse ?",
+    "choix": [
+      "Oui, si ses parents sont d'accord",
+      "Oui, pendant toutes les fêtes religieuses",
+      "Oui, à partir de 10 ans",
+      "Non, l'instruction est obligatoire de 3 à 16 ans"
+    ],
+    "bonne": 3,
+    "explication": "En France, l'instruction est obligatoire pour tous les enfants de 3 à 16 ans. Une raison religieuse ne permet pas de refuser l'école ou un cours.",
+    "reference": "Code de l'éducation, art. L131-1"
+  },
+  {
+    "id": "pri-037",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Une personne a-t-elle le droit de ne pas croire en une religion ?",
+    "choix": [
+      "Non, chacun doit avoir une religion",
+      "Oui, la liberté de conscience le permet",
+      "Oui, mais seulement à partir de 18 ans",
+      "Non, sauf avec l'accord de sa famille"
+    ],
+    "bonne": 1,
+    "explication": "La liberté de conscience permet de croire, de ne pas croire ou de ne plus croire. Être athée ou sans religion est un droit.",
+    "reference": "Loi du 9 décembre 1905, art. 1er ; DDHC, art. 10"
+  },
+  {
+    "id": "pri-038",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Parmi les propositions suivantes, laquelle constitue une participation citoyenne ?",
+    "choix": [
+      "Faire ses courses au supermarché",
+      "Être bénévole dans une association de quartier",
+      "Regarder un match de football à la télévision",
+      "Partir en vacances à l'étranger"
+    ],
+    "bonne": 1,
+    "explication": "S'engager comme bénévole, participer à la vie de son quartier ou de l'école de ses enfants, c'est participer à la vie de la société. Pour les citoyens, voter est aussi une forme importante de participation.",
+    "reference": "Référentiel de l'examen civique, 1.1"
+  },
+  {
+    "id": "pri-039",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Que garantit la liberté d’expression ?",
+    "choix": [
+      "Le droit d'insulter qui on veut",
+      "Le droit de ne jamais être critiqué",
+      "Le droit de publier des appels à la violence",
+      "Le droit d'exprimer ses opinions, dans le respect de la loi"
+    ],
+    "bonne": 3,
+    "explication": "La liberté d'expression permet de dire, d'écrire et de publier ses idées. La loi fixe des limites pour protéger les autres : injure, diffamation et appel à la haine sont interdits.",
+    "reference": "DDHC, art. 11"
+  },
+  {
+    "id": "pri-040",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "À quoi sert un titre de séjour ?",
+    "choix": [
+      "À voter aux élections nationales",
+      "À devenir automatiquement français",
+      "À prouver qu'un étranger a le droit de séjourner en France",
+      "À remplacer le passeport dans tous les pays"
+    ],
+    "bonne": 2,
+    "explication": "Un titre de séjour (carte de séjour, carte de résident) prouve qu'une personne étrangère a le droit de rester en France pendant une durée donnée. Il ne donne ni la nationalité française ni le droit de vote.",
+    "reference": "Code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA)"
+  },
+  {
+    "id": "pri-041",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "La liberté de circulation permet à toute personne de :",
+    "choix": [
+      "entrer dans n'importe quelle propriété privée",
+      "conduire une voiture sans permis",
+      "se déplacer librement en France et en sortir",
+      "s'installer dans un logement sans contrat"
+    ],
+    "bonne": 2,
+    "explication": "La liberté d'aller et venir permet de se déplacer sur le territoire et de le quitter. Elle doit respecter les droits des autres et les règles, comme le permis de conduire ou la propriété privée.",
+    "reference": "DDHC, art. 2 et 4 ; Conseil constitutionnel"
+  },
+  {
+    "id": "pri-042",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Sur quel site internet peut-on retrouver le symbole de la République française ?",
+    "choix": [
+      "Sur un site de vente en ligne",
+      "Sur un site de petites annonces",
+      "Sur le site d'un club de sport",
+      "Sur un site officiel de l'État (adresse en gouv.fr)"
+    ],
+    "bonne": 3,
+    "explication": "Le logo de l'État, avec Marianne et la devise, apparaît sur les sites officiels des ministères et des administrations. Leur adresse se termine souvent par « gouv.fr ». Un site privé ne peut pas utiliser ce logo pour se faire passer pour l'administration.",
+    "reference": "Marque de l'État (identité visuelle de l'État)"
+  },
+  {
+    "id": "pri-043",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Complétez ces paroles de la Marseillaise : « Aux armes […] ! Formez vos bataillons »",
+    "choix": [
+      "enfants",
+      "citoyens",
+      "soldats",
+      "Français"
+    ],
+    "bonne": 1,
+    "explication": "Le refrain de La Marseillaise commence par : « Aux armes, citoyens ! Formez vos bataillons ! Marchons, marchons ! »",
+    "reference": "La Marseillaise, refrain"
+  },
+  {
+    "id": "pri-044",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Complétez les paroles de la Marseillaise : « Allons enfants de la patrie […] »",
+    "choix": [
+      "Marchons, marchons",
+      "Le jour de gloire est arrivé",
+      "Contre nous de la tyrannie",
+      "Formez vos bataillons"
+    ],
+    "bonne": 1,
+    "explication": "Le premier couplet commence par : « Allons enfants de la Patrie, le jour de gloire est arrivé ! Contre nous de la tyrannie… » Les autres propositions sont des paroles qui viennent plus loin.",
+    "reference": "La Marseillaise, 1er couplet"
+  },
+  {
+    "id": "pri-045",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "En application de la liberté individuelle, quelle proposition est correcte ? Une personne peut :",
+    "choix": [
+      "choisir librement la personne qu'elle épouse",
+      "obliger sa fille à se marier",
+      "être mariée à deux personnes en même temps",
+      "interdire à son conjoint de travailler"
+    ],
+    "bonne": 0,
+    "explication": "Le mariage exige le libre consentement de chacun des deux époux : un mariage forcé est interdit. La polygamie est aussi interdite en France, et chaque époux peut travailler librement.",
+    "reference": "Code civil, art. 146, 147 et 223"
+  },
+  {
+    "id": "pri-046",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Concernant la pratique de la religion, quelle proposition est correcte ?",
+    "choix": [
+      "Chacun peut pratiquer sa religion dans le respect de l'ordre public",
+      "Une seule religion est autorisée en France",
+      "La loi religieuse passe avant la loi de la République",
+      "Il faut déclarer sa religion à la mairie"
+    ],
+    "bonne": 0,
+    "explication": "La loi de 1905 garantit le libre exercice des cultes, dans les limites de l'ordre public. Les lois de la République s'appliquent à tous et passent avant les règles religieuses.",
+    "reference": "Loi du 9 décembre 1905, art. 1er"
+  },
+  {
+    "id": "pri-047",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "En tant que parent, peut-on refuser que son enfant participe aux cours de sport à l'école car ils sont mixtes ?",
+    "choix": [
+      "Non, les cours sont obligatoires pour tous les élèves",
+      "Oui, si les parents écrivent une lettre",
+      "Oui, pour des raisons religieuses",
+      "Oui, à partir du collège"
+    ],
+    "bonne": 0,
+    "explication": "La Charte de la laïcité à l'école dit que personne ne peut refuser les règles de l'école à cause de sa religion. L'éducation physique et sportive est un enseignement obligatoire, et les cours sont mixtes. Une dispense n'est possible que pour raison médicale, avec un certificat.",
+    "reference": "Charte de la laïcité à l'école, art. 12 et 13 ; Code de l'éducation, art. L511-1"
+  },
+  {
+    "id": "pri-048",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est la devise de la France ?",
+    "choix": [
+      "Liberté, égalité, fraternité",
+      "Honneur, patrie, valeur",
+      "Unie dans la diversité",
+      "Dieu, roi, patrie"
+    ],
+    "bonne": 0,
+    "explication": "La devise de la République est « Liberté, égalité, fraternité » (article 2 de la Constitution). « Unie dans la diversité » est la devise de l'Union européenne.",
+    "reference": "Constitution, art. 2"
+  },
+  {
+    "id": "pri-049",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "La répudiation de sa femme est :",
+    "choix": [
+      "autorisée si le mari le décide",
+      "interdite en France",
+      "autorisée avec l'accord des familles",
+      "autorisée après dix ans de mariage"
+    ],
+    "bonne": 1,
+    "explication": "En France, un mari ne peut pas « renvoyer » sa femme. Pour mettre fin à un mariage, il faut un divorce selon la loi, et les deux époux ont exactement les mêmes droits.",
+    "reference": "Code civil, art. 229 et suivants"
+  },
+  {
+    "id": "pri-050",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Les impôts permettent de financer les dépenses publiques. Quelle proposition est correcte ?",
+    "choix": [
+      "Payer ses impôts est facultatif",
+      "Seuls les Français doivent payer des impôts",
+      "Payer ses impôts est une obligation pour tous ceux qui y sont soumis",
+      "Les impôts servent seulement à payer les élus"
+    ],
+    "bonne": 2,
+    "explication": "Toute personne qui vit en France doit payer les impôts prévus par la loi, qu'elle soit française ou étrangère. Ils financent les services publics : écoles, police, routes… C'est une forme de solidarité.",
+    "reference": "DDHC, art. 13"
+  },
+  {
+    "id": "pri-051",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Peut-on brûler publiquement un drapeau français ?",
+    "choix": [
+      "Non, c'est puni par la loi",
+      "Oui, c'est la liberté d'expression",
+      "Oui, si le drapeau nous appartient",
+      "Oui, pendant une manifestation"
+    ],
+    "bonne": 0,
+    "explication": "Détruire ou abîmer le drapeau tricolore dans un lieu public, dans le but de l'outrager et d'une façon qui peut troubler l'ordre public, est puni d'une amende. Diffuser les images de ces faits est aussi puni. Lors d'un événement organisé ou réglementé par les autorités publiques (cérémonie officielle, match…), l'outrage au drapeau est un délit.",
+    "reference": "Code pénal, art. 433-5-1 et R645-15"
+  },
+  {
+    "id": "pri-052",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Que fait l’État pour lutter contre les discriminations ?",
+    "choix": [
+      "Il laisse chaque employeur choisir ses règles",
+      "Il punit les discriminations par la loi",
+      "Il réserve certains emplois à une seule origine",
+      "Il interdit aux victimes de porter plainte"
+    ],
+    "bonne": 1,
+    "explication": "La loi interdit et punit les discriminations (origine, sexe, handicap, religion…). Les victimes peuvent porter plainte ou saisir gratuitement le Défenseur des droits.",
+    "reference": "Code pénal, art. 225-1 et 225-2"
+  },
+  {
+    "id": "pri-053",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Que représente Marianne ?",
+    "choix": [
+      "La reine de France",
+      "La République française",
+      "L'Union européenne",
+      "La ville de Paris"
+    ],
+    "bonne": 1,
+    "explication": "Marianne est une figure de femme coiffée d'un bonnet phrygien. Elle représente la République et ses valeurs. On voit son buste dans les mairies et son visage sur les timbres.",
+    "reference": "Symboles de la République (elysee.fr)"
+  },
+  {
+    "id": "pri-054",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est-ce que la liberté d'association ?",
+    "choix": [
+      "Le droit de créer une association ou d'y adhérer librement",
+      "L'obligation d'être membre d'un syndicat",
+      "Le droit de s'associer seulement avec l'accord du maire",
+      "Le droit de créer une entreprise sans payer d'impôts"
+    ],
+    "bonne": 0,
+    "explication": "Depuis la loi de 1901, chacun peut créer une association, en devenir membre ou la quitter librement. Personne ne peut être obligé d'adhérer à une association.",
+    "reference": "Loi du 1er juillet 1901"
+  },
+  {
+    "id": "pri-055",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est-ce que la liberté ?",
+    "choix": [
+      "Pouvoir faire tout ce qui ne nuit pas à autrui",
+      "Pouvoir faire tout ce que l'on veut, même nuire aux autres",
+      "Ne pas avoir à payer d'impôts",
+      "Pouvoir choisir les lois que l'on respecte"
+    ],
+    "bonne": 0,
+    "explication": "La Déclaration des droits de l'homme de 1789 dit : « La liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui. » Ses limites sont fixées par la loi.",
+    "reference": "DDHC, art. 4"
+  },
+  {
+    "id": "pri-056",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Sur quel document peut-on voir Marianne ?",
+    "choix": [
+      "Sur les billets en euros",
+      "Sur les tickets de métro",
+      "Sur les cartes de bibliothèque",
+      "Sur les timbres-poste"
+    ],
+    "bonne": 3,
+    "explication": "Le visage de Marianne figure sur les timbres français depuis des décennies. On la voit aussi dans le logo de l'État, sur les documents officiels. Les billets en euros sont les mêmes dans toute l'Europe : Marianne n'y figure pas.",
+    "reference": "Symboles de la République (elysee.fr)"
+  },
+  {
+    "id": "pri-057",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Un employeur refuse d’embaucher des femmes dans son entreprise. Que dit la loi ?",
+    "choix": [
+      "C'est autorisé dans une entreprise privée",
+      "C'est autorisé si l'entreprise est petite",
+      "C'est autorisé si le travail est fatigant",
+      "C'est une discrimination interdite et punie"
+    ],
+    "bonne": 3,
+    "explication": "Refuser d'embaucher une personne à cause de son sexe est une discrimination. Elle est interdite par le Code du travail et punie par le Code pénal.",
+    "reference": "Code du travail, art. L1132-1 et L1142-1 ; Code pénal, art. 225-2"
+  },
+  {
+    "id": "pri-058",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Une des valeurs de la devise républicaine est l'égalité. Qu'est-ce que cela signifie ?",
+    "choix": [
+      "Tout le monde doit avoir le même métier",
+      "Tous sont égaux devant la loi, quels que soient l'origine, le sexe ou la religion",
+      "Tout le monde doit avoir la même religion",
+      "Les citoyens doivent tous vivre dans la même ville"
+    ],
+    "bonne": 1,
+    "explication": "L'égalité signifie que la loi est la même pour tous et que chacun a les mêmes droits et les mêmes devoirs. L'article 1er de la Constitution l'affirme.",
+    "reference": "Constitution, art. 1er"
+  },
+  {
+    "id": "pri-059",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "À l'école publique, qui peut porter des signes religieux très visibles ?",
+    "choix": [
+      "Les élèves",
+      "Les parents qui viennent à une réunion",
+      "Les enseignants",
+      "Les surveillants"
+    ],
+    "bonne": 1,
+    "explication": "Depuis la loi de 2004, les élèves des écoles, collèges et lycées publics ne peuvent pas porter de signes religieux ostensibles. Les enseignants et les surveillants sont des agents publics : ils doivent être neutres. Les parents qui viennent à une réunion sont des usagers : ils peuvent porter un signe religieux, dans le respect de l'ordre public.",
+    "reference": "Loi du 15 mars 2004 ; Code de l'éducation, art. L141-5-1"
+  },
+  {
+    "id": "pri-060",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Selon le principe de laïcité, que signifie la neutralité de l’État ?",
+    "choix": [
+      "L'État choisit la religion de chaque citoyen",
+      "L'État interdit les religions dans tout le pays",
+      "L'État ne favorise et ne défavorise aucune religion",
+      "L'État finance la religion la plus pratiquée"
+    ],
+    "bonne": 2,
+    "explication": "La neutralité veut dire que l'État n'a pas de religion : il traite toutes les religions et les personnes sans religion de la même manière. Il garantit la liberté de chacun.",
+    "reference": "Loi du 9 décembre 1905, art. 2"
+  },
+  {
+    "id": "pri-061",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Que peut faire un usager du service public dans une mairie ?",
+    "choix": [
+      "Porter un signe religieux, dans le respect de l'ordre public",
+      "Exiger d'être reçu par un agent du même sexe",
+      "Faire du prosélytisme auprès des autres usagers",
+      "Refuser de respecter les règles à cause de sa religion"
+    ],
+    "bonne": 0,
+    "explication": "Un usager peut exprimer ses convictions religieuses, par exemple porter un signe religieux, tant qu'il respecte l'ordre public et le fonctionnement du service. Il ne peut pas refuser un agent ou imposer ses croyances.",
+    "reference": "Charte de la laïcité dans les services publics"
+  },
+  {
+    "id": "pri-062",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qui doit respecter le principe de neutralité religieuse dans une préfecture ?",
+    "choix": [
+      "Les usagers venus faire une démarche",
+      "Seulement le préfet",
+      "Les agents qui y travaillent",
+      "Seulement les étrangers qui demandent un titre"
+    ],
+    "bonne": 2,
+    "explication": "Les agents publics doivent rester neutres : ils ne montrent pas leurs convictions religieuses dans leur travail. Les usagers, eux, peuvent exprimer leurs croyances dans le respect de l'ordre public.",
+    "reference": "Code général de la fonction publique, art. L121-2"
+  },
+  {
+    "id": "pri-063",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "La laïcité impose-t-elle aux agents publics d'être neutres vis-à-vis des usagers ?",
+    "choix": [
+      "Oui, ils doivent traiter tous les usagers de la même façon",
+      "Non, chacun peut montrer sa religion au travail",
+      "Non, cela concerne seulement les enseignants",
+      "Oui, mais seulement pendant les fêtes religieuses"
+    ],
+    "bonne": 0,
+    "explication": "Tous les agents publics (mairie, préfecture, hôpital public, école publique…) doivent respecter la neutralité. Ils ne montrent pas leur religion et traitent tous les usagers de manière égale.",
+    "reference": "Code général de la fonction publique, art. L121-2"
+  },
+  {
+    "id": "pri-064",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Que garantit le principe de laïcité ?",
+    "choix": [
+      "La liberté de conscience et l'égalité de tous",
+      "La domination d'une religion sur les autres",
+      "L'interdiction de pratiquer une religion",
+      "L'obligation de pratiquer une religion"
+    ],
+    "bonne": 0,
+    "explication": "La laïcité garantit à chacun la liberté de croire ou de ne pas croire, et l'égalité de tous devant la loi, quelle que soit sa religion.",
+    "reference": "Loi du 9 décembre 1905 ; Constitution, art. 1er"
+  },
+  {
+    "id": "pri-065",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "A-t-on le droit de changer de religion ?",
+    "choix": [
+      "Non, c'est interdit par la loi",
+      "Oui, mais seulement avec une autorisation de la préfecture",
+      "Oui, c'est la liberté de conscience",
+      "Non, sauf pour se marier"
+    ],
+    "bonne": 2,
+    "explication": "En France, chacun est libre de changer de religion, d'en quitter une ou de ne pas en avoir. C'est la liberté de conscience protégée par la loi de 1905.",
+    "reference": "Loi du 9 décembre 1905, art. 1er"
+  },
+  {
+    "id": "pri-066",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Que représente la laïcité ?",
+    "choix": [
+      "Une religion nouvelle créée en 1905",
+      "Une règle qui oblige à cacher sa religion partout",
+      "Un principe de la République qui sépare l'État et les religions",
+      "Un parti politique français"
+    ],
+    "bonne": 2,
+    "explication": "La laïcité est un principe inscrit dans la Constitution. Elle sépare l'État et les religions et protège la liberté de conscience. Ce n'est pas une religion et elle n'interdit pas les religions.",
+    "reference": "Constitution, art. 1er ; loi du 9 décembre 1905"
+  },
+  {
+    "id": "pri-067",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est-ce qui est interdit par la Charte de la laïcité à l'école ?",
+    "choix": [
+      "Contester un cours au nom de ses convictions religieuses",
+      "Avoir une religion",
+      "Étudier l'histoire des religions",
+      "Être ami avec un élève d'une autre religion"
+    ],
+    "bonne": 0,
+    "explication": "La Charte de la laïcité à l'école dit qu'aucun élève ne peut invoquer ses convictions pour contester une question au programme ou refuser un cours. Les élèves gardent le droit d'avoir une religion.",
+    "reference": "Charte de la laïcité à l'école, art. 12 et 13"
+  },
+  {
+    "id": "pri-068",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Que dit l'article 1er de la Constitution française ?",
+    "choix": [
+      "La France est une monarchie constitutionnelle et chrétienne",
+      "La France est une fédération de régions autonomes",
+      "La France est une République indivisible, laïque, démocratique et sociale",
+      "La France est un empire uni et souverain"
+    ],
+    "bonne": 2,
+    "explication": "L'article 1er de la Constitution de 1958 commence ainsi : « La France est une République indivisible, laïque, démocratique et sociale. » Il affirme aussi l'égalité de tous devant la loi.",
+    "reference": "Constitution, art. 1er"
+  },
+  {
+    "id": "pri-069",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Selon l'article 3 de la Constitution, à qui appartient la souveraineté nationale ?",
+    "choix": [
+      "Au peuple",
+      "Au président de la République",
+      "Au Parlement",
+      "Au Conseil constitutionnel"
+    ],
+    "bonne": 0,
+    "explication": "L'article 3 de la Constitution dit : « La souveraineté nationale appartient au peuple. » C'est le peuple qui détient le pouvoir et qui choisit ses représentants.",
+    "reference": "Constitution, art. 3"
+  },
+  {
+    "id": "pri-070",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Comment le peuple exerce-t-il la souveraineté nationale ?",
+    "choix": [
+      "Par des décisions des chefs religieux",
+      "Par la désignation d'un roi",
+      "Par ses représentants et par le référendum",
+      "Par des sondages d'opinion"
+    ],
+    "bonne": 2,
+    "explication": "Selon l'article 3 de la Constitution, le peuple exerce la souveraineté « par ses représentants et par la voie du référendum ». Il élit des représentants (députés, président…) et peut voter directement sur un texte.",
+    "reference": "Constitution, art. 3"
+  },
+  {
+    "id": "pri-071",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Quel exemple montre la solidarité entre les générations ?",
+    "choix": [
+      "Les cadeaux d'anniversaire entre amis",
+      "Les retraites financées par les cotisations des personnes qui travaillent",
+      "Le paiement d'un loyer au propriétaire",
+      "Les soldes dans les magasins"
+    ],
+    "bonne": 1,
+    "explication": "En France, les cotisations des personnes qui travaillent aujourd'hui servent à payer les pensions des retraités. C'est une solidarité entre les générations, qui fait partie de la fraternité.",
+    "reference": "Référentiel de l'examen civique, 1.1 ; Code de la sécurité sociale"
+  },
+  {
+    "id": "pri-072",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Dans la République, sur quoi repose la fraternité entre les citoyens ?",
+    "choix": [
+      "Sur l'appartenance à une même religion",
+      "Sur l'appartenance à une même origine",
+      "Sur les liens familiaux seulement",
+      "Sur le fait de voir en chaque personne un semblable"
+    ],
+    "bonne": 3,
+    "explication": "La fraternité républicaine est civique : elle ne dépend ni de l'origine ni de la religion. Elle consiste à voir en l'autre un semblable et à être solidaire. Le Conseil constitutionnel a reconnu en 2018 la fraternité comme un principe constitutionnel.",
+    "reference": "Constitution, art. 2 ; Conseil constitutionnel, décision 2018-717/718 QPC"
+  },
+  {
+    "id": "pri-073",
+    "theme": "principes",
+    "notion": "devise-symboles",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "La polygamie (être marié à plusieurs personnes en même temps) est-elle autorisée en France ?",
+    "choix": [
+      "Non, elle est interdite",
+      "Oui, si toutes les épouses sont d'accord",
+      "Oui, si le mariage a eu lieu à l'étranger",
+      "Oui, pour les personnes d'une certaine religion"
+    ],
+    "bonne": 0,
+    "explication": "En France, on ne peut pas se marier une seconde fois avant la fin du premier mariage. La polygamie est interdite par le Code civil et la bigamie est punie par le Code pénal.",
+    "reference": "Code civil, art. 147 ; Code pénal, art. 433-20"
+  },
+  {
+    "id": "pri-074",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Selon le principe de laïcité, qu'est-ce qui est interdit ?",
+    "choix": [
+      "Parler de sa religion avec ses amis",
+      "Faire pression sur une personne pour qu'elle change de religion",
+      "Aller dans un lieu de culte",
+      "Fêter une fête religieuse en famille"
+    ],
+    "bonne": 1,
+    "explication": "La liberté de conscience protège chacun contre les pressions. Forcer quelqu'un, par la menace ou la violence, à pratiquer une religion ou à l'abandonner est puni par la loi.",
+    "reference": "Loi du 9 décembre 1905, art. 31"
+  },
+  {
+    "id": "pri-075",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une enseignante d'une école publique peut-elle porter un signe religieux en classe ?",
+    "choix": [
+      "Oui, si les parents sont d'accord",
+      "Non, comme tout agent public, elle doit rester neutre",
+      "Oui, si le signe est petit",
+      "Oui, seulement pendant les fêtes religieuses"
+    ],
+    "bonne": 1,
+    "explication": "Les enseignants de l'école publique sont des agents publics : ils doivent respecter la neutralité religieuse et ne peuvent porter aucun signe religieux pendant leur travail.",
+    "reference": "Code général de la fonction publique, art. L121-2"
+  },
+  {
+    "id": "pri-076",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "En France, a-t-on le droit de critiquer ou de caricaturer une religion ?",
+    "choix": [
+      "Oui, le blasphème n'est pas un délit",
+      "Non, c'est puni de prison",
+      "Non, sauf pour les journalistes",
+      "Oui, mais seulement à la maison"
+    ],
+    "bonne": 0,
+    "explication": "En France, le blasphème n'est pas puni : on peut critiquer une religion ou s'en moquer. En revanche, il est interdit d'insulter des personnes ou d'appeler à la haine contre elles à cause de leur religion.",
+    "reference": "Loi du 29 juillet 1881 ; référentiel de l'examen civique, 1.2"
+  },
+  {
+    "id": "pri-077",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Selon la loi de 1905, quelle proposition est correcte ? La République :",
+    "choix": [
+      "ne reconnaît, ne salarie ni ne subventionne aucun culte",
+      "paie les salaires des responsables religieux",
+      "choisit une religion officielle pour le pays",
+      "oblige chaque citoyen à déclarer sa religion"
+    ],
+    "bonne": 0,
+    "explication": "L'article 2 de la loi de 1905 dit : « La République ne reconnaît, ne salarie ni ne subventionne aucun culte. » L'Alsace et la Moselle gardent un régime particulier pour des raisons historiques.",
+    "reference": "Loi du 9 décembre 1905, art. 2"
+  },
+  {
+    "id": "pri-078",
+    "theme": "principes",
+    "notion": "laicite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Dans une entreprise privée, l'employeur peut-il limiter l'expression religieuse des salariés ?",
+    "choix": [
+      "Non, jamais, dans aucun cas",
+      "Oui, il peut interdire aux salariés d'avoir une religion",
+      "Oui, il peut choisir ses salariés selon leur religion",
+      "Oui, pour des raisons de sécurité, d'hygiène ou de bon fonctionnement"
+    ],
+    "bonne": 3,
+    "explication": "Dans le privé, les salariés ne sont pas soumis à la neutralité comme les agents publics. Mais le règlement intérieur peut limiter l'expression religieuse si c'est justifié (sécurité, hygiène, bon fonctionnement) et proportionné. La discrimination religieuse reste interdite.",
+    "reference": "Code du travail, art. L1121-1 et L1321-2-1"
+  }
+]

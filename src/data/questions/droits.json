@@ -1,0 +1,1477 @@
+[
+  {
+    "id": "dro-001",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Est-il toujours possible de divorcer ?",
+    "choix": [
+      "Oui, chaque époux peut demander le divorce",
+      "Non, il faut l'accord des deux familles",
+      "Non, seul le mari peut demander le divorce",
+      "Non, le divorce est interdit après 10 ans de mariage"
+    ],
+    "bonne": 0,
+    "explication": "En France, le divorce est un droit pour la femme comme pour l'homme. Même si l'autre époux n'est pas d'accord, il est possible de divorcer, par exemple après une séparation d'un an.",
+    "reference": "Code civil, art. 229 et suivants"
+  },
+  {
+    "id": "dro-002",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "La peine de mort est :",
+    "choix": [
+      "abolie en France depuis 1981",
+      "autorisée pour les crimes les plus graves",
+      "décidée par le président de la République",
+      "abolie en France depuis 2015"
+    ],
+    "bonne": 0,
+    "explication": "La peine de mort a été abolie en 1981 (loi Badinter, sous la présidence de François Mitterrand). Depuis 2007, la Constitution dit que « nul ne peut être condamné à la peine de mort ».",
+    "reference": "Loi du 9 octobre 1981 ; Constitution, art. 66-1"
+  },
+  {
+    "id": "dro-003",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Que doit faire une victime de violences ?",
+    "choix": [
+      "Garder le silence pour protéger sa famille",
+      "Se venger elle-même",
+      "Attendre que les violences s'arrêtent seules",
+      "Appeler la police (17) ou porter plainte, et se faire aider"
+    ],
+    "bonne": 3,
+    "explication": "Les violences sont punies par la loi, même dans le couple ou la famille. La victime peut appeler le 17, porter plainte au commissariat ou à la gendarmerie, et être aidée (par exemple au 3919 pour les violences faites aux femmes).",
+    "reference": "Code pénal, art. 222-7 et suivants"
+  },
+  {
+    "id": "dro-004",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel est le rôle de la police ?",
+    "choix": [
+      "Juger les personnes accusées d'un crime",
+      "Voter les lois au Parlement",
+      "Protéger les personnes et les biens et faire respecter la loi",
+      "Collecter les impôts des habitants"
+    ],
+    "bonne": 2,
+    "explication": "La police nationale assure la sécurité des personnes et des biens, surtout dans les villes. Elle fait respecter la loi et recherche les auteurs d'infractions. Ce sont les juges, et non la police, qui jugent.",
+    "reference": "Code de la sécurité intérieure"
+  },
+  {
+    "id": "dro-005",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est l'infraction la plus grave ?",
+    "choix": [
+      "Le délit",
+      "Le crime",
+      "La contravention",
+      "L'incivilité"
+    ],
+    "bonne": 1,
+    "explication": "Il existe trois catégories d'infractions, de la moins grave à la plus grave : la contravention, le délit et le crime. Le crime (par exemple un meurtre ou un viol) est jugé par une cour d'assises ou une cour criminelle.",
+    "reference": "Code pénal, art. 111-1"
+  },
+  {
+    "id": "dro-006",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Comment s’appelle la Constitution actuelle de la France ?",
+    "choix": [
+      "La Constitution de la IIIe République",
+      "La Constitution de la Ve République",
+      "La Constitution de la Révolution",
+      "La Constitution européenne"
+    ],
+    "bonne": 1,
+    "explication": "La Constitution actuelle date du 4 octobre 1958 : elle a fondé la Ve République. C'est le texte le plus important de l'État.",
+    "reference": "Constitution du 4 octobre 1958"
+  },
+  {
+    "id": "dro-007",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Comment s'appelle le texte qui énonce les droits et devoirs des personnes résidant en France ?",
+    "choix": [
+      "Le Code de la route",
+      "Le traité de Maastricht",
+      "Le Code du commerce",
+      "La Déclaration des droits de l'homme et du citoyen"
+    ],
+    "bonne": 3,
+    "explication": "La Déclaration des droits de l'homme et du citoyen du 26 août 1789 proclame les droits de chaque personne. Son préambule dit qu'elle doit rappeler à tous « leurs droits et leurs devoirs ». Elle fait partie de la Constitution actuelle.",
+    "reference": "DDHC, 26 août 1789"
+  },
+  {
+    "id": "dro-008",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Concernant les droits individuels, quelle proposition est correcte ?",
+    "choix": [
+      "Les hommes ont plus de droits que les femmes",
+      "Les droits dépendent de la religion de chacun",
+      "Toute personne a les mêmes droits, quels que soient son origine, son sexe ou sa religion",
+      "Seules les personnes riches ont des droits"
+    ],
+    "bonne": 2,
+    "explication": "En France, l'égalité devant la loi s'applique à tous. La Constitution assure l'égalité de tous les citoyens « sans distinction d'origine, de race ou de religion ».",
+    "reference": "Constitution, art. 1er ; DDHC, art. 1er"
+  },
+  {
+    "id": "dro-009",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "De quelle année date la Déclaration des droits de l’homme et du citoyen ?",
+    "choix": [
+      "1848",
+      "1789",
+      "1905",
+      "1958"
+    ],
+    "bonne": 1,
+    "explication": "La Déclaration des droits de l'homme et du citoyen a été adoptée le 26 août 1789, au début de la Révolution française, quelques semaines après la prise de la Bastille.",
+    "reference": "DDHC, 26 août 1789"
+  },
+  {
+    "id": "dro-010",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Lequel de ces droits est un droit fondamental ?",
+    "choix": [
+      "La liberté d'expression",
+      "Le droit d'avoir une voiture",
+      "Le droit de ne pas payer d'impôts",
+      "Le droit de se faire justice soi-même"
+    ],
+    "bonne": 0,
+    "explication": "La liberté d'expression est garantie par la Déclaration de 1789 (article 11). Les autres propositions ne sont pas des droits : se faire justice soi-même et ne pas payer ses impôts sont même interdits.",
+    "reference": "DDHC, art. 11"
+  },
+  {
+    "id": "dro-011",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Parmi ces textes, lequel garantit les droits et libertés en France ?",
+    "choix": [
+      "Le Code de la route",
+      "Le règlement intérieur d'une entreprise",
+      "La Constitution",
+      "Le contrat de travail"
+    ],
+    "bonne": 2,
+    "explication": "La Constitution de 1958 garantit les droits et libertés. Elle renvoie aussi à la Déclaration de 1789, au préambule de 1946 et à la Charte de l'environnement de 2004.",
+    "reference": "Constitution du 4 octobre 1958, préambule"
+  },
+  {
+    "id": "dro-012",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qu’est-ce que la liberté d’expression ?",
+    "choix": [
+      "Le droit d'insulter qui l'on veut sans être puni",
+      "L'obligation de donner son avis sur la politique",
+      "Le droit de dire et d'écrire ce que l'on pense, dans le respect de la loi",
+      "Le droit de parler seulement de sa religion"
+    ],
+    "bonne": 2,
+    "explication": "Chacun peut exprimer librement ses opinions, à l'oral, par écrit ou sur internet. Mais la loi punit les abus, comme l'injure, la diffamation ou l'appel à la haine.",
+    "reference": "DDHC, art. 11"
+  },
+  {
+    "id": "dro-013",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel droit permet à une personne de se défendre devant la justice ?",
+    "choix": [
+      "Le droit de grève",
+      "Le droit à un avocat (les droits de la défense)",
+      "Le droit de vote",
+      "Le droit de réunion"
+    ],
+    "bonne": 1,
+    "explication": "Toute personne poursuivie ou jugée peut se défendre et être assistée par un avocat. Si elle n'a pas assez d'argent, l'aide juridictionnelle peut payer l'avocat. Toute personne est présumée innocente tant qu'elle n'a pas été déclarée coupable.",
+    "reference": "DDHC, art. 9 ; Code de procédure pénale, article préliminaire"
+  },
+  {
+    "id": "dro-014",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel est le texte fondateur établissant en France les droits et les devoirs de chaque citoyen ?",
+    "choix": [
+      "La Déclaration des droits de l'homme et du citoyen de 1789",
+      "L'édit de Nantes de 1598",
+      "Le Code de la route de 1921",
+      "Le traité de Rome de 1957"
+    ],
+    "bonne": 0,
+    "explication": "La Déclaration de 1789 est le texte fondateur des droits et devoirs du citoyen. Elle est toujours en vigueur, car la Constitution de 1958 y fait référence.",
+    "reference": "DDHC, 26 août 1789"
+  },
+  {
+    "id": "dro-015",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel texte a été adopté pendant la Révolution française ?",
+    "choix": [
+      "La Constitution de la Ve République",
+      "La Charte de l'environnement",
+      "La loi de séparation des Églises et de l'État",
+      "La Déclaration des droits de l'homme et du citoyen"
+    ],
+    "bonne": 3,
+    "explication": "La Révolution commence en 1789. La Déclaration des droits de l'homme et du citoyen est adoptée le 26 août 1789. La loi de séparation date de 1905, la Constitution actuelle de 1958 et la Charte de l'environnement de 2004.",
+    "reference": "DDHC, 26 août 1789"
+  },
+  {
+    "id": "dro-016",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quelle liberté permet à une personne de ne pas avoir de religion ?",
+    "choix": [
+      "La liberté de la presse",
+      "La liberté de circulation",
+      "La liberté d'association",
+      "La liberté de conscience"
+    ],
+    "bonne": 3,
+    "explication": "La liberté de conscience permet de croire, de ne pas croire, de ne plus croire ou de changer de religion. La République garantit cette liberté à chacun.",
+    "reference": "Loi du 9 décembre 1905, art. 1er ; DDHC, art. 10"
+  },
+  {
+    "id": "dro-017",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Une femme peut avorter :",
+    "choix": [
+      "seulement avec l'accord de son mari",
+      "jusqu'à 14 semaines de grossesse",
+      "seulement si elle est mariée",
+      "jamais, c'est interdit en France"
+    ],
+    "bonne": 1,
+    "explication": "En France, l'interruption volontaire de grossesse (IVG) est légale jusqu'à 14 semaines de grossesse. C'est la femme qui décide seule. Depuis 2024, cette liberté est inscrite dans la Constitution.",
+    "reference": "Code de la santé publique, art. L2212-1 ; Constitution, art. 34"
+  },
+  {
+    "id": "dro-018",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Concernant les limites aux libertés individuelles, quelle proposition est correcte ?",
+    "choix": [
+      "La liberté de chacun s'arrête là où commence celle des autres",
+      "Les libertés n'ont aucune limite",
+      "Seuls les étrangers ont des libertés limitées",
+      "Le maire peut supprimer toutes les libertés"
+    ],
+    "bonne": 0,
+    "explication": "Selon la Déclaration de 1789, « la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui ». Les limites sont fixées par la loi, pour protéger les autres et l'ordre public.",
+    "reference": "DDHC, art. 4"
+  },
+  {
+    "id": "dro-019",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "En France, est-ce légal d'être marié à plusieurs personnes en même temps ?",
+    "choix": [
+      "Oui, si la religion l'autorise",
+      "Oui, si tous les époux sont d'accord",
+      "Oui, si le mariage a eu lieu à l'étranger",
+      "Non, la polygamie est interdite"
+    ],
+    "bonne": 3,
+    "explication": "En France, on ne peut pas se marier une deuxième fois tant que le premier mariage n'est pas dissous. La polygamie est interdite et punie par la loi.",
+    "reference": "Code civil, art. 147 ; Code pénal, art. 433-20"
+  },
+  {
+    "id": "dro-020",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Faut-il réduire ses déchets ?",
+    "choix": [
+      "Non, c'est inutile car tout est brûlé",
+      "Seulement si on habite à la campagne",
+      "Oui, pour protéger l'environnement",
+      "Seulement si on a un jardin"
+    ],
+    "bonne": 2,
+    "explication": "Chacun doit participer à la protection de l'environnement. Moins de déchets, c'est moins de pollution et moins de ressources gaspillées.",
+    "reference": "Charte de l'environnement, art. 2"
+  },
+  {
+    "id": "dro-021",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Jeter une bouteille dans la rue est :",
+    "choix": [
+      "interdit et puni d'une amende",
+      "autorisé si aucune poubelle n'est proche",
+      "autorisé si la bouteille est en plastique",
+      "un crime puni de prison"
+    ],
+    "bonne": 0,
+    "explication": "Abandonner un déchet sur la voie publique est une infraction (une contravention). La personne peut recevoir une amende. Il faut utiliser les poubelles.",
+    "reference": "Code pénal (contraventions) ; Code de l'environnement"
+  },
+  {
+    "id": "dro-022",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Pourquoi les libertés individuelles peuvent-elles être limitées ?",
+    "choix": [
+      "Pour protéger les droits des autres et l'ordre public",
+      "Pour favoriser une religion",
+      "Pour avantager un parti politique",
+      "Pour punir les personnes étrangères"
+    ],
+    "bonne": 0,
+    "explication": "Les libertés ne sont pas sans limites. La loi peut les encadrer pour respecter les droits des autres et préserver l'ordre public : la sécurité, la tranquillité, la salubrité et la dignité.",
+    "reference": "DDHC, art. 4 et 5"
+  },
+  {
+    "id": "dro-023",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Que doit faire une personne en cas d’accident ?",
+    "choix": [
+      "Partir sans rien dire",
+      "Filmer la scène pour les réseaux sociaux",
+      "Attendre qu'une autre personne agisse",
+      "Porter secours ou appeler les secours (15, 17, 18 ou 112)"
+    ],
+    "bonne": 3,
+    "explication": "En France, ne pas aider une personne en danger est puni par la loi. Il faut appeler les secours (15 SAMU, 17 police, 18 pompiers, 112 numéro européen) ou aider, sans se mettre soi-même en danger.",
+    "reference": "Code pénal, art. 223-6"
+  },
+  {
+    "id": "dro-024",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Que permet la citoyenneté française ?",
+    "choix": [
+      "De ne pas payer d'impôts",
+      "De ne pas respecter certaines lois",
+      "De voter et d'être élu aux élections",
+      "D'être soigné gratuitement dans tous les pays"
+    ],
+    "bonne": 2,
+    "explication": "Les citoyens français majeurs peuvent voter et se présenter aux élections. La citoyenneté donne des droits, mais aussi des devoirs, comme respecter la loi et participer à la vie de la Nation.",
+    "reference": "Constitution, art. 3"
+  },
+  {
+    "id": "dro-025",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Que risque une personne qui ne respecte pas la loi ?",
+    "choix": [
+      "Rien, si elle ne connaissait pas la loi",
+      "Une sanction prévue par la loi, comme une amende ou une peine de prison",
+      "Une punition décidée par sa famille",
+      "Une sanction décidée par ses voisins"
+    ],
+    "bonne": 1,
+    "explication": "Nul n'est censé ignorer la loi. Celui qui commet une infraction risque une sanction prévue par la loi et décidée par la justice : amende, travail d'intérêt général ou prison.",
+    "reference": "Code pénal, art. 111-3"
+  },
+  {
+    "id": "dro-026",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel est le rôle de la gendarmerie ?",
+    "choix": [
+      "Juger les personnes accusées d'un délit",
+      "Assurer la sécurité des personnes et des biens, surtout à la campagne et dans les petites villes",
+      "Voter le budget de l'État",
+      "Organiser les élections dans les communes"
+    ],
+    "bonne": 1,
+    "explication": "La gendarmerie nationale est une force militaire. Comme la police, elle protège les personnes et les biens et fait respecter la loi, surtout dans les zones rurales et périurbaines.",
+    "reference": "Code de la défense, art. L3211-3"
+  },
+  {
+    "id": "dro-027",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est-ce qu'une infraction ?",
+    "choix": [
+      "Un désaccord entre deux voisins",
+      "Une règle de politesse",
+      "Une décision du maire",
+      "Un acte interdit par la loi et puni d'une sanction"
+    ],
+    "bonne": 3,
+    "explication": "Une infraction est un comportement que la loi interdit et punit. Il en existe trois catégories : la contravention, le délit et le crime.",
+    "reference": "Code pénal, art. 111-1"
+  },
+  {
+    "id": "dro-028",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Comment peut-on réduire ses déchets ?",
+    "choix": [
+      "En jetant ses déchets dans la nature",
+      "En brûlant ses déchets dans son jardin",
+      "En évitant les emballages inutiles et en réutilisant les objets",
+      "En achetant plus de produits jetables"
+    ],
+    "bonne": 2,
+    "explication": "On réduit ses déchets en achetant moins d'emballages, en réparant, en donnant ou en réutilisant les objets. Brûler ses déchets dans son jardin est en principe interdit.",
+    "reference": "Code de l'environnement, art. L541-1"
+  },
+  {
+    "id": "dro-029",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Déposer une machine à laver cassée sur le trottoir est :",
+    "choix": [
+      "autorisé si on la laisse moins d'une semaine",
+      "interdit et puni d'une amende",
+      "autorisé si elle ne gêne pas les piétons",
+      "obligatoire pour que la mairie la ramasse"
+    ],
+    "bonne": 1,
+    "explication": "C'est un dépôt sauvage de déchets, puni d'une amende. Il faut l'apporter à la déchetterie, la faire reprendre par le vendeur lors d'un nouvel achat ou utiliser le service des encombrants de la commune.",
+    "reference": "Code pénal (contraventions) ; Code de l'environnement"
+  },
+  {
+    "id": "dro-030",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "En quoi consiste la traite des êtres humains ?",
+    "choix": [
+      "Recruter, transporter ou héberger une personne pour l'exploiter",
+      "Aider une personne à trouver un emploi déclaré",
+      "Accueillir un ami chez soi pendant les vacances",
+      "Faire du commerce avec un pays étranger"
+    ],
+    "bonne": 0,
+    "explication": "La traite des êtres humains consiste à exploiter une personne : travail forcé, prostitution forcée, esclavage… C'est une infraction très grave, punie de lourdes peines de prison.",
+    "reference": "Code pénal, art. 225-4-1"
+  },
+  {
+    "id": "dro-031",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "À quelle liberté la PMA fait-elle référence ?",
+    "choix": [
+      "La liberté de la presse",
+      "La liberté de circulation",
+      "La liberté de fonder une famille",
+      "La liberté syndicale"
+    ],
+    "bonne": 2,
+    "explication": "La PMA (procréation médicalement assistée) aide des personnes à avoir un enfant grâce à la médecine : elle se rattache à la liberté de fonder une famille. Depuis 2021, elle est ouverte aussi aux couples de femmes et aux femmes seules.",
+    "reference": "Loi du 2 août 2021 relative à la bioéthique"
+  },
+  {
+    "id": "dro-032",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Au nom de quoi l'État justifie-t-il la restriction des droits ?",
+    "choix": [
+      "Des croyances religieuses du président",
+      "De l'intérêt d'un parti politique",
+      "De l'ordre public et des droits des autres",
+      "Des traditions de chaque famille"
+    ],
+    "bonne": 2,
+    "explication": "L'État peut limiter certains droits seulement si la loi le prévoit, pour protéger l'ordre public (sécurité, tranquillité, salubrité, dignité) ou les droits des autres personnes.",
+    "reference": "DDHC, art. 4 et 10"
+  },
+  {
+    "id": "dro-033",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Concernant le droit de se marier, quelle proposition est correcte ?",
+    "choix": [
+      "La famille peut imposer un mariage",
+      "Le mariage exige le libre consentement des deux futurs époux",
+      "On peut se marier dès l'âge de 15 ans",
+      "Le mariage est réservé aux couples homme-femme"
+    ],
+    "bonne": 1,
+    "explication": "Il n'y a pas de mariage sans consentement libre : le mariage forcé est interdit. Il faut avoir au moins 18 ans. Depuis 2013, deux personnes de même sexe peuvent se marier.",
+    "reference": "Code civil, art. 143, 144 et 146"
+  },
+  {
+    "id": "dro-034",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Laquelle de ces citations est inscrite dans la Déclaration des Droits de l'homme et du Citoyen de 1789 ?",
+    "choix": [
+      "« Les hommes naissent et demeurent libres et égaux en droits »",
+      "« L'État, c'est moi »",
+      "« Je pense, donc je suis »",
+      "« Travail, famille, patrie »"
+    ],
+    "bonne": 0,
+    "explication": "C'est le début de l'article 1er de la Déclaration de 1789. Il affirme que tous les êtres humains ont les mêmes droits dès leur naissance.",
+    "reference": "DDHC, art. 1er"
+  },
+  {
+    "id": "dro-035",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Le recours à l'avortement est-il autorisé ?",
+    "choix": [
+      "Non, il est interdit en France",
+      "Oui, mais seulement avec l'accord du mari",
+      "Oui, mais seulement pour les femmes françaises",
+      "Oui, jusqu'à 14 semaines de grossesse"
+    ],
+    "bonne": 3,
+    "explication": "L'interruption volontaire de grossesse (IVG) est légale en France jusqu'à 14 semaines de grossesse. Depuis 2024, la liberté de recourir à l'IVG est inscrite dans la Constitution.",
+    "reference": "Code de la santé publique, art. L2212-1 ; Constitution, art. 34"
+  },
+  {
+    "id": "dro-036",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Que contient la Constitution ?",
+    "choix": [
+      "La liste de tous les impôts à payer",
+      "Le règlement intérieur des écoles",
+      "Les horaires d'ouverture des services publics",
+      "Les règles d'organisation des pouvoirs et les droits et libertés fondamentaux"
+    ],
+    "bonne": 3,
+    "explication": "La Constitution organise les pouvoirs (président, gouvernement, Parlement, justice) et garantit les droits et libertés. Son préambule renvoie à la Déclaration de 1789, au préambule de 1946 et à la Charte de l'environnement.",
+    "reference": "Constitution du 4 octobre 1958"
+  },
+  {
+    "id": "dro-037",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Que garantit la liberté de la presse ?",
+    "choix": [
+      "Le droit du gouvernement de contrôler les journaux",
+      "Le droit des journalistes d'informer librement, sans censure",
+      "L'obligation pour chacun d'acheter un journal",
+      "Le droit de publier n'importe quoi sans aucune limite"
+    ],
+    "bonne": 1,
+    "explication": "Les journaux et les médias peuvent publier des informations et des opinions sans autorisation préalable de l'État. Ils doivent cependant respecter la loi (pas de diffamation, pas d'appel à la haine).",
+    "reference": "Loi du 29 juillet 1881 sur la liberté de la presse"
+  },
+  {
+    "id": "dro-038",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Que prévoit la Charte de l'environnement ?",
+    "choix": [
+      "Le droit de vivre dans un environnement sain et le devoir de le protéger",
+      "L'obligation d'avoir une voiture électrique",
+      "L'interdiction de toute activité industrielle",
+      "Le droit de polluer si on paie une taxe"
+    ],
+    "bonne": 0,
+    "explication": "La Charte de l'environnement de 2004 fait partie de la Constitution depuis 2005. Elle dit que chacun a le droit de vivre dans un environnement équilibré et respectueux de la santé, et doit participer à sa préservation.",
+    "reference": "Charte de l'environnement, art. 1er et 2"
+  },
+  {
+    "id": "dro-039",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Que signifie la dignité humaine ?",
+    "choix": [
+      "Certaines personnes valent plus que d'autres",
+      "Seuls les citoyens français doivent être respectés",
+      "Chacun doit avoir le même métier",
+      "Toute personne doit être respectée et ne peut pas être traitée comme un objet"
+    ],
+    "bonne": 3,
+    "explication": "La dignité humaine est un principe fondamental : chaque être humain a de la valeur. Il est interdit d'humilier, d'exploiter ou de maltraiter une personne.",
+    "reference": "Code civil, art. 16"
+  },
+  {
+    "id": "dro-040",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Que signifie le droit de manifester ?",
+    "choix": [
+      "Le droit de casser des biens pour se faire entendre",
+      "Le droit de bloquer une route sans aucune règle",
+      "Le droit de se rassembler dans la rue pour exprimer une opinion, dans le respect de la loi",
+      "L'obligation de participer aux défilés officiels"
+    ],
+    "bonne": 2,
+    "explication": "Manifester permet d'exprimer collectivement une opinion sur la voie publique. Les organisateurs doivent en principe déclarer la manifestation en préfecture ou en mairie, et les violences restent interdites.",
+    "reference": "Code de la sécurité intérieure, art. L211-1"
+  },
+  {
+    "id": "dro-041",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Que signifie PMA ?",
+    "choix": [
+      "Procréation médicalement assistée",
+      "Protection maternelle et allaitement",
+      "Prestation médicale d'assurance",
+      "Prévention des maladies de l'adulte"
+    ],
+    "bonne": 0,
+    "explication": "La PMA, que la loi appelle aussi « assistance médicale à la procréation », regroupe les techniques médicales qui aident à avoir un enfant. Depuis la loi de bioéthique de 2021, elle est ouverte aux couples de femmes et aux femmes seules.",
+    "reference": "Code de la santé publique, art. L2141-1"
+  },
+  {
+    "id": "dro-042",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel texte est le plus difficile à modifier ?",
+    "choix": [
+      "La Constitution",
+      "Une loi ordinaire",
+      "Un décret du gouvernement",
+      "Un arrêté du maire"
+    ],
+    "bonne": 0,
+    "explication": "La Constitution est le texte le plus important. Pour la modifier, il faut une procédure spéciale : un vote du Parlement réuni en Congrès à la majorité des 3/5, ou un référendum.",
+    "reference": "Constitution, art. 89"
+  },
+  {
+    "id": "dro-043",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle liberté permet à une personne de croire en la religion de son choix ?",
+    "choix": [
+      "La liberté de circulation",
+      "La liberté de la presse",
+      "La liberté du commerce",
+      "La liberté de conscience"
+    ],
+    "bonne": 3,
+    "explication": "La liberté de conscience permet de choisir sa religion, d'en changer ou de ne pas en avoir. La République garantit aussi le libre exercice des cultes, dans le respect de l'ordre public.",
+    "reference": "Loi du 9 décembre 1905, art. 1er ; DDHC, art. 10"
+  },
+  {
+    "id": "dro-044",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est-ce que le droit de grève ?",
+    "choix": [
+      "Le droit de l'employeur de fermer l'entreprise sans raison",
+      "Le droit de ne pas venir travailler sans prévenir personne",
+      "Le droit des salariés d'arrêter collectivement le travail pour défendre leurs revendications",
+      "L'obligation de manifester une fois par an"
+    ],
+    "bonne": 2,
+    "explication": "Le droit de grève est reconnu par la Constitution (préambule de 1946). Les salariés peuvent cesser le travail ensemble pour défendre leurs demandes ; ils ne sont pas payés pendant la grève.",
+    "reference": "Préambule de la Constitution de 1946, al. 7"
+  },
+  {
+    "id": "dro-045",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est-ce que la Constitution ?",
+    "choix": [
+      "Un code qui fixe les règles de la route",
+      "Le texte le plus important de l'État, qui organise les pouvoirs et garantit les libertés",
+      "Un traité signé par les pays de l'Union européenne",
+      "Un règlement écrit par chaque mairie"
+    ],
+    "bonne": 1,
+    "explication": "La Constitution est la loi fondamentale de la France. Toutes les autres lois doivent la respecter. La Constitution actuelle date du 4 octobre 1958.",
+    "reference": "Constitution du 4 octobre 1958"
+  },
+  {
+    "id": "dro-046",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qui peut demander à avorter ?",
+    "choix": [
+      "Seulement une femme mariée, avec l'accord de son mari",
+      "Toute femme enceinte, majeure ou mineure, qui ne souhaite pas poursuivre sa grossesse",
+      "Seulement une femme de nationalité française",
+      "Seulement une femme âgée de plus de 25 ans"
+    ],
+    "bonne": 1,
+    "explication": "L'IVG est un droit de la femme elle-même, quels que soient son âge, sa situation familiale ou sa nationalité. Une mineure peut avorter sans l'accord de ses parents ; elle se fait alors accompagner par un adulte de son choix.",
+    "reference": "Code de la santé publique, art. L2212-1 et L2212-7"
+  },
+  {
+    "id": "dro-047",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Une femme majeure de nationalité française a-t-elle le droit de voter aux élections ?",
+    "choix": [
+      "Non, seuls les hommes peuvent voter",
+      "Oui, mais seulement avec l'accord de son mari",
+      "Oui, mais seulement aux élections municipales",
+      "Oui, comme les hommes, depuis 1944"
+    ],
+    "bonne": 3,
+    "explication": "Les femmes ont obtenu le droit de vote en 1944 et ont voté pour la première fois en 1945. Aujourd'hui, femmes et hommes ont exactement les mêmes droits politiques.",
+    "reference": "Ordonnance du 21 avril 1944 ; Constitution, art. 3"
+  },
+  {
+    "id": "dro-048",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Concernant l'utilisation des réseaux sociaux, quelle proposition est correcte ?",
+    "choix": [
+      "Tout est permis car internet est un espace virtuel",
+      "On peut publier la photo de quelqu'un sans son accord",
+      "Les insultes et les propos haineux y sont punis par la loi, comme ailleurs",
+      "Les messages anonymes ne sont jamais punis"
+    ],
+    "bonne": 2,
+    "explication": "La loi s'applique aussi sur internet. Injurier, harceler, diffamer ou appeler à la haine sur les réseaux sociaux est puni, même avec un pseudonyme. Il faut aussi respecter le droit à l'image des autres.",
+    "reference": "Loi du 29 juillet 1881 ; Code civil, art. 9"
+  },
+  {
+    "id": "dro-049",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Jeter un mégot par terre est :",
+    "choix": [
+      "autorisé car c'est un petit déchet",
+      "interdit et puni d'une amende",
+      "autorisé dans la rue mais pas dans un parc",
+      "un crime jugé par la cour d'assises"
+    ],
+    "bonne": 1,
+    "explication": "Jeter un mégot sur la voie publique est un abandon de déchet, donc une contravention punie d'une amende. Les mégots polluent beaucoup l'eau et la nature.",
+    "reference": "Code pénal (contraventions)"
+  },
+  {
+    "id": "dro-050",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "L'État peut-il limiter les droits et libertés ?",
+    "choix": [
+      "Oui, si la loi le prévoit, pour protéger l'ordre public ou les droits des autres",
+      "Non, jamais, les libertés sont sans limites",
+      "Oui, chaque fois que le gouvernement le souhaite",
+      "Oui, seulement pour les personnes étrangères"
+    ],
+    "bonne": 0,
+    "explication": "Les libertés peuvent être limitées, mais seulement par la loi et pour une bonne raison : la sécurité, la santé publique, la tranquillité ou les droits des autres. Le juge contrôle ces limites.",
+    "reference": "DDHC, art. 4 et 5"
+  },
+  {
+    "id": "dro-051",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Parmi ces actions, laquelle permet d'adopter une attitude respectueuse de l’environnement ?",
+    "choix": [
+      "Laisser les lumières allumées en partant",
+      "Jeter ses vieux médicaments dans l'évier",
+      "Trier ses déchets",
+      "Laisser couler l'eau en se brossant les dents"
+    ],
+    "bonne": 2,
+    "explication": "Trier ses déchets permet de les recycler et de réduire la pollution. Économiser l'eau et l'électricité est aussi un geste utile pour l'environnement.",
+    "reference": "Charte de l'environnement, art. 2"
+  },
+  {
+    "id": "dro-052",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle proposition constitue une obligation ?",
+    "choix": [
+      "Adhérer à un parti politique",
+      "Pratiquer une religion",
+      "Payer ses impôts",
+      "Être membre d'une association"
+    ],
+    "bonne": 2,
+    "explication": "Payer ses impôts est une obligation pour tous, selon ses moyens. Les impôts financent les services publics (écoles, hôpitaux, routes). Adhérer à un parti, une association ou une religion est un libre choix.",
+    "reference": "DDHC, art. 13"
+  },
+  {
+    "id": "dro-053",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Pour quel motif peut-on limiter la liberté d'expression ?",
+    "choix": [
+      "Pour interdire les critiques contre le gouvernement",
+      "Pour punir l'injure, la diffamation ou l'appel à la haine",
+      "Pour empêcher les gens de parler de religion",
+      "Pour interdire les opinions minoritaires"
+    ],
+    "bonne": 1,
+    "explication": "La liberté d'expression est large, mais la loi punit ses abus : insulter, accuser faussement quelqu'un ou appeler à la haine ou à la violence. Critiquer le gouvernement reste un droit.",
+    "reference": "DDHC, art. 11 ; loi du 29 juillet 1881"
+  },
+  {
+    "id": "dro-054",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Pourquoi doit-on trier ses déchets ?",
+    "choix": [
+      "Pour permettre le recyclage et protéger l'environnement",
+      "Pour que les poubelles soient plus lourdes",
+      "Pour payer moins d'impôt sur le revenu",
+      "Parce que c'est une tradition religieuse"
+    ],
+    "bonne": 0,
+    "explication": "Le tri permet de recycler le verre, le papier, le plastique ou le métal pour fabriquer de nouveaux objets. Il réduit les déchets enfouis ou brûlés et protège la nature.",
+    "reference": "Code de l'environnement, art. L541-1"
+  },
+  {
+    "id": "dro-055",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Que doit-on faire face aux ordres des policiers ou gendarmes ?",
+    "choix": [
+      "Les ignorer si on est pressé",
+      "S'enfuir pour éviter un contrôle",
+      "S'opposer à eux par la force",
+      "Les respecter et rester calme, même si on n'est pas d'accord"
+    ],
+    "bonne": 3,
+    "explication": "Il faut obéir aux ordres des policiers et des gendarmes. Refuser d'obtempérer ou résister avec violence (la rébellion) est une infraction. Si on pense avoir été mal traité, on peut ensuite porter plainte ou saisir le Défenseur des droits.",
+    "reference": "Code pénal, art. 433-6 ; Code de la route, art. L233-1"
+  },
+  {
+    "id": "dro-056",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel est un exemple d’assistance à personne en danger ?",
+    "choix": [
+      "Continuer son chemin sans s'arrêter",
+      "Prendre une photo de la personne",
+      "Attendre que la personne aille mieux seule",
+      "Appeler les secours quand une personne fait un malaise dans la rue"
+    ],
+    "bonne": 3,
+    "explication": "La loi oblige à aider une personne en danger, si on peut le faire sans risque pour soi ou pour les autres. Appeler le 15, le 18 ou le 112 suffit souvent.",
+    "reference": "Code pénal, art. 223-6"
+  },
+  {
+    "id": "dro-057",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel exemple illustre une limitation de liberté pour protéger l'intérêt général ?",
+    "choix": [
+      "Interdire à une personne de prier chez elle",
+      "Le confinement décidé pendant une épidémie",
+      "Interdire une opinion politique",
+      "Lire le courrier de son voisin"
+    ],
+    "bonne": 1,
+    "explication": "Pendant l'épidémie de Covid-19, en 2020, la liberté d'aller et venir a été limitée pour protéger la santé de tous. Ces mesures, comme le confinement, étaient encadrées par la loi (état d'urgence sanitaire) et contrôlées par le juge.",
+    "reference": "Code de la santé publique, art. L3131-12"
+  },
+  {
+    "id": "dro-058",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est l’attitude à avoir lorsque qu'on est témoin de violences ?",
+    "choix": [
+      "Appeler la police (17) ou les secours, sans se mettre en danger",
+      "Ne rien faire, cela ne nous regarde pas",
+      "Filmer la scène et la publier sur internet",
+      "Frapper l'agresseur pour se venger"
+    ],
+    "bonne": 0,
+    "explication": "Un témoin doit agir pour protéger la victime, sans se mettre en danger : appeler le 17 ou le 112, puis témoigner auprès de la police. Ne rien faire peut être puni.",
+    "reference": "Code pénal, art. 223-6"
+  },
+  {
+    "id": "dro-059",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle obligation concerne toutes les personnes résidant en France quelle que soit leur nationalité ?",
+    "choix": [
+      "Voter à toutes les élections",
+      "Pratiquer la religion de la majorité",
+      "Parler uniquement français à la maison",
+      "Respecter les lois françaises"
+    ],
+    "bonne": 3,
+    "explication": "Toute personne qui vit en France, française ou étrangère, doit respecter les lois de la République. Le vote aux élections nationales est réservé aux citoyens français et n'est pas obligatoire.",
+    "reference": "Code civil, art. 3"
+  },
+  {
+    "id": "dro-060",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle proposition représente un exemple de crime ?",
+    "choix": [
+      "Un vol dans un magasin",
+      "Un stationnement interdit",
+      "Un meurtre",
+      "Un excès de vitesse léger"
+    ],
+    "bonne": 2,
+    "explication": "Le meurtre est un crime, la catégorie d'infraction la plus grave, jugée par la cour d'assises. Le vol simple est un délit, le stationnement interdit et un petit excès de vitesse sont des contraventions.",
+    "reference": "Code pénal, art. 221-1"
+  },
+  {
+    "id": "dro-061",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle proposition représente un exemple de délit ?",
+    "choix": [
+      "Un vol dans un magasin",
+      "Un meurtre",
+      "Un stationnement interdit",
+      "Un viol"
+    ],
+    "bonne": 0,
+    "explication": "Le vol simple est un délit, jugé par le tribunal correctionnel. Le meurtre et le viol sont des crimes. Le stationnement interdit est une contravention.",
+    "reference": "Code pénal, art. 311-3"
+  },
+  {
+    "id": "dro-062",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qui veille au maintien de l’ordre public ?",
+    "choix": [
+      "La police et la gendarmerie nationales",
+      "Les associations de quartier",
+      "Les syndicats de salariés",
+      "Les partis politiques"
+    ],
+    "bonne": 0,
+    "explication": "La police et la gendarmerie, placées sous l'autorité du ministre de l'Intérieur et des préfets, assurent la sécurité et l'ordre public. Le maire a aussi des pouvoirs de police dans sa commune.",
+    "reference": "Code de la sécurité intérieure, art. L111-1"
+  },
+  {
+    "id": "dro-063",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "S'agissant des déchets, quelle proposition est correcte ?",
+    "choix": [
+      "On peut déposer ses déchets n'importe où la nuit",
+      "Les déchets peuvent être brûlés partout librement",
+      "Le tri des déchets est réservé aux entreprises",
+      "Il est interdit d'abandonner ses déchets dans la rue ou dans la nature"
+    ],
+    "bonne": 3,
+    "explication": "Abandonner des déchets sur la voie publique ou dans la nature est puni d'une amende. Il faut utiliser les poubelles, trier et apporter les gros objets à la déchetterie.",
+    "reference": "Code pénal (contraventions) ; Code de l'environnement, art. L541-3"
+  },
+  {
+    "id": "dro-064",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Qu'est-ce qu'un juré de cour d'assises ?",
+    "choix": [
+      "Un avocat choisi par la personne accusée",
+      "Un policier chargé de l'enquête",
+      "Un citoyen tiré au sort pour juger des crimes avec des magistrats",
+      "Un élu qui vote les lois pénales"
+    ],
+    "bonne": 2,
+    "explication": "Les jurés sont des citoyens français inscrits sur les listes électorales et tirés au sort. Ils jugent les crimes à la cour d'assises avec des juges professionnels. Être juré est un devoir civique.",
+    "reference": "Code de procédure pénale, art. 254 et suivants"
+  },
+  {
+    "id": "dro-065",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Quelles sont les trois catégories d'infractions en France ?",
+    "choix": [
+      "La faute, l'erreur et l'accident",
+      "La contravention, le délit et le crime",
+      "L'amende, la prison et le sursis",
+      "L'incivilité, le conflit et la plainte"
+    ],
+    "bonne": 1,
+    "explication": "Le droit pénal classe les infractions selon leur gravité : la contravention (la moins grave), le délit, puis le crime (le plus grave).",
+    "reference": "Code pénal, art. 111-1"
+  },
+  {
+    "id": "dro-066",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "L'ordre public protège notamment :",
+    "choix": [
+      "la richesse, la religion, la tradition et la famille",
+      "la sécurité, la tranquillité, la salubrité et la dignité",
+      "le commerce, l'industrie, l'agriculture et le tourisme",
+      "la langue, la culture, le sport et les loisirs"
+    ],
+    "bonne": 1,
+    "explication": "L'ordre public permet de vivre ensemble : la sécurité des personnes, la tranquillité (pas de bruit excessif), la salubrité (l'hygiène et la santé) et le respect de la dignité humaine. Les libertés peuvent être limitées pour le protéger.",
+    "reference": "Code général des collectivités territoriales, art. L2212-2"
+  },
+  {
+    "id": "dro-067",
+    "theme": "droits",
+    "notion": "obligations",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "À quoi servent les cotisations sociales payées sur les salaires ?",
+    "choix": [
+      "À payer le salaire des députés",
+      "À financer les partis politiques",
+      "À rembourser les dettes des entreprises",
+      "À financer la protection sociale : santé, retraite, chômage, famille"
+    ],
+    "bonne": 3,
+    "explication": "Les cotisations sociales sont prélevées sur les salaires. Elles financent la Sécurité sociale et l'assurance chômage : remboursement des soins, retraites, allocations. C'est une forme de solidarité entre tous.",
+    "reference": "Code de la sécurité sociale"
+  },
+  {
+    "id": "dro-068",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Que signifie le droit à l'intégrité physique ?",
+    "choix": [
+      "Chaque personne doit faire du sport régulièrement",
+      "L'État choisit les soins de chaque habitant",
+      "Personne n'a le droit de porter atteinte au corps d'une autre personne",
+      "Les parents peuvent frapper leurs enfants pour les éduquer"
+    ],
+    "bonne": 2,
+    "explication": "Le corps humain est protégé par la loi : les violences, y compris dans la famille, sont interdites. Depuis 2019, la loi interdit aussi les violences éducatives, comme les gifles et les fessées.",
+    "reference": "Code civil, art. 16-1 et 371-1"
+  },
+  {
+    "id": "dro-069",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Le préambule de la Constitution de 1958 fait référence à quels textes ?",
+    "choix": [
+      "Le Code civil de 1804, la loi de 1905 et le traité de Rome",
+      "La Déclaration de 1789, le préambule de 1946 et la Charte de l'environnement de 2004",
+      "L'édit de Nantes, le Code civil et le traité de Maastricht",
+      "La Déclaration de 1789, la loi de 1905 et le Code du travail"
+    ],
+    "bonne": 1,
+    "explication": "Ces trois textes, avec la Constitution, forment le « bloc de constitutionnalité ». La Charte de l'environnement de 2004 y a été ajoutée en 2005.",
+    "reference": "Constitution du 4 octobre 1958, préambule"
+  },
+  {
+    "id": "dro-070",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Depuis 2007, que dit la Constitution au sujet de la peine de mort ?",
+    "choix": [
+      "Nul ne peut être condamné à la peine de mort",
+      "La peine de mort est réservée aux crimes de guerre",
+      "Le président peut rétablir la peine de mort",
+      "Chaque région décide de la peine de mort"
+    ],
+    "bonne": 0,
+    "explication": "La peine de mort a été abolie par la loi en 1981. En 2007, son interdiction a été inscrite dans la Constitution (article 66-1), ce qui la rend encore plus difficile à rétablir.",
+    "reference": "Constitution, art. 66-1"
+  },
+  {
+    "id": "dro-071",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Depuis quelle année deux personnes de même sexe peuvent-elles se marier en France ?",
+    "choix": [
+      "1981",
+      "1999",
+      "2013",
+      "2021"
+    ],
+    "bonne": 2,
+    "explication": "La loi du 17 mai 2013 a ouvert le mariage aux couples de personnes de même sexe. Le PACS, créé en 1999, est une autre forme d'union, différente du mariage.",
+    "reference": "Loi du 17 mai 2013 ; Code civil, art. 143"
+  },
+  {
+    "id": "dro-072",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Quelle liberté a été inscrite dans la Constitution en 2024 ?",
+    "choix": [
+      "La liberté de choisir son médecin traitant",
+      "La liberté de circuler dans l'Union européenne",
+      "La liberté de recourir à l'interruption volontaire de grossesse (IVG)",
+      "La liberté de créer une entreprise"
+    ],
+    "bonne": 2,
+    "explication": "En mars 2024, le Parlement réuni en Congrès a inscrit dans la Constitution la liberté garantie à la femme de recourir à une IVG. La France est le premier pays à l'avoir fait.",
+    "reference": "Loi constitutionnelle du 8 mars 2024 ; Constitution, art. 34"
+  },
+  {
+    "id": "dro-073",
+    "theme": "droits",
+    "notion": "droits-fondamentaux",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Depuis 2021, à qui la PMA (procréation médicalement assistée) est-elle aussi ouverte ?",
+    "choix": [
+      "Uniquement aux couples mariés",
+      "Aux couples de femmes et aux femmes seules",
+      "Uniquement aux femmes de plus de 50 ans",
+      "Aux personnes de nationalité française seulement"
+    ],
+    "bonne": 1,
+    "explication": "Avant 2021, la PMA était réservée aux couples formés d'un homme et d'une femme. La loi de bioéthique du 2 août 2021 l'a ouverte aux couples de femmes et aux femmes non mariées.",
+    "reference": "Loi du 2 août 2021 relative à la bioéthique"
+  }
+]

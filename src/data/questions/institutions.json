@@ -1,0 +1,1774 @@
+[
+  {
+    "id": "ins-001",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qui nomme le Premier ministre ?",
+    "choix": [
+      "Le président du Sénat",
+      "Le président de la République",
+      "Les députés, par un vote",
+      "Le Conseil constitutionnel"
+    ],
+    "bonne": 1,
+    "explication": "Le président de la République choisit et nomme le Premier ministre. Le Premier ministre propose ensuite les autres ministres au président.",
+    "reference": "Constitution, art. 8"
+  },
+  {
+    "id": "ins-002",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Le Parlement est composé :",
+    "choix": [
+      "de l'Assemblée nationale et du gouvernement",
+      "du Sénat et du Conseil constitutionnel",
+      "des maires et des préfets",
+      "de l'Assemblée nationale et du Sénat"
+    ],
+    "bonne": 3,
+    "explication": "Le Parlement a deux chambres : l'Assemblée nationale (les députés) et le Sénat (les sénateurs). Ensemble, ils votent les lois.",
+    "reference": "Constitution, art. 24"
+  },
+  {
+    "id": "ins-003",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est-ce que le pouvoir exécutif ? Le pouvoir :",
+    "choix": [
+      "de faire appliquer les lois",
+      "de voter les lois",
+      "de juger les personnes",
+      "de contrôler les journaux"
+    ],
+    "bonne": 0,
+    "explication": "Le pouvoir exécutif « exécute », c'est-à-dire fait appliquer les lois. Il appartient au président de la République et au gouvernement.",
+    "reference": "Constitution, art. 20 et 21"
+  },
+  {
+    "id": "ins-004",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Les dirigeants sont élus par les citoyens dans :",
+    "choix": [
+      "une monarchie absolue",
+      "une dictature",
+      "une démocratie",
+      "un régime militaire"
+    ],
+    "bonne": 2,
+    "explication": "Dans une démocratie, le pouvoir vient du peuple : les citoyens choisissent leurs dirigeants par des élections libres. La France est une République démocratique.",
+    "reference": "Constitution, art. 1er et 3"
+  },
+  {
+    "id": "ins-005",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "A-t-on le droit de ne pas respecter une loi ?",
+    "choix": [
+      "Oui, si on n'est pas d'accord avec elle",
+      "Oui, si sa religion l'interdit",
+      "Non, la loi s'applique à tous",
+      "Oui, si on est de nationalité étrangère"
+    ],
+    "bonne": 2,
+    "explication": "La loi s'impose à toutes les personnes qui vivent en France, même si elles ne sont pas d'accord. On peut demander à changer une loi, par exemple par le vote, mais on doit la respecter.",
+    "reference": "DDHC 1789, art. 6"
+  },
+  {
+    "id": "ins-006",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui doit respecter la loi ?",
+    "choix": [
+      "Tout le monde, y compris les dirigeants",
+      "Seulement les citoyens français",
+      "Seulement les personnes majeures",
+      "Tout le monde, sauf les élus"
+    ],
+    "bonne": 0,
+    "explication": "Dans un État de droit, la loi s'applique à tous : habitants, élus, ministres et président. Personne n'est au-dessus des lois.",
+    "reference": "DDHC 1789, art. 6"
+  },
+  {
+    "id": "ins-007",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel est le rôle de l'autorité judiciaire ?",
+    "choix": [
+      "Voter les lois et le budget",
+      "Diriger la politique du pays",
+      "Organiser les élections municipales",
+      "Juger les conflits et sanctionner les infractions"
+    ],
+    "bonne": 3,
+    "explication": "Les juges règlent les conflits entre personnes et sanctionnent ceux qui ne respectent pas la loi. La Constitution fait aussi de l'autorité judiciaire la gardienne de la liberté individuelle.",
+    "reference": "Constitution, art. 64 et 66"
+  },
+  {
+    "id": "ins-008",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel pouvoir détient un juge ? Le pouvoir :",
+    "choix": [
+      "législatif",
+      "judiciaire",
+      "exécutif",
+      "municipal"
+    ],
+    "bonne": 1,
+    "explication": "Le juge rend la justice : il détient le pouvoir judiciaire. Il est indépendant du gouvernement et du Parlement.",
+    "reference": "Constitution, titre VIII"
+  },
+  {
+    "id": "ins-009",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "L'autorité judiciaire est exercée par :",
+    "choix": [
+      "les magistrats",
+      "les préfets",
+      "les députés",
+      "les maires"
+    ],
+    "bonne": 0,
+    "explication": "Les magistrats (juges et procureurs) exercent l'autorité judiciaire. Les préfets, les députés et les maires ne rendent pas la justice.",
+    "reference": "Constitution, art. 64 et 65"
+  },
+  {
+    "id": "ins-010",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Que se passe-t-il si un ministre ne respecte pas la loi ?",
+    "choix": [
+      "Rien, car il est protégé par sa fonction",
+      "Il doit seulement s'excuser à la télévision",
+      "Il peut être jugé et condamné",
+      "Il est jugé par le président de la République"
+    ],
+    "bonne": 2,
+    "explication": "Un ministre doit respecter la loi comme tout le monde. S'il commet une infraction, il peut être poursuivi et condamné. Pour les actes liés à ses fonctions, il est jugé par la Cour de justice de la République.",
+    "reference": "Constitution, art. 68-1"
+  },
+  {
+    "id": "ins-011",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui est élu lors des élections législatives ?",
+    "choix": [
+      "Les sénateurs",
+      "Les députés",
+      "Le président de la République",
+      "Les conseillers municipaux"
+    ],
+    "bonne": 1,
+    "explication": "Les élections législatives servent à élire les 577 députés de l'Assemblée nationale. « Législatif » vient de « loi » : les députés votent les lois.",
+    "reference": "Code électoral"
+  },
+  {
+    "id": "ins-012",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Combien de députés composent l’Assemblée nationale ?",
+    "choix": [
+      "348",
+      "101",
+      "925",
+      "577"
+    ],
+    "bonne": 3,
+    "explication": "L'Assemblée nationale compte 577 députés, élus pour 5 ans. Le Sénat, lui, compte 348 sénateurs.",
+    "reference": "Constitution, art. 24"
+  },
+  {
+    "id": "ins-013",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quand sont élus les sénateurs ?",
+    "choix": [
+      "Tous les ans, pour un tiers des sièges",
+      "Tous les 3 ans, pour la moitié des sièges",
+      "En même temps que le président de la République",
+      "Le même jour que les députés"
+    ],
+    "bonne": 1,
+    "explication": "Les sénateurs sont élus pour 6 ans, mais le Sénat est renouvelé par moitié. Ainsi, une élection sénatoriale a lieu tous les 3 ans, pour la moitié des sièges.",
+    "reference": "Code électoral, art. LO275 et LO276"
+  },
+  {
+    "id": "ins-014",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui est élu lors des élections municipales ?",
+    "choix": [
+      "Le préfet",
+      "Les députés",
+      "Les sénateurs",
+      "Les conseillers municipaux"
+    ],
+    "bonne": 3,
+    "explication": "Aux élections municipales, les électeurs élisent les conseillers municipaux. Ensuite, le conseil municipal élit le maire parmi ses membres.",
+    "reference": "Code général des collectivités territoriales, art. L2122-4"
+  },
+  {
+    "id": "ins-015",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui est élu lors des élections présidentielles ?",
+    "choix": [
+      "Le président de la République",
+      "Le Premier ministre",
+      "Le président de l'Assemblée nationale",
+      "Les ministres"
+    ],
+    "bonne": 0,
+    "explication": "L'élection présidentielle permet aux citoyens d'élire directement le président de la République. Le Premier ministre, lui, est nommé par le président.",
+    "reference": "Constitution, art. 6 et 7"
+  },
+  {
+    "id": "ins-016",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "À partir de quel âge a-t-on le droit de voter ?",
+    "choix": [
+      "16 ans",
+      "21 ans",
+      "18 ans",
+      "25 ans"
+    ],
+    "bonne": 2,
+    "explication": "En France, on peut voter à partir de 18 ans, l'âge de la majorité, si l'on est citoyen français et inscrit sur les listes électorales. La majorité est à 18 ans depuis 1974.",
+    "reference": "Code électoral, art. L2"
+  },
+  {
+    "id": "ins-017",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Pour combien de temps est élu le président de la République française ?",
+    "choix": [
+      "7 ans",
+      "4 ans",
+      "5 ans",
+      "6 ans"
+    ],
+    "bonne": 2,
+    "explication": "Le président est élu pour 5 ans : c'est le quinquennat, en place depuis 2002 (avant, c'était 7 ans). Il ne peut pas faire plus de deux mandats de suite.",
+    "reference": "Constitution, art. 6"
+  },
+  {
+    "id": "ins-018",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Pour combien de temps sont élus les députés ?",
+    "choix": [
+      "5 ans",
+      "6 ans",
+      "4 ans",
+      "9 ans"
+    ],
+    "bonne": 0,
+    "explication": "Les députés sont élus pour 5 ans au suffrage universel direct. L'Assemblée nationale peut toutefois être dissoute plus tôt par le président.",
+    "reference": "Code électoral, art. LO121"
+  },
+  {
+    "id": "ins-019",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Pour combien de temps sont élus les sénateurs ?",
+    "choix": [
+      "5 ans",
+      "3 ans",
+      "9 ans",
+      "6 ans"
+    ],
+    "bonne": 3,
+    "explication": "Les sénateurs sont élus pour 6 ans. Le Sénat est renouvelé par moitié tous les 3 ans.",
+    "reference": "Code électoral, art. LO275"
+  },
+  {
+    "id": "ins-020",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui possède le pouvoir exécutif ?",
+    "choix": [
+      "Le Parlement",
+      "Le président de la République et le gouvernement",
+      "Les juges",
+      "Le Conseil constitutionnel"
+    ],
+    "bonne": 1,
+    "explication": "Le pouvoir exécutif, qui fait appliquer les lois, appartient au président de la République et au gouvernement (Premier ministre et ministres).",
+    "reference": "Constitution, titres II et III"
+  },
+  {
+    "id": "ins-021",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle condition est nécessaire pour voter aux élections ?",
+    "choix": [
+      "Avoir la nationalité française",
+      "Être propriétaire de son logement",
+      "Avoir un emploi",
+      "Être marié"
+    ],
+    "bonne": 0,
+    "explication": "Pour voter, il faut en principe être de nationalité française, majeur et ne pas être privé de ses droits civiques. Exception : les citoyens d'un autre pays de l'Union européenne qui vivent en France peuvent voter aux élections municipales et européennes.",
+    "reference": "Constitution, art. 3 et 88-3 ; Code électoral, art. L2"
+  },
+  {
+    "id": "ins-022",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qui peut voter aux élections en France ?",
+    "choix": [
+      "Toutes les personnes qui vivent en France depuis 5 ans",
+      "Seulement les personnes qui paient des impôts",
+      "Les Français majeurs qui ont leurs droits civiques",
+      "Tous les étrangers qui ont une carte de résident"
+    ],
+    "bonne": 2,
+    "explication": "Pour la plupart des élections, le droit de vote est réservé aux citoyens français majeurs qui ne sont pas privés de leurs droits civiques. Les citoyens d'un autre pays de l'UE vivant en France peuvent voter seulement aux municipales et aux européennes.",
+    "reference": "Constitution, art. 3 et 88-3"
+  },
+  {
+    "id": "ins-023",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Que signifie « suffrage universel » ?",
+    "choix": [
+      "Seuls les hommes ont le droit de voter",
+      "Tous les citoyens majeurs ont le droit de voter",
+      "Seules les personnes riches peuvent voter",
+      "Le monde entier vote pour le président"
+    ],
+    "bonne": 1,
+    "explication": "Le suffrage universel veut dire que tous les citoyens majeurs peuvent voter, sans condition de richesse, de sexe ou de diplôme. En France, les femmes votent depuis 1944.",
+    "reference": "Constitution, art. 3"
+  },
+  {
+    "id": "ins-024",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Concernant les partis politiques, quelle proposition est correcte ?",
+    "choix": [
+      "Un seul parti est autorisé en France",
+      "Ils sont tous créés par le gouvernement",
+      "Il faut être membre d'un parti pour voter",
+      "Ils peuvent se créer et agir librement"
+    ],
+    "bonne": 3,
+    "explication": "La Constitution garantit le pluralisme : plusieurs partis peuvent exister et agir librement. Ils doivent respecter la souveraineté nationale et la démocratie.",
+    "reference": "Constitution, art. 4"
+  },
+  {
+    "id": "ins-025",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel est le rôle des députés ?",
+    "choix": [
+      "Juger les crimes et les délits",
+      "Voter les lois et contrôler le gouvernement",
+      "Diriger les communes",
+      "Nommer le Premier ministre"
+    ],
+    "bonne": 1,
+    "explication": "Les députés discutent et votent les lois. Ils contrôlent aussi l'action du gouvernement, par exemple en lui posant des questions.",
+    "reference": "Constitution, art. 24"
+  },
+  {
+    "id": "ins-026",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "La séparation des pouvoirs est un principe fondamental. Quels sont les trois pouvoirs concernés ?",
+    "choix": [
+      "Législatif, militaire et religieux",
+      "Exécutif, économique et médiatique",
+      "Judiciaire, local et européen",
+      "Législatif, exécutif et judiciaire"
+    ],
+    "bonne": 3,
+    "explication": "Le pouvoir législatif vote les lois, le pouvoir exécutif les fait appliquer et l'autorité judiciaire juge. Les séparer évite qu'une seule personne ait tous les pouvoirs.",
+    "reference": "DDHC 1789, art. 16"
+  },
+  {
+    "id": "ins-027",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui possède le pouvoir législatif ?",
+    "choix": [
+      "Le Parlement",
+      "Le président de la République",
+      "Le Premier ministre",
+      "Les juges"
+    ],
+    "bonne": 0,
+    "explication": "Le pouvoir législatif appartient au Parlement, c'est-à-dire à l'Assemblée nationale et au Sénat. Ce sont eux qui votent les lois.",
+    "reference": "Constitution, art. 24"
+  },
+  {
+    "id": "ins-028",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qui sanctionne l'auteur d'un vol ?",
+    "choix": [
+      "La victime",
+      "Le maire",
+      "Le juge",
+      "Le voisin témoin"
+    ],
+    "bonne": 2,
+    "explication": "En France, on ne se fait pas justice soi-même. C'est le juge qui décide de la sanction. La police ou la gendarmerie peut arrêter l'auteur, mais c'est la justice qui le condamne.",
+    "reference": "Code pénal, art. 311-1 et s."
+  },
+  {
+    "id": "ins-029",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui élit les députés ?",
+    "choix": [
+      "Les sénateurs",
+      "Le président de la République",
+      "Les citoyens électeurs",
+      "Les maires"
+    ],
+    "bonne": 2,
+    "explication": "Les députés sont élus directement par les citoyens : c'est le suffrage universel direct. Chaque député représente une circonscription.",
+    "reference": "Constitution, art. 24"
+  },
+  {
+    "id": "ins-030",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui vote les lois ?",
+    "choix": [
+      "Le Parlement",
+      "Le président de la République",
+      "Le Conseil constitutionnel",
+      "Les préfets"
+    ],
+    "bonne": 0,
+    "explication": "Les lois sont votées par le Parlement, composé de l'Assemblée nationale et du Sénat. Le président promulgue ensuite la loi, c'est-à-dire la signe pour qu'elle s'applique.",
+    "reference": "Constitution, art. 24 et 10"
+  },
+  {
+    "id": "ins-031",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui réside au palais de l'Élysée ?",
+    "choix": [
+      "Le Premier ministre",
+      "Le président du Sénat",
+      "Le maire de Paris",
+      "Le président de la République"
+    ],
+    "bonne": 3,
+    "explication": "Le palais de l'Élysée, à Paris, est la résidence officielle du président de la République. Le Premier ministre travaille à l'hôtel de Matignon."
+  },
+  {
+    "id": "ins-032",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Combien y a-t-il de départements en France ?",
+    "choix": [
+      "96",
+      "101",
+      "18",
+      "577"
+    ],
+    "bonne": 1,
+    "explication": "La France compte 101 départements : 96 en métropole et 5 en outre-mer. Chaque département a un numéro, utilisé par exemple dans les codes postaux."
+  },
+  {
+    "id": "ins-033",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui représente l'État dans un département ?",
+    "choix": [
+      "Le préfet",
+      "Le maire",
+      "Le député",
+      "Le président du conseil départemental"
+    ],
+    "bonne": 0,
+    "explication": "Le préfet représente l'État et le gouvernement dans le département. Il est nommé par le président de la République, il n'est pas élu.",
+    "reference": "Constitution, art. 72"
+  },
+  {
+    "id": "ins-034",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qui dirige la commune ?",
+    "choix": [
+      "Le préfet",
+      "Le député de la circonscription",
+      "Le maire, avec le conseil municipal",
+      "Le président de la région"
+    ],
+    "bonne": 2,
+    "explication": "Le maire dirige la commune avec le conseil municipal. Les habitants élisent le conseil municipal, qui élit ensuite le maire.",
+    "reference": "Code général des collectivités territoriales"
+  },
+  {
+    "id": "ins-035",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Est-ce que le président de la République a tous les pouvoirs ?",
+    "choix": [
+      "Oui, il décide de tout seul",
+      "Non, ses pouvoirs sont limités par la Constitution",
+      "Oui, pendant les deux premières années",
+      "Oui, s'il a la majorité à l'Assemblée"
+    ],
+    "bonne": 1,
+    "explication": "En France, les pouvoirs sont séparés : le Parlement vote les lois et les juges sont indépendants. Le président doit respecter la Constitution.",
+    "reference": "DDHC 1789, art. 16"
+  },
+  {
+    "id": "ins-036",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qui est le préfet ?",
+    "choix": [
+      "Un élu choisi par les habitants",
+      "Le chef de la police municipale",
+      "Le président du conseil départemental",
+      "Le représentant de l'État dans le département"
+    ],
+    "bonne": 3,
+    "explication": "Le préfet est un haut fonctionnaire nommé par le président de la République. Il représente l'État dans le département et dans la région.",
+    "reference": "Constitution, art. 13 et 72"
+  },
+  {
+    "id": "ins-037",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel est le rôle du Parlement ?",
+    "choix": [
+      "Rendre la justice",
+      "Voter les lois et contrôler le gouvernement",
+      "Nommer les préfets",
+      "Diriger l'armée"
+    ],
+    "bonne": 1,
+    "explication": "Le Parlement vote la loi, contrôle l'action du gouvernement et évalue les politiques publiques. Il réunit l'Assemblée nationale et le Sénat.",
+    "reference": "Constitution, art. 24"
+  },
+  {
+    "id": "ins-038",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel est le régime politique de la France aujourd'hui ?",
+    "choix": [
+      "Une monarchie",
+      "Un empire",
+      "Une dictature",
+      "Une République démocratique"
+    ],
+    "bonne": 3,
+    "explication": "La France est une République indivisible, laïque, démocratique et sociale. Le régime actuel est la Ve République, née avec la Constitution de 1958.",
+    "reference": "Constitution, art. 1er"
+  },
+  {
+    "id": "ins-039",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Combien d'États font partie de l'Union européenne au 1er janvier 2025 ?",
+    "choix": [
+      "27",
+      "28",
+      "25",
+      "12"
+    ],
+    "bonne": 0,
+    "explication": "L'Union européenne compte 27 États membres. Ils étaient 28 avant la sortie du Royaume-Uni en 2020. Attention : le drapeau a 12 étoiles, ce n'est pas le nombre de pays."
+  },
+  {
+    "id": "ins-040",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel État n'est pas membre de l'Union européenne ?",
+    "choix": [
+      "La Belgique",
+      "Le Portugal",
+      "La Suisse",
+      "L'Autriche"
+    ],
+    "bonne": 2,
+    "explication": "La Suisse est en Europe et voisine de la France, mais elle n'a jamais adhéré à l'Union européenne. La Belgique, le Portugal et l'Autriche en sont membres."
+  },
+  {
+    "id": "ins-041",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle condition est nécessaire pour voter aux élections européennes ?",
+    "choix": [
+      "Avoir un titre de séjour en France",
+      "Habiter en France depuis 10 ans",
+      "Être citoyen français ou d'un autre pays de l'UE",
+      "Parler au moins deux langues européennes"
+    ],
+    "bonne": 2,
+    "explication": "Pour voter aux élections européennes en France, il faut être majeur et avoir la nationalité française ou celle d'un autre pays de l'Union européenne, et être inscrit sur les listes électorales.",
+    "reference": "TFUE, art. 22"
+  },
+  {
+    "id": "ins-042",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "À quelle fréquence les élections européennes sont-elles organisées ?",
+    "choix": [
+      "Tous les 5 ans",
+      "Tous les 4 ans",
+      "Tous les 6 ans",
+      "Tous les 7 ans"
+    ],
+    "bonne": 0,
+    "explication": "Les députés européens sont élus pour 5 ans. Les dernières élections européennes ont eu lieu en juin 2024.",
+    "reference": "Acte électoral européen de 1976"
+  },
+  {
+    "id": "ins-043",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel pays est un pays fondateur de l'Union européenne ?",
+    "choix": [
+      "L'Espagne",
+      "Le Royaume-Uni",
+      "La Pologne",
+      "L'Italie"
+    ],
+    "bonne": 3,
+    "explication": "Six pays ont fondé la Communauté économique européenne en 1957 (traité de Rome), devenue l'Union européenne : France, Allemagne, Italie, Belgique, Pays-Bas et Luxembourg.",
+    "reference": "Traité de Rome, 1957"
+  },
+  {
+    "id": "ins-044",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est la monnaie utilisée en France ?",
+    "choix": [
+      "Le franc",
+      "L'euro",
+      "Le dollar",
+      "La livre"
+    ],
+    "bonne": 1,
+    "explication": "La France utilise l'euro, comme la plupart des pays de l'Union européenne. Les pièces et billets en euros ont remplacé le franc en 2002."
+  },
+  {
+    "id": "ins-045",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui élit les députés européens ?",
+    "choix": [
+      "Les citoyens de l'Union européenne",
+      "Les gouvernements des États membres",
+      "Les députés de l'Assemblée nationale",
+      "La Commission européenne"
+    ],
+    "bonne": 0,
+    "explication": "Les députés européens sont élus directement par les citoyens des pays de l'Union européenne, tous les 5 ans. Ils siègent au Parlement européen.",
+    "reference": "TUE, art. 14"
+  },
+  {
+    "id": "ins-046",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quand célèbre-t-on la journée de l'Europe ?",
+    "choix": [
+      "Le 14 juillet",
+      "Le 1er janvier",
+      "Le 9 mai",
+      "Le 11 novembre"
+    ],
+    "bonne": 2,
+    "explication": "La journée de l'Europe a lieu le 9 mai. Elle rappelle la déclaration de Robert Schuman du 9 mai 1950, point de départ de la construction européenne."
+  },
+  {
+    "id": "ins-047",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est-ce que l'État de droit ?",
+    "choix": [
+      "Un État où le chef décide seul des lois",
+      "Un État où tout le monde, y compris le pouvoir, respecte la loi",
+      "Un État où seuls les citoyens doivent obéir",
+      "Un État où la religion fixe les règles"
+    ],
+    "bonne": 1,
+    "explication": "Dans un État de droit, la loi s'applique à tous, même aux dirigeants et à l'administration. Des juges indépendants le contrôlent."
+  },
+  {
+    "id": "ins-048",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Le président de la République a commis un crime. Quelle proposition est correcte ?",
+    "choix": [
+      "Il ne pourra jamais être jugé",
+      "Il peut s'accorder lui-même son pardon",
+      "Il peut supprimer le tribunal qui le juge",
+      "Il n'est pas au-dessus des lois et pourra être jugé"
+    ],
+    "bonne": 3,
+    "explication": "Pendant son mandat, le président ne peut pas être poursuivi devant un tribunal ordinaire, mais les poursuites peuvent reprendre un mois après la fin de son mandat. S'il manque gravement à ses devoirs, il peut aussi être destitué par le Parlement réuni en Haute Cour. Personne n'est au-dessus des lois.",
+    "reference": "Constitution, art. 67 et 68"
+  },
+  {
+    "id": "ins-049",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "La loi est l'expression de :",
+    "choix": [
+      "la volonté du président",
+      "la volonté générale",
+      "la volonté des juges",
+      "la volonté des chefs religieux"
+    ],
+    "bonne": 1,
+    "explication": "La Déclaration des droits de l'homme de 1789 dit : « La loi est l'expression de la volonté générale. » Elle est votée par les représentants du peuple.",
+    "reference": "DDHC 1789, art. 6"
+  },
+  {
+    "id": "ins-050",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est la durée du mandat du conseil municipal et du maire ?",
+    "choix": [
+      "5 ans",
+      "4 ans",
+      "3 ans",
+      "6 ans"
+    ],
+    "bonne": 3,
+    "explication": "Le conseil municipal et le maire sont élus pour 6 ans. Les dernières élections municipales ont eu lieu en mars 2026.",
+    "reference": "Code électoral, art. L227"
+  },
+  {
+    "id": "ins-051",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Que garantit l’État de droit ?",
+    "choix": [
+      "Le respect des droits de chacun et de la loi par tous",
+      "Le droit pour le gouvernement d'ignorer les juges",
+      "Des lois différentes selon la religion",
+      "Le pouvoir absolu du chef de l'État"
+    ],
+    "bonne": 0,
+    "explication": "L'État de droit garantit que chacun, y compris l'État, respecte la loi. Les droits et libertés de tous sont protégés par des juges indépendants."
+  },
+  {
+    "id": "ins-052",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Une personne peut-elle voter à la place d'une autre ?",
+    "choix": [
+      "Oui, si c'est un membre de sa famille",
+      "Oui, si elle a la carte d'électeur de l'autre",
+      "Non, sauf avec une procuration",
+      "Oui, un parent peut voter pour son enfant majeur"
+    ],
+    "bonne": 2,
+    "explication": "Le vote est personnel et secret. Une personne absente peut seulement donner une procuration officielle à un autre électeur, qui votera pour elle.",
+    "reference": "Code électoral, art. L71"
+  },
+  {
+    "id": "ins-053",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Est-ce que le vote est obligatoire ?",
+    "choix": [
+      "Oui, sinon on paie une amende",
+      "Oui, sinon on perd sa nationalité",
+      "Non, voter est un droit et un devoir civique",
+      "Oui, mais seulement pour la présidentielle"
+    ],
+    "bonne": 2,
+    "explication": "En France, voter n'est pas obligatoire, sauf pour les sénatoriales (grands électeurs). C'est un droit, et un devoir civique : chaque citoyen est encouragé à voter.",
+    "reference": "Code électoral"
+  },
+  {
+    "id": "ins-054",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "À la fin de son mandat, le président de la République peut-il décider de rester au pouvoir ?",
+    "choix": [
+      "Non, il ne peut continuer que s'il est réélu",
+      "Oui, s'il le décide seul",
+      "Oui, si le gouvernement est d'accord",
+      "Oui, si le pays traverse une crise"
+    ],
+    "bonne": 0,
+    "explication": "Le mandat du président dure 5 ans. Pour continuer, il doit être réélu par les citoyens, et il ne peut pas faire plus de deux mandats de suite.",
+    "reference": "Constitution, art. 6"
+  },
+  {
+    "id": "ins-055",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qui dirige l'action du Gouvernement ?",
+    "choix": [
+      "Le président du Sénat",
+      "Le président de l'Assemblée nationale",
+      "Le ministre de l'Intérieur",
+      "Le Premier ministre"
+    ],
+    "bonne": 3,
+    "explication": "La Constitution dit que le Premier ministre dirige l'action du Gouvernement. Il est nommé par le président de la République.",
+    "reference": "Constitution, art. 21"
+  },
+  {
+    "id": "ins-056",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est l'organisation administrative de la France ?",
+    "choix": [
+      "Des États fédérés indépendants",
+      "L'État, avec des communes, des départements et des régions",
+      "Des provinces dirigées par des gouverneurs élus",
+      "Une seule administration à Paris, sans collectivités"
+    ],
+    "bonne": 1,
+    "explication": "L'organisation de la France est décentralisée : à côté de l'État, il y a des collectivités territoriales (communes, départements, régions) qui gèrent les affaires locales.",
+    "reference": "Constitution, art. 1er et 72"
+  },
+  {
+    "id": "ins-057",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est-ce que le pouvoir législatif ? Le pouvoir :",
+    "choix": [
+      "de voter les lois",
+      "d'appliquer les lois",
+      "de juger les personnes",
+      "de diriger l'armée"
+    ],
+    "bonne": 0,
+    "explication": "Le pouvoir législatif est le pouvoir de faire et voter les lois. Il appartient au Parlement (Assemblée nationale et Sénat).",
+    "reference": "Constitution, art. 24"
+  },
+  {
+    "id": "ins-058",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Pourquoi séparer les trois pouvoirs dans une démocratie ?",
+    "choix": [
+      "Pour que le président décide plus vite",
+      "Pour réduire le nombre d'élections",
+      "Pour éviter qu'une personne ait tous les pouvoirs",
+      "Pour que les juges votent les lois"
+    ],
+    "bonne": 2,
+    "explication": "Séparer les pouvoirs législatif, exécutif et judiciaire empêche l'abus de pouvoir et protège les libertés. Chaque pouvoir limite les autres.",
+    "reference": "DDHC 1789, art. 16"
+  },
+  {
+    "id": "ins-059",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel est le rôle du gouvernement ?",
+    "choix": [
+      "Voter les lois",
+      "Conduire la politique du pays et appliquer les lois",
+      "Juger les citoyens",
+      "Contrôler le Conseil constitutionnel"
+    ],
+    "bonne": 1,
+    "explication": "Le gouvernement détermine et conduit la politique de la nation. Il fait appliquer les lois votées par le Parlement.",
+    "reference": "Constitution, art. 20"
+  },
+  {
+    "id": "ins-060",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est-ce que l'Hôtel de Matignon ?",
+    "choix": [
+      "La résidence du président de la République",
+      "Le siège du Sénat",
+      "Le siège de l'Assemblée nationale",
+      "La résidence du Premier ministre"
+    ],
+    "bonne": 3,
+    "explication": "L'hôtel de Matignon, à Paris, est la résidence et le lieu de travail du Premier ministre. Le président est à l'Élysée, le Sénat au palais du Luxembourg et l'Assemblée au palais Bourbon."
+  },
+  {
+    "id": "ins-061",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel est le rôle du président de la République ?",
+    "choix": [
+      "Voter les lois du Parlement",
+      "Veiller au respect de la Constitution",
+      "Juger les affaires criminelles",
+      "Diriger le conseil municipal de Paris"
+    ],
+    "bonne": 1,
+    "explication": "Le président veille au respect de la Constitution et garantit l'indépendance nationale. Il est aussi le chef des armées.",
+    "reference": "Constitution, art. 5 et 15"
+  },
+  {
+    "id": "ins-062",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel est le rôle du Premier ministre ?",
+    "choix": [
+      "Élire le président de la République",
+      "Présider le Sénat",
+      "Juger les ministres",
+      "Diriger l'action du Gouvernement"
+    ],
+    "bonne": 3,
+    "explication": "Le Premier ministre dirige l'action du Gouvernement et assure l'exécution des lois. Le Gouvernement est responsable devant le Parlement.",
+    "reference": "Constitution, art. 21"
+  },
+  {
+    "id": "ins-063",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qui est le chef du Gouvernement ?",
+    "choix": [
+      "Le Premier ministre",
+      "Le président du Sénat",
+      "Le président de l'Assemblée nationale",
+      "Le préfet de Paris"
+    ],
+    "bonne": 0,
+    "explication": "Le Premier ministre est le chef du Gouvernement. Le président de la République, lui, est le chef de l'État.",
+    "reference": "Constitution, art. 21"
+  },
+  {
+    "id": "ins-064",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Combien y a-t-il de régions en France ?",
+    "choix": [
+      "13",
+      "22",
+      "18",
+      "101"
+    ],
+    "bonne": 2,
+    "explication": "La France compte 18 régions : 13 en métropole et 5 en outre-mer. Depuis 2016, plusieurs anciennes régions ont été regroupées.",
+    "reference": "Loi du 16 janvier 2015"
+  },
+  {
+    "id": "ins-065",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel est le rôle du Défenseur des droits ?",
+    "choix": [
+      "Juger les crimes les plus graves",
+      "Défendre les accusés au tribunal comme un avocat",
+      "Aider les personnes dont les droits ne sont pas respectés",
+      "Écrire les lois avec les députés"
+    ],
+    "bonne": 2,
+    "explication": "Le Défenseur des droits aide gratuitement les personnes en difficulté avec une administration, victimes de discrimination, ou dont les droits d'enfant ne sont pas respectés.",
+    "reference": "Constitution, art. 71-1"
+  },
+  {
+    "id": "ins-066",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Depuis quand l'euro est-elle la monnaie unique ?",
+    "choix": [
+      "Depuis 2002",
+      "Depuis 1992",
+      "Depuis 1958",
+      "Depuis 2012"
+    ],
+    "bonne": 0,
+    "explication": "Les pièces et billets en euros sont utilisés depuis le 1er janvier 2002 : c'est le repère à retenir. L'euro existait déjà depuis 1999, mais seulement pour les banques et les paiements sans espèces."
+  },
+  {
+    "id": "ins-067",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel est le rôle principal du département ?",
+    "choix": [
+      "Le vote des lois",
+      "La gestion des lycées et des trains régionaux",
+      "La fabrication de la monnaie",
+      "L'action sociale et la solidarité"
+    ],
+    "bonne": 3,
+    "explication": "Le département s'occupe surtout de la solidarité : aide aux personnes âgées, aux personnes handicapées, protection de l'enfance, RSA. Il gère aussi les collèges et des routes.",
+    "reference": "Code général des collectivités territoriales"
+  },
+  {
+    "id": "ins-068",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel est le rôle principal des communes ?",
+    "choix": [
+      "Gérer l'armée et la police nationale",
+      "Gérer les services de proximité, comme l'état civil",
+      "Voter les lois",
+      "Gérer les lycées"
+    ],
+    "bonne": 1,
+    "explication": "La commune gère les services proches des habitants : état civil (naissances, mariages), écoles maternelles et élémentaires, voirie, cantines. C'est le maire qui la dirige.",
+    "reference": "Code général des collectivités territoriales"
+  },
+  {
+    "id": "ins-069",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Combien de communes environ existe-t-il en France ?",
+    "choix": [
+      "Environ 35 000",
+      "Environ 3 500",
+      "Environ 350 000",
+      "Environ 10 000"
+    ],
+    "bonne": 0,
+    "explication": "La France compte environ 35 000 communes, du petit village à la grande ville. C'est l'un des pays d'Europe qui en a le plus."
+  },
+  {
+    "id": "ins-070",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel traité concerne la construction de l'Union européenne ?",
+    "choix": [
+      "Le traité de Versailles",
+      "Le traité de Westphalie",
+      "Le traité de Maastricht",
+      "Le traité de Tordesillas"
+    ],
+    "bonne": 2,
+    "explication": "Le traité de Maastricht, signé en 1992, a créé l'Union européenne. Le traité de Versailles (1919) concerne la fin de la Première Guerre mondiale.",
+    "reference": "Traité sur l'Union européenne, 1992"
+  },
+  {
+    "id": "ins-071",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel État a quitté l'Union européenne en 2020 ?",
+    "choix": [
+      "La Norvège",
+      "Le Royaume-Uni",
+      "La Suisse",
+      "L'Irlande"
+    ],
+    "bonne": 1,
+    "explication": "Le Royaume-Uni est sorti de l'Union européenne le 31 janvier 2020 : c'est le « Brexit ». La Norvège et la Suisse n'ont jamais été membres, et l'Irlande l'est toujours."
+  },
+  {
+    "id": "ins-072",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est la devise de l’Union européenne ?",
+    "choix": [
+      "« Liberté, égalité, fraternité »",
+      "« L'union fait la force »",
+      "« Paix et prospérité »",
+      "« Unie dans la diversité »"
+    ],
+    "bonne": 3,
+    "explication": "La devise de l'Union européenne est « Unie dans la diversité ». « Liberté, égalité, fraternité » est la devise de la France, et « L'union fait la force » celle de la Belgique."
+  },
+  {
+    "id": "ins-073",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel est l'hymne de l'Union européenne ?",
+    "choix": [
+      "La Marseillaise",
+      "L'« Ode à la joie » de Beethoven",
+      "Le « Boléro » de Ravel",
+      "Les « Quatre Saisons » de Vivaldi"
+    ],
+    "bonne": 1,
+    "explication": "L'hymne européen est l'« Ode à la joie », tirée de la 9e symphonie de Beethoven. La Marseillaise est l'hymne national de la France."
+  },
+  {
+    "id": "ins-074",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "De quoi est composé le drapeau européen ?",
+    "choix": [
+      "De 27 étoiles dorées sur fond bleu",
+      "De 12 étoiles blanches sur fond rouge",
+      "D'une étoile par pays sur fond vert",
+      "De 12 étoiles dorées en cercle sur fond bleu"
+    ],
+    "bonne": 3,
+    "explication": "Le drapeau européen a 12 étoiles dorées disposées en cercle sur un fond bleu. Le nombre 12 symbolise la perfection et l'unité : il ne change pas avec le nombre de pays."
+  },
+  {
+    "id": "ins-075",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "De quelle couleur est le drapeau européen ?",
+    "choix": [
+      "Bleu avec des étoiles jaunes",
+      "Rouge avec des étoiles blanches",
+      "Bleu, blanc et rouge",
+      "Vert avec des étoiles jaunes"
+    ],
+    "bonne": 0,
+    "explication": "Le drapeau européen est bleu, avec un cercle de 12 étoiles jaunes (dorées). Le bleu, blanc, rouge est le drapeau de la France."
+  },
+  {
+    "id": "ins-076",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "En quelle année le traité de Maastricht, qui marque la fondation de l'Union européenne, a-t-il été signé ?",
+    "choix": [
+      "1957",
+      "2002",
+      "1992",
+      "1989"
+    ],
+    "bonne": 2,
+    "explication": "Le traité de Maastricht a été signé en 1992 (le 7 février). Il crée l'Union européenne et prépare la monnaie unique, l'euro.",
+    "reference": "Traité sur l'Union européenne, 1992"
+  },
+  {
+    "id": "ins-077",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Où est le siège du Parlement européen ?",
+    "choix": [
+      "À Bruxelles",
+      "À Luxembourg",
+      "À Strasbourg",
+      "À Genève"
+    ],
+    "bonne": 2,
+    "explication": "Le siège officiel du Parlement européen est à Strasbourg, en France. Certaines réunions ont aussi lieu à Bruxelles, mais le siège est Strasbourg.",
+    "reference": "Traités européens, protocole n° 6"
+  },
+  {
+    "id": "ins-078",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Où est le siège de la Commission européenne ?",
+    "choix": [
+      "À Bruxelles",
+      "À Strasbourg",
+      "À Paris",
+      "À Berlin"
+    ],
+    "bonne": 0,
+    "explication": "La Commission européenne a son siège à Bruxelles, en Belgique. Le Parlement européen, lui, siège à Strasbourg.",
+    "reference": "Traités européens, protocole n° 6"
+  },
+  {
+    "id": "ins-079",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Quel est le rôle du Conseil constitutionnel ?",
+    "choix": [
+      "Voter le budget de l'État",
+      "Conseiller les maires",
+      "Juger les vols et les agressions",
+      "Vérifier que les lois respectent la Constitution"
+    ],
+    "bonne": 3,
+    "explication": "Le Conseil constitutionnel contrôle que les lois sont conformes à la Constitution. Il veille aussi à la régularité des élections nationales.",
+    "reference": "Constitution, art. 58 à 61"
+  },
+  {
+    "id": "ins-080",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Qui siège au Conseil de l'Union européenne ?",
+    "choix": [
+      "Les députés européens",
+      "Les ministres des États membres",
+      "Les maires des capitales européennes",
+      "Les juges européens"
+    ],
+    "bonne": 1,
+    "explication": "Le Conseil de l'Union européenne réunit les ministres des 27 pays, selon le sujet traité. Avec le Parlement européen, il adopte les lois européennes.",
+    "reference": "TUE, art. 16"
+  },
+  {
+    "id": "ins-081",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Quelle collectivité s'occupe des collèges publics ?",
+    "choix": [
+      "Le département",
+      "La commune",
+      "La région",
+      "L'Union européenne"
+    ],
+    "bonne": 0,
+    "explication": "Le département construit et entretient les collèges publics. Retenez : école primaire = commune, collège = département, lycée = région.",
+    "reference": "Code de l'éducation, art. L213-2"
+  },
+  {
+    "id": "ins-082",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Quelle collectivité s'occupe des lycées publics ?",
+    "choix": [
+      "La commune",
+      "Le département",
+      "La région",
+      "La préfecture"
+    ],
+    "bonne": 2,
+    "explication": "La région construit et entretient les lycées publics. Retenez : école primaire = commune, collège = département, lycée = région.",
+    "reference": "Code de l'éducation, art. L214-6"
+  },
+  {
+    "id": "ins-083",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Devant quelle assemblée le gouvernement est-il responsable ?",
+    "choix": [
+      "Le Sénat",
+      "L'Assemblée nationale",
+      "Le Conseil constitutionnel",
+      "Le Parlement européen"
+    ],
+    "bonne": 1,
+    "explication": "Les députés peuvent renverser le gouvernement en votant une motion de censure. Le gouvernement doit alors démissionner.",
+    "reference": "Constitution, art. 49 et 50"
+  },
+  {
+    "id": "ins-084",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Qu'est-ce qu'un référendum ?",
+    "choix": [
+      "Une réunion des ministres chaque semaine",
+      "Un débat entre deux candidats à la télévision",
+      "Un vote des députés pour élire le Premier ministre",
+      "Un vote où les citoyens répondent directement par oui ou par non"
+    ],
+    "bonne": 3,
+    "explication": "Lors d'un référendum, les citoyens votent eux-mêmes pour accepter ou refuser un texte. La Constitution dit que le peuple exerce sa souveraineté par ses représentants et par le référendum.",
+    "reference": "Constitution, art. 3 et 11"
+  },
+  {
+    "id": "ins-085",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un citoyen italien qui habite en France peut-il voter aux élections municipales ?",
+    "choix": [
+      "Non, il ne peut voter à aucune élection",
+      "Oui, aux municipales et aux européennes",
+      "Oui, à toutes les élections, même la présidentielle",
+      "Oui, mais seulement pour la présidentielle"
+    ],
+    "bonne": 1,
+    "explication": "Les citoyens d'un autre pays de l'Union européenne qui vivent en France peuvent voter et être candidats aux élections municipales et européennes. Ils ne votent pas à la présidentielle ni aux législatives.",
+    "reference": "Constitution, art. 88-3 ; TFUE, art. 22"
+  },
+  {
+    "id": "ins-086",
+    "theme": "institutions",
+    "notion": "democratie-vote",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Comment le président de la République est-il élu ?",
+    "choix": [
+      "Par les députés et les sénateurs",
+      "Par les maires de France",
+      "Par le gouvernement",
+      "Au suffrage universel direct"
+    ],
+    "bonne": 3,
+    "explication": "Depuis la réforme de 1962, le président est élu directement par les citoyens. Si aucun candidat n'obtient plus de la moitié des voix au premier tour, un second tour a lieu.",
+    "reference": "Constitution, art. 6 et 7"
+  },
+  {
+    "id": "ins-087",
+    "theme": "institutions",
+    "notion": "organisation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Quel tribunal juge un conflit entre une personne et l'administration ?",
+    "choix": [
+      "Le tribunal administratif",
+      "Le conseil de prud'hommes",
+      "La cour d'assises",
+      "Le tribunal de commerce"
+    ],
+    "bonne": 0,
+    "explication": "En France, il existe deux ordres de juridictions : judiciaire et administratif. Un conflit avec une administration (préfecture, mairie…) est jugé par le tribunal administratif.",
+    "reference": "Code de justice administrative"
+  },
+  {
+    "id": "ins-088",
+    "theme": "institutions",
+    "notion": "europe",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Que permet la citoyenneté européenne ?",
+    "choix": [
+      "De voter à l'élection présidentielle de tous les pays de l'UE",
+      "D'obtenir automatiquement la nationalité française",
+      "De circuler, vivre et travailler dans un autre pays de l'UE",
+      "De ne plus payer d'impôts dans son pays"
+    ],
+    "bonne": 2,
+    "explication": "Tout citoyen d'un pays de l'Union européenne est aussi citoyen européen. Il peut circuler, s'installer et travailler librement dans les autres pays de l'UE.",
+    "reference": "TFUE, art. 20 et 21"
+  }
+]

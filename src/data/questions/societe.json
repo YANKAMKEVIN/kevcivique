@@ -1,0 +1,1475 @@
+[
+  {
+    "id": "soc-001",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel numéro d'urgence permet d'appeler les pompiers ?",
+    "choix": [
+      "Le 15",
+      "Le 17",
+      "Le 18",
+      "Le 115"
+    ],
+    "bonne": 2,
+    "explication": "Le 18 est le numéro des sapeurs-pompiers : incendie, accident, personne en danger. Repère : 15 = SAMU, 17 = police, 18 = pompiers, 112 = numéro d'urgence européen.",
+    "reference": "Numéros d'urgence nationaux"
+  },
+  {
+    "id": "soc-002",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel numéro d'urgence permet d'appeler la police ?",
+    "choix": [
+      "Le 18",
+      "Le 17",
+      "Le 15",
+      "Le 119"
+    ],
+    "bonne": 1,
+    "explication": "Le 17 permet d'appeler la police ou la gendarmerie (« Police secours »). Repère : 15 = SAMU, 17 = police, 18 = pompiers.",
+    "reference": "Numéros d'urgence nationaux"
+  },
+  {
+    "id": "soc-003",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Après avoir obtenu le permis de conduire, que faut-il faire pour pouvoir conduire sa voiture ?",
+    "choix": [
+      "Demander une autorisation au maire",
+      "Repasser le code de la route chaque année",
+      "Faire tamponner son permis au commissariat",
+      "Assurer sa voiture"
+    ],
+    "bonne": 3,
+    "explication": "En France, toute voiture qui circule doit être assurée, au minimum pour les dommages causés aux autres (responsabilité civile). Conduire sans assurance est un délit.",
+    "reference": "Code des assurances, art. L211-1"
+  },
+  {
+    "id": "soc-004",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est l'une des conditions pour passer l'examen du permis de conduire ?",
+    "choix": [
+      "Avoir réussi l'examen du code de la route",
+      "Être de nationalité française",
+      "Être propriétaire d'une voiture",
+      "Avoir un contrat de travail"
+    ],
+    "bonne": 0,
+    "explication": "Pour passer l'épreuve de conduite, il faut d'abord avoir réussi l'examen théorique, appelé « le code ». Depuis 2024, le permis B peut être passé dès 17 ans.",
+    "reference": "Code de la route"
+  },
+  {
+    "id": "soc-005",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "À quelles conditions un mariage est-il reconnu juridiquement ?",
+    "choix": [
+      "Il est célébré dans un lieu de culte, devant un religieux",
+      "Il est célébré à la mairie, entre deux personnes majeures et consentantes",
+      "Il est célébré devant les deux familles réunies",
+      "Il est signé chez un avocat, avec l'accord des parents"
+    ],
+    "bonne": 1,
+    "explication": "Seul le mariage civil, célébré par le maire (ou un adjoint) à la mairie, a une valeur juridique. Les époux doivent être majeurs et donner librement leur consentement ; ils peuvent être de sexe différent ou de même sexe.",
+    "reference": "Code civil, art. 143, 144, 146 et 165"
+  },
+  {
+    "id": "soc-006",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel mariage est reconnu par l'État ?",
+    "choix": [
+      "Le mariage religieux célébré dans un lieu de culte",
+      "Le mariage traditionnel célébré en famille",
+      "Le mariage civil célébré à la mairie",
+      "Le mariage célébré dans le pays d'origine des parents, sans formalités"
+    ],
+    "bonne": 2,
+    "explication": "En France, seul le mariage civil, célébré à la mairie, est reconnu par l'État. Une cérémonie religieuse est possible, mais seulement après le mariage civil.",
+    "reference": "Code civil, art. 165 ; Code pénal, art. 433-21"
+  },
+  {
+    "id": "soc-007",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quand faut-il déclarer son enfant au service d'état civil de la mairie ?",
+    "choix": [
+      "Dans les 3 mois qui suivent l'accouchement",
+      "Avant son premier anniversaire",
+      "Au moment de son inscription à l'école",
+      "Dans les 5 jours qui suivent l'accouchement"
+    ],
+    "bonne": 3,
+    "explication": "La naissance doit être déclarée à la mairie du lieu de naissance dans les 5 jours qui suivent l'accouchement. L'officier d'état civil établit alors l'acte de naissance.",
+    "reference": "Code civil, art. 55"
+  },
+  {
+    "id": "soc-008",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Où faut-il déclarer la naissance d'un enfant ?",
+    "choix": [
+      "À la mairie du lieu de naissance",
+      "À la préfecture du département",
+      "Au commissariat de police",
+      "À la caisse d'allocations familiales (CAF)"
+    ],
+    "bonne": 0,
+    "explication": "La naissance se déclare au service d'état civil de la mairie de la commune où l'enfant est né, dans les 5 jours qui suivent l'accouchement. Souvent, la maternité aide à faire cette démarche.",
+    "reference": "Code civil, art. 55"
+  },
+  {
+    "id": "soc-009",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle aide permet aux personnes qui ont des difficultés financières d'avoir un avocat ?",
+    "choix": [
+      "L'allocation de solidarité",
+      "L'aide juridictionnelle",
+      "La prime d'activité",
+      "Le revenu de solidarité active (RSA)"
+    ],
+    "bonne": 1,
+    "explication": "L'aide juridictionnelle permet aux personnes qui ont peu de ressources d'avoir un avocat et de payer les frais de justice, en totalité ou en partie, grâce à l'État.",
+    "reference": "Loi n° 91-647 du 10 juillet 1991"
+  },
+  {
+    "id": "soc-010",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Un bail locatif est valide s'il est :",
+    "choix": [
+      "validé par le maire de la commune",
+      "payé un an à l'avance par le locataire",
+      "établi par écrit et signé par le propriétaire et le locataire",
+      "enregistré au commissariat de police"
+    ],
+    "bonne": 2,
+    "explication": "La loi demande que le bail d'un logement soit écrit et signé par le propriétaire et le locataire. Il fixe le loyer, la durée et les droits de chacun. Un bail oral n'est pas nul, mais il est difficile à prouver : chacun peut exiger un bail écrit.",
+    "reference": "Loi n° 89-462 du 6 juillet 1989, art. 3"
+  },
+  {
+    "id": "soc-011",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Où peut-on déposer un lave-vaisselle cassé ?",
+    "choix": [
+      "Dans la poubelle des ordures ménagères",
+      "Sur le trottoir, n'importe quel jour",
+      "Dans un bois ou sur un terrain vide",
+      "À la déchetterie"
+    ],
+    "bonne": 3,
+    "explication": "Les gros appareils électriques usagés se déposent à la déchetterie (ou sont repris par le magasin lors d'un achat). Les abandonner dans la rue ou dans la nature est interdit et puni d'une amende.",
+    "reference": "Code de l'environnement"
+  },
+  {
+    "id": "soc-012",
+    "theme": "societe",
+    "notion": "soins",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel numéro d'urgence permet d'appeler le SAMU ?",
+    "choix": [
+      "Le 15",
+      "Le 17",
+      "Le 18",
+      "Le 114"
+    ],
+    "bonne": 0,
+    "explication": "Le 15 permet d'appeler le SAMU en cas d'urgence médicale grave (malaise, blessure grave, difficulté à respirer). Repère : 15 = SAMU, 17 = police, 18 = pompiers.",
+    "reference": "Numéros d'urgence nationaux"
+  },
+  {
+    "id": "soc-013",
+    "theme": "societe",
+    "notion": "soins",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qu’est-ce qu’un numéro d’urgence ?",
+    "choix": [
+      "Un numéro payant pour prendre rendez-vous chez un médecin",
+      "Un numéro de la mairie, ouvert seulement en semaine",
+      "Un numéro gratuit, joignable jour et nuit, pour demander des secours",
+      "Un numéro pour obtenir des informations administratives"
+    ],
+    "bonne": 2,
+    "explication": "Les numéros d'urgence (15, 17, 18, 112, 114) sont gratuits et fonctionnent 24 heures sur 24, 7 jours sur 7. Ils servent uniquement quand une personne est en danger ou a besoin de secours.",
+    "reference": "Numéros d'urgence nationaux"
+  },
+  {
+    "id": "soc-014",
+    "theme": "societe",
+    "notion": "soins",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Concernant l'accès aux soins, quelle proposition est correcte ?",
+    "choix": [
+      "Les hôpitaux publics soignent seulement les personnes de nationalité française",
+      "Un médecin ne peut pas refuser de soigner une personne à cause de son origine ou de sa religion",
+      "Il faut l'accord du maire pour consulter un médecin",
+      "Les soins sont réservés aux personnes qui ont un emploi"
+    ],
+    "bonne": 1,
+    "explication": "En France, refuser de soigner une personne pour une raison discriminatoire (origine, religion, sexe, handicap…) est interdit. Toute personne a le droit d'être soignée.",
+    "reference": "Code de la santé publique, art. L1110-3"
+  },
+  {
+    "id": "soc-015",
+    "theme": "societe",
+    "notion": "soins",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Auprès de quel organisme faut-il demander le remboursement des frais de santé ?",
+    "choix": [
+      "La caisse d'allocations familiales (CAF)",
+      "France Travail",
+      "Le centre des finances publiques",
+      "L'Assurance maladie (CPAM)"
+    ],
+    "bonne": 3,
+    "explication": "L'Assurance maladie, avec sa caisse locale (CPAM), rembourse une partie des frais de santé : consultations, médicaments, hospitalisation. La carte Vitale facilite ce remboursement.",
+    "reference": "Code de la sécurité sociale"
+  },
+  {
+    "id": "soc-016",
+    "theme": "societe",
+    "notion": "soins",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "En cas de problème de santé non urgent, à qui faut-il s’adresser en premier ?",
+    "choix": [
+      "Aux urgences de l'hôpital",
+      "À son médecin traitant",
+      "Aux pompiers",
+      "Au pharmacien de l'hôpital"
+    ],
+    "bonne": 1,
+    "explication": "Pour un problème de santé qui n'est pas grave, il faut d'abord consulter son médecin traitant. Les urgences de l'hôpital sont réservées aux situations graves.",
+    "reference": "Code de la sécurité sociale, art. L162-5-3"
+  },
+  {
+    "id": "soc-017",
+    "theme": "societe",
+    "notion": "soins",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel est le rôle du médecin traitant ?",
+    "choix": [
+      "Suivre la santé du patient et l'orienter si besoin vers un spécialiste",
+      "Délivrer les titres de séjour pour raison de santé",
+      "Remplacer le pharmacien pour vendre les médicaments",
+      "Soigner uniquement les urgences graves à l'hôpital"
+    ],
+    "bonne": 0,
+    "explication": "Le médecin traitant, choisi par le patient, assure le suivi de sa santé et l'oriente vers un spécialiste si nécessaire. Le déclarer auprès de l'Assurance maladie permet d'être mieux remboursé.",
+    "reference": "Code de la sécurité sociale, art. L162-5-3"
+  },
+  {
+    "id": "soc-018",
+    "theme": "societe",
+    "notion": "soins",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Dans quelles situations doit-on se rendre aux urgences de l'hôpital ?",
+    "choix": [
+      "Pour renouveler une ordonnance de médicaments",
+      "Pour se faire vacciner contre la grippe",
+      "En cas de problème de santé grave et soudain, comme un accident",
+      "Pour obtenir un certificat médical pour le sport"
+    ],
+    "bonne": 2,
+    "explication": "Les urgences de l'hôpital accueillent les problèmes graves et soudains : accident, forte douleur, malaise. Pour le reste, on consulte son médecin traitant. En cas de doute, on peut appeler le 15.",
+    "reference": "Code de la santé publique"
+  },
+  {
+    "id": "soc-019",
+    "theme": "societe",
+    "notion": "soins",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel est l’objectif des vaccinations obligatoires ?",
+    "choix": [
+      "Permettre à l'État de connaître l'adresse des familles",
+      "Remplacer les visites chez le médecin",
+      "Soigner les maladies une fois qu'elles sont déclarées",
+      "Protéger chacun et toute la population contre des maladies graves et contagieuses"
+    ],
+    "bonne": 3,
+    "explication": "Les vaccins obligatoires protègent l'enfant contre des maladies graves et empêchent ces maladies de se propager. En France, plusieurs vaccins sont obligatoires pour les jeunes enfants ; la liste est fixée par la loi et peut évoluer.",
+    "reference": "Code de la santé publique, art. L3111-2"
+  },
+  {
+    "id": "soc-020",
+    "theme": "societe",
+    "notion": "soins",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "À quoi sert la carte Vitale ?",
+    "choix": [
+      "À être remboursé plus facilement de ses frais de santé",
+      "À prouver son identité à la frontière",
+      "À payer ses courses avec une réduction",
+      "À voter aux élections"
+    ],
+    "bonne": 0,
+    "explication": "La carte Vitale montre que l'on est inscrit à l'Assurance maladie. Présentée chez le médecin ou à la pharmacie, elle permet d'être remboursé plus vite et plus simplement.",
+    "reference": "Code de la sécurité sociale"
+  },
+  {
+    "id": "soc-021",
+    "theme": "societe",
+    "notion": "soins",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "À quoi sert une mutuelle santé ?",
+    "choix": [
+      "À remplacer complètement l'Assurance maladie",
+      "À rembourser tout ou partie des frais de santé non pris en charge par l'Assurance maladie",
+      "À trouver un médecin traitant à la place du patient",
+      "À payer les arrêts de travail à la place de l'employeur"
+    ],
+    "bonne": 1,
+    "explication": "L'Assurance maladie ne rembourse pas tout. La mutuelle (ou complémentaire santé) paie tout ou une partie de ce qui reste à payer. Les employeurs privés doivent proposer une mutuelle à leurs salariés et en payer une partie.",
+    "reference": "Code de la sécurité sociale"
+  },
+  {
+    "id": "soc-022",
+    "theme": "societe",
+    "notion": "soins",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "À qui est accessible la contraception ?",
+    "choix": [
+      "Seulement aux femmes mariées",
+      "Seulement aux personnes majeures",
+      "À toutes et à tous, y compris aux mineurs",
+      "Seulement avec l'accord des parents ou du conjoint"
+    ],
+    "bonne": 2,
+    "explication": "En France, la contraception est accessible à toutes et à tous, y compris aux mineurs, sans l'accord des parents ni du conjoint. Elle peut être gratuite, notamment pour les jeunes.",
+    "reference": "Code de la santé publique, art. L5134-1"
+  },
+  {
+    "id": "soc-023",
+    "theme": "societe",
+    "notion": "soins",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qu’est-ce que le principe de confidentialité dans le domaine de la santé ?",
+    "choix": [
+      "Le patient doit cacher ses maladies à son médecin",
+      "Le médecin doit informer l'employeur des maladies de ses salariés",
+      "Les informations médicales sont publiées dans un registre public",
+      "Les professionnels de santé doivent garder secrètes les informations sur la santé du patient"
+    ],
+    "bonne": 3,
+    "explication": "C'est le secret médical : le médecin et les autres soignants ne peuvent pas révéler les informations sur votre santé, ni à votre employeur ni à votre famille, sauf exceptions prévues par la loi.",
+    "reference": "Code de la santé publique, art. L1110-4"
+  },
+  {
+    "id": "soc-024",
+    "theme": "societe",
+    "notion": "soins",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "L'inscription à l'Assurance maladie est :",
+    "choix": [
+      "obligatoire pour les personnes qui travaillent ou résident en France de manière stable et régulière",
+      "réservée aux personnes de nationalité française",
+      "facultative et payante chaque mois",
+      "possible seulement après dix ans de résidence en France"
+    ],
+    "bonne": 0,
+    "explication": "L'affiliation à l'Assurance maladie est obligatoire : elle concerne les personnes qui travaillent en France ou qui y résident de manière stable et régulière. Elle permet le remboursement des soins.",
+    "reference": "Code de la sécurité sociale, art. L160-1"
+  },
+  {
+    "id": "soc-025",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Le travail non déclaré est :",
+    "choix": [
+      "autorisé si le salarié est d'accord",
+      "interdit et puni par la loi",
+      "autorisé pour les emplois de moins d'un mois",
+      "autorisé dans les petites entreprises"
+    ],
+    "bonne": 1,
+    "explication": "Le travail non déclaré (« travail au noir ») est interdit. L'employeur risque de lourdes sanctions. Le salarié non déclaré est mal protégé : il a du mal à faire valoir ses droits (chômage, retraite, accident du travail).",
+    "reference": "Code du travail, art. L8221-1"
+  },
+  {
+    "id": "soc-026",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Travailler sans être déclaré est :",
+    "choix": [
+      "légal si le salaire est payé en espèces",
+      "obligatoire pendant la période d'essai",
+      "illégal, et prive le salarié de protection sociale",
+      "légal pour les étudiants"
+    ],
+    "bonne": 2,
+    "explication": "Le travail non déclaré est interdit et l'employeur risque de lourdes sanctions. Le salarié, lui, perd une grande partie de sa protection : ce travail ne lui donne pas de droits au chômage ni à la retraite.",
+    "reference": "Code du travail, art. L8221-1"
+  },
+  {
+    "id": "soc-027",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Que doit faire un employeur pour fixer un salaire ?",
+    "choix": [
+      "Demander l'accord de la mairie",
+      "Payer le même salaire à tous les salariés de France",
+      "Fixer le salaire librement, même en dessous du SMIC",
+      "Respecter au moins le salaire minimum prévu par la loi (SMIC)"
+    ],
+    "bonne": 3,
+    "explication": "L'employeur et le salarié se mettent d'accord sur le salaire, mais celui-ci ne peut pas être inférieur au SMIC, ni au minimum prévu par la convention collective si celui-ci est plus élevé.",
+    "reference": "Code du travail, art. L3231-2"
+  },
+  {
+    "id": "soc-028",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est-ce que le SMIC ?",
+    "choix": [
+      "Le salaire minimum qu'un employeur doit payer",
+      "Une aide de l'État pour les chômeurs",
+      "Un impôt payé par les salariés",
+      "Une prime versée à la fin de l'année"
+    ],
+    "bonne": 0,
+    "explication": "Le SMIC (salaire minimum interprofessionnel de croissance) est le salaire le plus bas qu'un employeur a le droit de verser. Son montant est revalorisé au moins une fois par an.",
+    "reference": "Code du travail, art. L3231-2"
+  },
+  {
+    "id": "soc-029",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est la première démarche à réaliser pour chercher un emploi ?",
+    "choix": [
+      "Demander une autorisation au maire",
+      "S'inscrire à France Travail",
+      "S'inscrire sur les listes électorales",
+      "Déclarer ses revenus aux impôts"
+    ],
+    "bonne": 1,
+    "explication": "France Travail (anciennement Pôle emploi) accompagne les personnes qui cherchent un emploi : offres d'emploi, conseils, formations et, si on y a droit, allocations chômage.",
+    "reference": "Code du travail"
+  },
+  {
+    "id": "soc-030",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est la durée légale du temps de travail par semaine ?",
+    "choix": [
+      "39 heures",
+      "40 heures",
+      "35 heures",
+      "45 heures"
+    ],
+    "bonne": 2,
+    "explication": "La durée légale du travail est de 35 heures par semaine pour un salarié à temps plein. Au-delà, ce sont des heures supplémentaires, payées davantage.",
+    "reference": "Code du travail, art. L3121-27"
+  },
+  {
+    "id": "soc-031",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui est aidé par France Travail ?",
+    "choix": [
+      "Seulement les personnes de nationalité française",
+      "Seulement les personnes de moins de 25 ans",
+      "Seulement les personnes qui ont un diplôme",
+      "Les personnes qui cherchent un emploi"
+    ],
+    "bonne": 3,
+    "explication": "France Travail (ex-Pôle emploi) aide toutes les personnes qui cherchent un emploi, quels que soient leur âge, leur diplôme ou leur nationalité, à condition d'avoir le droit de travailler en France. Il aide aussi les entreprises à recruter.",
+    "reference": "Code du travail, art. L5312-1"
+  },
+  {
+    "id": "soc-032",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est la mission de France Travail ?",
+    "choix": [
+      "Aider les demandeurs d'emploi à trouver un travail et verser les allocations chômage",
+      "Contrôler le paiement des impôts des entreprises",
+      "Délivrer les titres de séjour pour travailler",
+      "Juger les conflits entre salariés et employeurs"
+    ],
+    "bonne": 0,
+    "explication": "France Travail (ex-Pôle emploi) inscrit et accompagne les demandeurs d'emploi, propose des offres et des formations, verse les allocations chômage et aide les entreprises à recruter.",
+    "reference": "Code du travail, art. L5312-1"
+  },
+  {
+    "id": "soc-033",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Une personne étrangère en situation régulière peut créer son entreprise :",
+    "choix": [
+      "non, c'est réservé aux Français",
+      "oui, si son titre de séjour le permet",
+      "seulement avec un associé de nationalité française",
+      "seulement après vingt ans de résidence en France"
+    ],
+    "bonne": 1,
+    "explication": "Une personne étrangère qui a un titre de séjour qui l'autorise à exercer une activité professionnelle peut créer son entreprise, comme un Français. Certains titres (par exemple étudiant) ont des limites.",
+    "reference": "CESEDA"
+  },
+  {
+    "id": "soc-034",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Une femme peut-elle créer son entreprise ?",
+    "choix": [
+      "Oui, mais avec l'accord de son mari",
+      "Non, c'est réservé aux hommes",
+      "Oui, librement, comme un homme",
+      "Oui, mais seulement si elle n'est pas mariée"
+    ],
+    "bonne": 2,
+    "explication": "En France, les femmes et les hommes sont égaux. Une femme peut créer son entreprise librement, sans autorisation de son mari ni de sa famille.",
+    "reference": "Préambule de la Constitution de 1946, al. 3 ; loi du 13 juillet 1965"
+  },
+  {
+    "id": "soc-035",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "À partir de quel âge un mineur peut-il travailler ?",
+    "choix": [
+      "12 ans, avec l'accord des parents",
+      "18 ans, jamais avant",
+      "10 ans, pendant les vacances",
+      "16 ans, en principe"
+    ],
+    "bonne": 3,
+    "explication": "En principe, on peut travailler à partir de 16 ans. Il existe des exceptions : dès 14 ans, un jeune peut faire des travaux légers pendant les vacances scolaires, avec l'accord de ses parents et sous conditions.",
+    "reference": "Code du travail, art. L4153-1 et L4153-3"
+  },
+  {
+    "id": "soc-036",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qui peut demander un congé parental d'éducation ?",
+    "choix": [
+      "Le père ou la mère salarié",
+      "Seulement la mère",
+      "Seulement les parents fonctionnaires",
+      "Seulement les grands-parents"
+    ],
+    "bonne": 0,
+    "explication": "Le congé parental d'éducation est ouvert au père comme à la mère, s'ils sont salariés et ont au moins un an d'ancienneté dans l'entreprise. Il permet d'arrêter ou de réduire son travail pour s'occuper de son enfant.",
+    "reference": "Code du travail, art. L1225-47"
+  },
+  {
+    "id": "soc-037",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelles sont les affaires traitées par le conseil de prud'hommes ?",
+    "choix": [
+      "Les conflits entre voisins",
+      "Les litiges entre salariés et employeurs liés au contrat de travail",
+      "Les crimes et les délits graves",
+      "Les litiges entre locataires et propriétaires"
+    ],
+    "bonne": 1,
+    "explication": "Le conseil de prud'hommes juge les conflits individuels entre un salarié et son employeur liés au contrat de travail : licenciement, salaire non payé, heures supplémentaires…",
+    "reference": "Code du travail, art. L1411-1"
+  },
+  {
+    "id": "soc-038",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Lorsqu'un employeur veut qu'un salarié travaille plus longtemps que la durée prévue dans le contrat de travail :",
+    "choix": [
+      "le salarié doit faire ces heures gratuitement",
+      "il peut payer ces heures moins cher que les autres",
+      "il doit payer ces heures en plus, avec une majoration, ou les compenser par du repos",
+      "il doit demander l'autorisation du maire"
+    ],
+    "bonne": 2,
+    "explication": "Les heures travaillées au-delà de la durée prévue (heures supplémentaires ou complémentaires) doivent être payées avec une majoration. Elles peuvent aussi, dans certains cas, être remplacées par du repos.",
+    "reference": "Code du travail, art. L3121-28 et suivants"
+  },
+  {
+    "id": "soc-039",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Dans une entreprise, le droit syndical permet :",
+    "choix": [
+      "de refuser tous les ordres de son employeur",
+      "de choisir son salaire seul",
+      "de ne pas respecter le règlement intérieur",
+      "de créer un syndicat ou d'y adhérer pour défendre ses intérêts"
+    ],
+    "bonne": 3,
+    "explication": "Chaque salarié est libre d'adhérer au syndicat de son choix, ou de ne pas adhérer. Les syndicats défendent les droits et les intérêts des salariés.",
+    "reference": "Préambule de la Constitution de 1946, al. 6 ; Code du travail, art. L2141-1"
+  },
+  {
+    "id": "soc-040",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Dans une entreprise, le droit de grève autorise :",
+    "choix": [
+      "à arrêter le travail collectivement pour défendre des revendications professionnelles",
+      "à être payé normalement pendant la grève",
+      "à empêcher les autres salariés de travailler",
+      "à abîmer le matériel de l'entreprise"
+    ],
+    "bonne": 0,
+    "explication": "La grève est un droit reconnu par la Constitution : les salariés arrêtent ensemble le travail pour défendre des revendications professionnelles. Le salaire n'est pas versé pour les heures de grève.",
+    "reference": "Préambule de la Constitution de 1946, al. 7"
+  },
+  {
+    "id": "soc-041",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelles sont les conditions pour toucher les allocations chômage ?",
+    "choix": [
+      "Être de nationalité française et avoir plus de 25 ans",
+      "Avoir assez travaillé et avoir perdu son emploi sans l'avoir voulu",
+      "Avoir démissionné sans motif et habiter en France depuis un an",
+      "Avoir un diplôme et être propriétaire de son logement"
+    ],
+    "bonne": 1,
+    "explication": "En principe, il faut avoir travaillé une durée minimale, avoir perdu son emploi involontairement (licenciement, fin de CDD, rupture conventionnelle…), être inscrit à France Travail et chercher activement un emploi.",
+    "reference": "Code du travail, art. L5422-1"
+  },
+  {
+    "id": "soc-042",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Jusqu'à quel âge l'école est-elle obligatoire ?",
+    "choix": [
+      "14 ans",
+      "18 ans",
+      "16 ans",
+      "12 ans"
+    ],
+    "bonne": 2,
+    "explication": "L'instruction est obligatoire de 3 à 16 ans pour tous les enfants qui vivent en France. Ensuite, de 16 à 18 ans, les jeunes ont une obligation de formation (études, apprentissage, emploi ou service civique).",
+    "reference": "Code de l'éducation, art. L131-1 et L114-1"
+  },
+  {
+    "id": "soc-043",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "À quel âge commence l'instruction obligatoire des enfants ?",
+    "choix": [
+      "6 ans",
+      "5 ans",
+      "2 ans",
+      "3 ans"
+    ],
+    "bonne": 3,
+    "explication": "Depuis 2019, l'instruction est obligatoire dès 3 ans, c'est-à-dire dès l'entrée à l'école maternelle. Elle dure jusqu'à 16 ans.",
+    "reference": "Code de l'éducation, art. L131-1"
+  },
+  {
+    "id": "soc-044",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Pour qui l'école est-elle obligatoire ?",
+    "choix": [
+      "Pour tous les enfants de 3 à 16 ans qui vivent en France, français ou étrangers",
+      "Seulement pour les enfants de nationalité française",
+      "Seulement pour les enfants dont les parents ont un titre de séjour",
+      "Seulement pour les garçons de 6 à 16 ans"
+    ],
+    "bonne": 0,
+    "explication": "L'instruction est obligatoire pour tous les enfants de 3 à 16 ans qui vivent en France, filles et garçons, quelle que soit leur nationalité ou la situation de leurs parents. L'instruction en famille n'est possible qu'avec une autorisation.",
+    "reference": "Code de l'éducation, art. L131-1"
+  },
+  {
+    "id": "soc-045",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "L'autorité parentale prévoit l'obligation :",
+    "choix": [
+      "de choisir le futur métier de l'enfant",
+      "de protéger l'enfant et d'assurer son éducation",
+      "de choisir le futur conjoint de l'enfant",
+      "de faire travailler l'enfant pour aider la famille"
+    ],
+    "bonne": 1,
+    "explication": "L'autorité parentale est un ensemble de droits et de devoirs des parents pour protéger l'enfant dans sa sécurité, sa santé et sa moralité, assurer son éducation et permettre son développement, dans le respect de sa personne.",
+    "reference": "Code civil, art. 371-1"
+  },
+  {
+    "id": "soc-046",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "En cas de divorce, qui exerce l'autorité parentale ?",
+    "choix": [
+      "Seulement le père",
+      "Seulement la mère",
+      "Les deux parents, en principe",
+      "Les grands-parents"
+    ],
+    "bonne": 2,
+    "explication": "La séparation ou le divorce ne change pas l'autorité parentale : en principe, les deux parents continuent à l'exercer ensemble. Le juge peut décider autrement si c'est dans l'intérêt de l'enfant.",
+    "reference": "Code civil, art. 373-2"
+  },
+  {
+    "id": "soc-047",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel diplôme obtient-on à la fin du lycée ?",
+    "choix": [
+      "Le brevet des collèges",
+      "La licence",
+      "Le certificat d'études",
+      "Le baccalauréat"
+    ],
+    "bonne": 3,
+    "explication": "Le baccalauréat (« le bac ») se passe à la fin du lycée. Il permet de poursuivre des études supérieures. Le brevet, lui, se passe à la fin du collège.",
+    "reference": "Code de l'éducation"
+  },
+  {
+    "id": "soc-048",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Comment s'appelle le diplôme passé par les élèves à la fin du collège ?",
+    "choix": [
+      "Le diplôme national du brevet",
+      "Le baccalauréat",
+      "Le certificat d'aptitude professionnelle (CAP)",
+      "La licence"
+    ],
+    "bonne": 0,
+    "explication": "Le diplôme national du brevet (« le brevet ») se passe à la fin de la classe de 3e, au collège. Le baccalauréat, lui, se passe à la fin du lycée.",
+    "reference": "Code de l'éducation"
+  },
+  {
+    "id": "soc-049",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Dans quels établissements scolaires vont les élèves après l'école élémentaire ?",
+    "choix": [
+      "Au lycée",
+      "Au collège",
+      "À l'université",
+      "À l'école maternelle"
+    ],
+    "bonne": 1,
+    "explication": "Le parcours scolaire est : école maternelle (3-6 ans), école élémentaire (6-11 ans), collège (11-15 ans), puis lycée (15-18 ans).",
+    "reference": "Code de l'éducation"
+  },
+  {
+    "id": "soc-050",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est-ce que l'école maternelle ?",
+    "choix": [
+      "Une crèche pour les bébés de moins d'un an",
+      "Une école réservée aux mères de famille",
+      "La première école, pour les enfants de 3 à 6 ans",
+      "L'école où l'on passe le brevet"
+    ],
+    "bonne": 2,
+    "explication": "L'école maternelle accueille les enfants de 3 à 6 ans. Elle fait partie de l'instruction obligatoire depuis 2019. Ensuite, l'enfant entre à l'école élémentaire (CP).",
+    "reference": "Code de l'éducation, art. L113-1 et L131-1"
+  },
+  {
+    "id": "soc-051",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Auprès de quelle institution les parents peuvent-ils inscrire leur enfant à l'école publique ?",
+    "choix": [
+      "La préfecture",
+      "Le commissariat",
+      "La caisse d'allocations familiales (CAF)",
+      "La mairie"
+    ],
+    "bonne": 3,
+    "explication": "Pour l'école maternelle ou élémentaire publique, les parents inscrivent d'abord leur enfant à la mairie de leur commune. Ensuite, ils font l'admission auprès du directeur de l'école.",
+    "reference": "Code de l'éducation"
+  },
+  {
+    "id": "soc-052",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Un enfant inscrit à l'école :",
+    "choix": [
+      "doit être présent régulièrement et suivre tous les cours",
+      "peut choisir les cours qu'il veut suivre",
+      "peut manquer l'école quand ses parents le décident",
+      "peut refuser certains cours pour des raisons religieuses"
+    ],
+    "bonne": 0,
+    "explication": "L'élève doit aller à l'école régulièrement (on parle d'assiduité) et suivre tous les enseignements obligatoires. Les absences doivent être justifiées par les parents.",
+    "reference": "Code de l'éducation, art. L511-1 et L131-8"
+  },
+  {
+    "id": "soc-053",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Les enfants qui ne parlent pas français :",
+    "choix": [
+      "ne peuvent pas aller à l'école",
+      "vont à l'école et reçoivent une aide pour apprendre le français",
+      "doivent apprendre le français avant d'être inscrits",
+      "vont dans des écoles réservées aux étrangers"
+    ],
+    "bonne": 1,
+    "explication": "Tous les enfants doivent être scolarisés, même s'ils ne parlent pas encore français. L'école organise un accompagnement pour leur apprendre la langue tout en suivant la classe.",
+    "reference": "Code de l'éducation, art. L111-1 et L131-1"
+  },
+  {
+    "id": "soc-054",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Les parents d'élève ont le droit de :",
+    "choix": [
+      "choisir les enseignants de leur enfant",
+      "modifier le programme scolaire",
+      "être informés des résultats et du comportement de leur enfant",
+      "assister aux cours quand ils le veulent"
+    ],
+    "bonne": 2,
+    "explication": "Les parents sont informés de la scolarité de leur enfant (bulletins, rencontres avec les enseignants). Ils peuvent aussi voter et se présenter aux élections des représentants des parents d'élèves.",
+    "reference": "Code de l'éducation, art. L111-4"
+  },
+  {
+    "id": "soc-055",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qui peut manger à la cantine scolaire ?",
+    "choix": [
+      "Seulement les enfants dont les deux parents travaillent",
+      "Seulement les enfants de nationalité française",
+      "Seulement les enfants qui ont de bons résultats",
+      "Tous les élèves, quand l'école propose ce service"
+    ],
+    "bonne": 3,
+    "explication": "Quand une cantine existe dans une école primaire, tous les enfants scolarisés ont le droit d'y être inscrits, sans discrimination. La situation des parents (emploi, nationalité) ne peut pas être un motif de refus.",
+    "reference": "Code de l'éducation, art. L131-13"
+  },
+  {
+    "id": "soc-056",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel est l'âge de la majorité ?",
+    "choix": [
+      "18 ans",
+      "16 ans",
+      "21 ans",
+      "20 ans"
+    ],
+    "bonne": 0,
+    "explication": "En France, on devient majeur à 18 ans. On peut alors voter (si l'on est français), signer un contrat seul et se marier.",
+    "reference": "Code civil, art. 414"
+  },
+  {
+    "id": "soc-057",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "À l'école, il est interdit aux parents de :",
+    "choix": [
+      "rencontrer l'enseignant de leur enfant",
+      "refuser que leur enfant suive certains cours pour des raisons religieuses",
+      "voter aux élections des représentants des parents d'élèves",
+      "consulter le bulletin de notes de leur enfant"
+    ],
+    "bonne": 1,
+    "explication": "Les enseignements sont les mêmes pour tous. Les parents ne peuvent pas contester un cours (sport, sciences, histoire…) ou en dispenser leur enfant à cause de leurs convictions religieuses ou politiques.",
+    "reference": "Charte de la laïcité à l'école"
+  },
+  {
+    "id": "soc-058",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel motif d'absence est accepté par l'école ?",
+    "choix": [
+      "Des vacances en famille pendant les cours",
+      "Aider ses parents au travail",
+      "La maladie de l'enfant",
+      "Garder ses frères et sœurs à la maison"
+    ],
+    "bonne": 2,
+    "explication": "La loi prévoit quelques motifs d'absence légitimes, comme la maladie de l'enfant ou une réunion solennelle de famille. Les parents doivent toujours prévenir l'école et donner le motif.",
+    "reference": "Code de l'éducation, art. L131-8"
+  },
+  {
+    "id": "soc-059",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Des parents ne respectent pas l'obligation d'instruction pour leurs enfants. Quelle sanction maximale risquent-ils ?",
+    "choix": [
+      "Un simple rappel, sans aucune sanction",
+      "Jusqu'à 10 ans de prison",
+      "Une amende de 50 € seulement",
+      "Jusqu'à 6 mois de prison et 7 500 € d'amende"
+    ],
+    "bonne": 3,
+    "explication": "Ne pas inscrire son enfant dans une école sans excuse valable, malgré une mise en demeure de l'administration, est un délit. Les parents risquent jusqu'à 6 mois de prison et 7 500 € d'amende.",
+    "reference": "Code pénal, art. 227-17-1"
+  },
+  {
+    "id": "soc-060",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quand ont lieu les vacances scolaires de Noël ?",
+    "choix": [
+      "Environ deux semaines, à la fin décembre et au début janvier",
+      "Pendant tout le mois de décembre",
+      "Une semaine à la fin du mois de novembre",
+      "Deux mois, en juillet et en août"
+    ],
+    "bonne": 0,
+    "explication": "Les vacances de Noël durent environ deux semaines, à la fin décembre et au début janvier. Les dates exactes sont fixées chaque année par le ministère de l'Éducation nationale.",
+    "reference": "Calendrier scolaire national"
+  },
+  {
+    "id": "soc-061",
+    "theme": "societe",
+    "notion": "parentalite",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "À l'école, un enfant en situation de handicap :",
+    "choix": [
+      "doit obligatoirement rester à la maison",
+      "a le droit d'être scolarisé, avec des aménagements si besoin",
+      "ne peut pas aller à l'école publique",
+      "doit attendre d'avoir 10 ans pour être scolarisé"
+    ],
+    "bonne": 1,
+    "explication": "Tout enfant en situation de handicap a le droit d'être scolarisé, de préférence dans l'école la plus proche de chez lui. Il peut bénéficier d'aménagements et d'un accompagnant (AESH).",
+    "reference": "Loi du 11 février 2005 ; Code de l'éducation, art. L112-1"
+  },
+  {
+    "id": "soc-062",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "À quoi sert l'assurance responsabilité civile ?",
+    "choix": [
+      "À rembourser ses propres frais de santé",
+      "À payer le loyer en cas de perte d'emploi",
+      "À payer les dommages que l'on cause à d'autres personnes",
+      "À recevoir une pension de retraite"
+    ],
+    "bonne": 2,
+    "explication": "Si vous causez un dommage à quelqu'un (par exemple un dégât des eaux chez votre voisin), l'assurance responsabilité civile paie la réparation. Elle est souvent incluse dans l'assurance habitation.",
+    "reference": "Code civil, art. 1240"
+  },
+  {
+    "id": "soc-063",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une personne qui s'installe en France avec un permis de conduire obtenu hors de l'Union européenne doit en général :",
+    "choix": [
+      "le faire signer par le maire de sa commune",
+      "le garder sans aucune démarche, sans limite de temps",
+      "repasser le permis dans le mois qui suit son arrivée",
+      "demander son échange contre un permis français dans le délai prévu"
+    ],
+    "bonne": 3,
+    "explication": "Un permis obtenu hors de l'Union européenne n'est reconnu en France que pendant un an après l'installation (début de validité du premier titre de séjour). Il faut demander son échange dans ce délai, si le pays qui l'a délivré a un accord avec la France ; sinon, il faut repasser le permis.",
+    "reference": "Arrêté du 12 janvier 2012 (permis délivrés hors UE et EEE)"
+  },
+  {
+    "id": "soc-064",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "En France, la déclaration de revenus se fait :",
+    "choix": [
+      "une fois par an, auprès de l'administration fiscale",
+      "chaque mois, à la mairie",
+      "tous les cinq ans, à la préfecture",
+      "seulement quand on change d'employeur"
+    ],
+    "bonne": 0,
+    "explication": "Chaque année, au printemps, on déclare ses revenus à l'administration fiscale, le plus souvent en ligne sur impots.gouv.fr. Cette déclaration reste obligatoire avec le prélèvement à la source ; elle sert à calculer l'impôt et donne accès à certaines aides.",
+    "reference": "Code général des impôts, art. 170"
+  },
+  {
+    "id": "soc-065",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Après un déménagement, que doit faire une personne titulaire d'un titre de séjour ?",
+    "choix": [
+      "Rien, l'adresse n'a aucune importance",
+      "Déclarer sa nouvelle adresse à l'administration",
+      "Demander un nouveau passeport à son consulat",
+      "Attendre le renouvellement de son titre pour le signaler"
+    ],
+    "bonne": 1,
+    "explication": "Le titulaire d'un titre de séjour doit signaler son changement d'adresse à l'administration (en ligne sur le site de l'ANEF), dans les 3 mois. Il faut aussi prévenir la CAF, l'Assurance maladie et les impôts.",
+    "reference": "Service-Public.fr ; CESEDA"
+  },
+  {
+    "id": "soc-066",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Quelle est une obligation du locataire ?",
+    "choix": [
+      "Payer le loyer et les charges à la date prévue",
+      "Refaire toute la toiture du logement",
+      "Payer la taxe foncière à la place du propriétaire",
+      "Laisser le propriétaire entrer sans prévenir"
+    ],
+    "bonne": 0,
+    "explication": "Le locataire doit payer son loyer et ses charges, utiliser le logement de façon paisible, assurer le logement contre les risques locatifs et faire les petites réparations d'entretien.",
+    "reference": "Loi n° 89-462 du 6 juillet 1989, art. 7"
+  },
+  {
+    "id": "soc-067",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Quelle est une obligation du propriétaire qui loue un logement ?",
+    "choix": [
+      "Entrer dans le logement quand il le veut",
+      "Choisir les invités du locataire",
+      "Louer un logement décent, en bon état d'usage",
+      "Garder les clés pour contrôler le locataire"
+    ],
+    "bonne": 2,
+    "explication": "Le propriétaire doit fournir un logement décent (sans danger pour la santé et la sécurité), l'entretenir, faire les grosses réparations et laisser le locataire vivre tranquillement chez lui.",
+    "reference": "Loi n° 89-462 du 6 juillet 1989, art. 6"
+  },
+  {
+    "id": "soc-068",
+    "theme": "societe",
+    "notion": "soins",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un médecin peut-il dire à votre employeur de quelle maladie vous souffrez ?",
+    "choix": [
+      "Oui, s'il le juge utile",
+      "Oui, si l'employeur le demande par écrit",
+      "Oui, si vous êtes en arrêt maladie",
+      "Non, il est tenu au secret médical"
+    ],
+    "bonne": 3,
+    "explication": "Le médecin doit respecter le secret médical. L'arrêt de travail transmis à l'employeur ne mentionne pas la maladie. Seul le patient décide de parler ou non de sa santé.",
+    "reference": "Code de la santé publique, art. L1110-4"
+  },
+  {
+    "id": "soc-069",
+    "theme": "societe",
+    "notion": "soins",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "En France, peut-on choisir son médecin ?",
+    "choix": [
+      "Non, c'est la mairie qui l'attribue",
+      "Oui, chaque patient choisit librement son médecin",
+      "Non, c'est l'employeur qui le choisit",
+      "Oui, mais seulement parmi les médecins de son quartier"
+    ],
+    "bonne": 1,
+    "explication": "Le libre choix du médecin est un droit du patient. On choisit aussi librement son médecin traitant et on peut en changer.",
+    "reference": "Code de la santé publique, art. L1110-8"
+  },
+  {
+    "id": "soc-070",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Combien de semaines de congés payés un salarié à temps plein a-t-il par an ?",
+    "choix": [
+      "2 semaines",
+      "3 semaines",
+      "5 semaines",
+      "8 semaines"
+    ],
+    "bonne": 2,
+    "explication": "Un salarié acquiert 2,5 jours ouvrables de congés payés par mois de travail, soit 30 jours ouvrables (5 semaines) pour une année complète.",
+    "reference": "Code du travail, art. L3141-3"
+  },
+  {
+    "id": "soc-071",
+    "theme": "societe",
+    "notion": "travail",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Dans une entreprise, le règlement intérieur :",
+    "choix": [
+      "fixe le salaire de chaque salarié",
+      "remplace le contrat de travail",
+      "ne s'applique qu'aux nouveaux salariés",
+      "fixe les règles d'hygiène, de sécurité et de discipline à respecter"
+    ],
+    "bonne": 3,
+    "explication": "Le règlement intérieur, obligatoire dans les entreprises d'au moins 50 salariés, fixe les règles de santé, de sécurité et de discipline, ainsi que les sanctions possibles. Il s'applique à tous les salariés.",
+    "reference": "Code du travail, art. L1311-2 et L1321-1"
+  },
+  {
+    "id": "soc-072",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Quel numéro d'urgence peut-on appeler gratuitement dans tous les pays de l'Union européenne ?",
+    "choix": [
+      "Le 112",
+      "Le 911",
+      "Le 17",
+      "Le 3919"
+    ],
+    "bonne": 0,
+    "explication": "Le 112 est le numéro d'urgence européen : il fonctionne dans tous les pays de l'Union européenne, gratuitement, depuis un fixe ou un portable. En France, il complète le 15, le 17 et le 18.",
+    "reference": "Numéro d'urgence européen"
+  },
+  {
+    "id": "soc-073",
+    "theme": "societe",
+    "notion": "installation",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Quel numéro d'urgence permet aux personnes sourdes ou malentendantes de demander des secours par SMS, visio ou tchat ?",
+    "choix": [
+      "Le 115",
+      "Le 114",
+      "Le 119",
+      "Le 116"
+    ],
+    "bonne": 1,
+    "explication": "Le 114 est le numéro d'urgence pour les personnes sourdes, malentendantes ou qui ont des difficultés à parler. On le contacte par SMS, visio, tchat ou fax, gratuitement, 24 heures sur 24.",
+    "reference": "Numéro national d'urgence pour les personnes sourdes ou malentendantes"
+  }
+]

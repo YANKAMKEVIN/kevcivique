@@ -1,0 +1,1232 @@
+[
+  {
+    "id": "sdr-001",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "La nuit, vous entendez des cris et des coups chez vos voisins. Une femme appelle à l'aide. Que faites-vous ?",
+    "choix": [
+      "Vous appelez la police ou la gendarmerie au 17",
+      "Vous ne faites rien : ce qui se passe dans un couple est privé",
+      "Vous attendez le matin pour en parler aux autres voisins",
+      "Vous publiez un message sur le groupe de l'immeuble"
+    ],
+    "bonne": 0,
+    "explication": "Les violences dans le couple sont des infractions, pas des affaires privées. Si quelqu'un est en danger, on appelle le 17 (ou le 112) tout de suite.",
+    "reference": "Code pénal, art. 222-13 et 223-6"
+  },
+  {
+    "id": "sdr-002",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une amie vous confie que son mari l'insulte et la frappe. Elle veut parler à quelqu'un, gratuitement et de façon anonyme. Quel numéro lui donnez-vous ?",
+    "choix": [
+      "Le 115",
+      "Le 119",
+      "Le 3919",
+      "Le 3114"
+    ],
+    "bonne": 2,
+    "explication": "Le 3919 (Violences Femmes Info) écoute et conseille les victimes de violences conjugales. Il est gratuit, anonyme et ouvert 24 h/24, 7 j/7. En cas de danger immédiat, il faut appeler le 17.",
+    "reference": "Numéro national 3919"
+  },
+  {
+    "id": "sdr-003",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Le fils de vos voisins, 8 ans, a souvent des bleus. Il vous dit que son père le frappe. Que faites-vous ?",
+    "choix": [
+      "Vous ne dites rien, c'est l'éducation des parents",
+      "Vous appelez le 119 (Allô enfance en danger)",
+      "Vous en parlez seulement avec l'enfant",
+      "Vous attendez d'avoir une preuve écrite"
+    ],
+    "bonne": 1,
+    "explication": "Le 119 (Allô enfance en danger) est gratuit et ouvert jour et nuit. Tout le monde peut appeler s'il pense qu'un enfant est en danger, même sans être sûr.",
+    "reference": "Code de l'action sociale et des familles, art. L226-6"
+  },
+  {
+    "id": "sdr-004",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Sur la route, vous voyez une voiture accidentée dans le fossé. Le conducteur est blessé. Que faites-vous en premier ?",
+    "choix": [
+      "Vous sortez tout de suite le blessé de la voiture pour l'allonger",
+      "Vous continuez votre route, d'autres vont s'arrêter",
+      "Vous donnez tout de suite à boire au blessé",
+      "Vous sécurisez les lieux, puis vous appelez les secours"
+    ],
+    "bonne": 3,
+    "explication": "Il faut retenir trois étapes : protéger, alerter, secourir. On sécurise d'abord pour éviter un deuxième accident, puis on appelle le 15, le 18 ou le 112. On ne déplace pas un blessé sauf danger immédiat.",
+    "reference": "Code pénal, art. 223-6 ; gestes de premiers secours"
+  },
+  {
+    "id": "sdr-005",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Dans la rue, une personne tombe par terre devant vous et ne répond plus. Que faites-vous ?",
+    "choix": [
+      "Vous passez votre chemin, ce n'est pas votre rôle",
+      "Vous attendez qu'elle se réveille toute seule",
+      "Vous cherchez d'abord ses papiers dans son sac pour savoir qui c'est",
+      "Vous appelez le 15 ou le 112 et vous restez près d'elle"
+    ],
+    "bonne": 3,
+    "explication": "Toute personne doit porter secours à quelqu'un en danger, au moins en appelant les secours. Ne rien faire peut être puni : c'est la non-assistance à personne en danger.",
+    "reference": "Code pénal, art. 223-6"
+  },
+  {
+    "id": "sdr-006",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Dans la rue, un policier vous demande de présenter un document d'identité. Que faites-vous ?",
+    "choix": [
+      "Vous refusez, car la police n'a pas le droit de vous contrôler",
+      "Vous présentez calmement votre titre de séjour ou passeport",
+      "Vous partez en courant pour éviter les problèmes",
+      "Vous montrez la carte d'un ami à la place"
+    ],
+    "bonne": 1,
+    "explication": "La police et la gendarmerie peuvent contrôler l'identité des personnes. Un étranger doit pouvoir présenter les documents qui l'autorisent à séjourner en France (titre de séjour, visa…). On reste calme, même si on n'est pas d'accord.",
+    "reference": "Code de procédure pénale, art. 78-1 et 78-2 ; CESEDA, art. L812-1 et L812-2"
+  },
+  {
+    "id": "sdr-007",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Vous avez été contrôlé par la police et vous trouvez que le policier vous a mal parlé. Que pouvez-vous faire ?",
+    "choix": [
+      "Le signaler ensuite, par exemple au Défenseur des droits",
+      "Rien, on ne peut jamais se plaindre de la police en France",
+      "Refuser tous les contrôles à l'avenir",
+      "Payer une taxe pour pouvoir contester"
+    ],
+    "bonne": 0,
+    "explication": "On obéit au contrôle sur le moment, mais on peut contester après. Le Défenseur des droits contrôle le respect de la déontologie par les forces de sécurité ; c'est gratuit. On peut aussi porter plainte.",
+    "reference": "Constitution, art. 71-1 (Défenseur des droits)"
+  },
+  {
+    "id": "sdr-008",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "On vous a volé votre téléphone dans le bus. Que pouvez-vous faire ?",
+    "choix": [
+      "Porter plainte à la mairie de votre quartier",
+      "Rien, seuls les Français peuvent porter plainte",
+      "Porter plainte au commissariat ou à la gendarmerie",
+      "Payer un avocat, c'est obligatoire pour porter plainte"
+    ],
+    "bonne": 2,
+    "explication": "Toute victime d'une infraction, française ou étrangère, peut porter plainte. On va au commissariat ou à la gendarmerie, sans avocat obligatoire. Pour certains vols, on peut aussi commencer en ligne.",
+    "reference": "Code de procédure pénale, art. 15-3"
+  },
+  {
+    "id": "sdr-009",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Vous travaillez depuis un an. L'impôt est déjà prélevé chaque mois sur votre salaire. Devez-vous faire une déclaration de revenus ?",
+    "choix": [
+      "Non, le prélèvement remplace la déclaration",
+      "Oui, il faut déclarer ses revenus chaque année",
+      "Seulement si vous avez la nationalité française",
+      "Seulement si vous êtes propriétaire de votre logement"
+    ],
+    "bonne": 1,
+    "explication": "Même avec le prélèvement à la source, chaque foyer qui habite en France doit déclarer ses revenus une fois par an. C'est cette déclaration qui permet de calculer le bon montant d'impôt.",
+    "reference": "Code général des impôts, art. 170"
+  },
+  {
+    "id": "sdr-010",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un patron vous propose du travail, mais sans contrat et sans fiche de paie, payé en espèces. Que dit la loi ?",
+    "choix": [
+      "C'est autorisé si vous êtes d'accord tous les deux",
+      "C'est autorisé pendant les trois premiers mois",
+      "C'est autorisé dans les petites entreprises",
+      "C'est interdit : c'est du travail non déclaré"
+    ],
+    "bonne": 3,
+    "explication": "Le travail « au noir » est interdit. Le salarié n'est alors pas protégé : pas de droits au chômage, pas de points de retraite, pas de couverture en cas d'accident du travail. Et l'État perd les cotisations qui financent la protection sociale.",
+    "reference": "Code du travail, art. L8221-1"
+  },
+  {
+    "id": "sdr-011",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Vous voulez vous débarrasser d'un vieux canapé. Que faites-vous ?",
+    "choix": [
+      "Vous le laissez sur le trottoir n'importe quel jour",
+      "Vous le déposez discrètement dans un bois voisin",
+      "Vous l'apportez à la déchetterie ou aux encombrants",
+      "Vous le brûlez au fond de votre jardin"
+    ],
+    "bonne": 2,
+    "explication": "Déposer des déchets dans la rue ou dans la nature est interdit et puni d'une amende. La mairie indique comment se débarrasser des gros objets : déchetterie ou ramassage des encombrants.",
+    "reference": "Code pénal (contraventions) ; Code de l'environnement, art. L541-3"
+  },
+  {
+    "id": "sdr-012",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un homme jette son mégot de cigarette sur le trottoir. Que dit la loi ?",
+    "choix": [
+      "C'est interdit et il peut recevoir une amende",
+      "C'est autorisé en ville",
+      "C'est autorisé si le mégot est éteint",
+      "C'est interdit seulement dans les parcs et les jardins publics"
+    ],
+    "bonne": 0,
+    "explication": "Jeter un mégot, un papier ou un déchet par terre sur la voie publique est interdit. Les mégots polluent l'eau et les sols. Il faut utiliser une poubelle ou un cendrier.",
+    "reference": "Code pénal (contraventions) ; Code de l'environnement"
+  },
+  {
+    "id": "sdr-013",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Vous avez des bouteilles en verre vides. Que faites-vous ?",
+    "choix": [
+      "Vous les mettez dans le conteneur réservé au verre",
+      "Vous les jetez dans la poubelle des déchets ménagers",
+      "Vous les laissez au pied d'un arbre",
+      "Vous les cassez et les jetez dans le caniveau"
+    ],
+    "bonne": 0,
+    "explication": "Trier ses déchets permet de les recycler. Le verre se recycle à l'infini. Chaque commune explique ses règles de tri, et respecter l'environnement est un devoir de chacun.",
+    "reference": "Charte de l'environnement, art. 2"
+  },
+  {
+    "id": "sdr-014",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Vous organisez un anniversaire chez vous avec de la musique. Que devez-vous faire ?",
+    "choix": [
+      "Rien : avant 22 h, on peut faire tout le bruit qu'on veut",
+      "Rien : le samedi, le bruit est toujours autorisé",
+      "Veiller à ne pas déranger vos voisins, surtout la nuit",
+      "Rien : vous êtes chez vous, les voisins doivent accepter"
+    ],
+    "bonne": 2,
+    "explication": "La tranquillité des voisins doit être respectée à toute heure. La nuit, le tapage nocturne est puni d'une amende. Le jour aussi, un bruit trop fort ou trop long peut être sanctionné.",
+    "reference": "Code de la santé publique, art. R1336-5 ; Code pénal, art. R623-2"
+  },
+  {
+    "id": "sdr-015",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Votre voisin met la musique très fort presque toutes les nuits. Que faites-vous ?",
+    "choix": [
+      "Vous coupez l'électricité de son appartement au compteur",
+      "Vous lui parlez, puis vous appelez la police si cela continue",
+      "Vous arrêtez de payer votre loyer jusqu'au calme",
+      "Vous mettez des messages menaçants dans sa boîte aux lettres"
+    ],
+    "bonne": 1,
+    "explication": "Il faut d'abord essayer le dialogue. Si le bruit continue la nuit, c'est du tapage nocturne : la police peut intervenir. On ne doit jamais se faire justice soi-même.",
+    "reference": "Code pénal, art. R623-2"
+  },
+  {
+    "id": "sdr-016",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un collègue veut publier sur internet une photo de vous prise pendant une fête, sans vous demander. Que dit la loi ?",
+    "choix": [
+      "Il peut, car c'est lui qui a pris la photo",
+      "Il peut, car vous n'êtes pas une personne connue",
+      "Il peut, si la fête avait lieu au travail",
+      "Il doit avoir votre accord pour diffuser votre image"
+    ],
+    "bonne": 3,
+    "explication": "Chacun a droit au respect de sa vie privée et de son image. Pour publier la photo d'une personne reconnaissable, il faut en principe son accord.",
+    "reference": "Code civil, art. 9"
+  },
+  {
+    "id": "sdr-017",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Votre fille de 14 ans reçoit chaque jour des insultes et des menaces sur un réseau social. Que faites-vous ?",
+    "choix": [
+      "Vous supprimez les messages et vous n'en parlez pas",
+      "Vous lui conseillez de répondre par des insultes",
+      "Vous attendez : ce n'est que sur internet",
+      "Vous gardez les preuves et vous appelez le 3018"
+    ],
+    "bonne": 3,
+    "explication": "Le cyberharcèlement est un délit. Le 3018 est le numéro gratuit pour les jeunes victimes de harcèlement en ligne. Il faut garder des captures d'écran : elles servent pour signaler ou porter plainte.",
+    "reference": "Code pénal, art. 222-33-2-2"
+  },
+  {
+    "id": "sdr-018",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Dans votre entreprise, les salariés décident de faire grève. Vous voulez participer. Que dit la loi ?",
+    "choix": [
+      "Vous devez d'abord demander l'autorisation écrite à votre patron",
+      "C'est un droit : vous ne pouvez pas être licencié pour cela",
+      "Seuls les fonctionnaires ont le droit de faire grève",
+      "Vous serez payé normalement pendant les jours de grève"
+    ],
+    "bonne": 1,
+    "explication": "Le droit de grève est reconnu par la Constitution. Un salarié ne peut pas être sanctionné pour avoir fait grève, mais il n'est pas payé pour les heures non travaillées.",
+    "reference": "Préambule de la Constitution de 1946, al. 7"
+  },
+  {
+    "id": "sdr-019",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une manifestation pacifique est organisée dans votre ville. Vous êtes étranger et vous voulez y participer. Que dit la loi ?",
+    "choix": [
+      "Vous avez le droit de manifester pacifiquement, sans arme",
+      "Il vous faut une autorisation personnelle du préfet",
+      "Seuls les Français ont le droit de manifester",
+      "Vous devez d'abord vous inscrire sur les listes électorales"
+    ],
+    "bonne": 0,
+    "explication": "La liberté de manifester est une liberté pour tous, Français et étrangers. Elle doit s'exercer dans le calme, sans violence et sans arme. Ce sont les organisateurs qui déclarent la manifestation.",
+    "reference": "DDHC, art. 10 et 11 ; Code de la sécurité intérieure, art. L211-1"
+  },
+  {
+    "id": "sdr-020",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une femme mariée veut divorcer. Son mari n'est pas d'accord. Que dit la loi ?",
+    "choix": [
+      "Elle a obligatoirement besoin de son accord",
+      "Seul le mari a le droit de demander le divorce",
+      "Elle peut le demander, même sans son accord",
+      "Elle doit attendre d'avoir dix ans de mariage"
+    ],
+    "bonne": 2,
+    "explication": "En France, la femme et l'homme ont les mêmes droits. Chaque époux peut demander le divorce au juge, même si l'autre refuse.",
+    "reference": "Code civil, art. 229 et suivants"
+  },
+  {
+    "id": "sdr-021",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une femme enceinte veut faire une interruption volontaire de grossesse (IVG). Son mari est contre. Qui décide ?",
+    "choix": [
+      "Le mari seul",
+      "La femme seule",
+      "Les deux familles ensemble",
+      "Le médecin seul"
+    ],
+    "bonne": 1,
+    "explication": "L'IVG est une liberté garantie par la Constitution depuis 2024. La décision appartient à la femme : ni son mari, ni sa famille ne peuvent l'obliger ou l'en empêcher.",
+    "reference": "Constitution, art. 34 ; Code de la santé publique, art. L2212-1"
+  },
+  {
+    "id": "sdr-022",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Dans le métro, vous voyez un homme frapper une jeune femme. Que faites-vous ?",
+    "choix": [
+      "Vous filmez la scène pour la publier ensuite sur les réseaux sociaux",
+      "Vous ne faites rien, ce n'est pas votre affaire",
+      "Vous frappez l'agresseur avec un objet",
+      "Vous alertez la police ou un agent, sans vous mettre en danger"
+    ],
+    "bonne": 3,
+    "explication": "Face à une agression, on doit agir sans se mettre soi-même en danger : alerter la police, un agent ou les autres passagers. Ensuite, on peut témoigner pour aider la victime.",
+    "reference": "Code pénal, art. 223-6"
+  },
+  {
+    "id": "sdr-023",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Votre employeur garde votre passeport « pour être sûr que vous ne partirez pas ». Que dit la loi ?",
+    "choix": [
+      "Il a le droit si vous êtes logé par l'entreprise",
+      "Il a le droit pendant la période d'essai",
+      "Il n'a pas le droit : vos papiers vous appartiennent",
+      "Il a le droit si votre contrat de travail le prévoit"
+    ],
+    "bonne": 2,
+    "explication": "Personne ne peut garder vos papiers d'identité pour vous contrôler. Confisquer les papiers d'un travailleur peut être un signe de travail forcé ou de traite des êtres humains : on peut alerter la police ou l'inspection du travail.",
+    "reference": "Code pénal, art. 225-4-1 (traite des êtres humains) et 225-14-1 (travail forcé)"
+  },
+  {
+    "id": "sdr-024",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Au parc, un parent dit qu'une gifle est normale pour éduquer un enfant. Que dit la loi ?",
+    "choix": [
+      "Les violences sur les enfants sont interdites, même pour éduquer",
+      "Une gifle est autorisée si l'enfant a vraiment désobéi",
+      "Les parents ont toujours le droit de frapper leurs propres enfants",
+      "Les gifles sont autorisées jusqu'à l'âge de 10 ans"
+    ],
+    "bonne": 0,
+    "explication": "Depuis 2019, la loi dit que l'autorité parentale s'exerce sans violences physiques ou psychologiques. L'enfant a droit au respect de son corps et de sa dignité.",
+    "reference": "Code civil, art. 371-1"
+  },
+  {
+    "id": "sdr-025",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un mari interdit à sa femme de travailler et d'ouvrir un compte en banque. Que dit la loi ?",
+    "choix": [
+      "Elle est libre de travailler et d'avoir son propre compte",
+      "Elle doit avoir l'accord de son mari pour les deux démarches",
+      "Elle peut travailler, mais pas ouvrir un compte",
+      "Elle peut ouvrir un compte, mais pas travailler"
+    ],
+    "bonne": 0,
+    "explication": "Hommes et femmes sont égaux en droits. Une femme mariée peut travailler et ouvrir un compte bancaire sans demander l'autorisation de son mari.",
+    "reference": "Code civil, art. 221 et 223"
+  },
+  {
+    "id": "sdr-026",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une famille veut marier sa fille de 17 ans avec un homme qu'elle ne veut pas épouser. Que dit la loi ?",
+    "choix": [
+      "C'est autorisé si les deux familles sont d'accord pour ce mariage",
+      "C'est autorisé si le mariage a lieu à l'étranger",
+      "C'est interdit : il faut être majeur et libre de dire oui",
+      "C'est autorisé si la fille a déjà plus de 16 ans"
+    ],
+    "bonne": 2,
+    "explication": "En France, on ne peut se marier qu'à partir de 18 ans, et chaque époux doit dire oui librement. Le mariage forcé est interdit et puni. On peut demander de l'aide à la police ou à une association.",
+    "reference": "Code civil, art. 144 et 146"
+  },
+  {
+    "id": "sdr-027",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Au travail, un collègue fait des remarques racistes à un autre collègue. Que dit la loi ?",
+    "choix": [
+      "C'est autorisé, c'est la liberté d'expression",
+      "Les injures racistes sont interdites et punies par la loi",
+      "C'est autorisé si c'est pour plaisanter",
+      "C'est interdit seulement dans les services publics et les écoles"
+    ],
+    "bonne": 1,
+    "explication": "La liberté d'expression a des limites : l'injure raciste est punie par la loi. La victime peut prévenir l'employeur, porter plainte ou saisir le Défenseur des droits.",
+    "reference": "Loi du 29 juillet 1881, art. 33 ; Code pénal, art. R625-8-1 ; Code du travail, art. L1132-1"
+  },
+  {
+    "id": "sdr-028",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "En plein hiver, vous voyez une personne qui dort dehors et semble avoir très froid. Que pouvez-vous faire ?",
+    "choix": [
+      "Appeler le 119",
+      "Appeler le 3919",
+      "Appeler le 17 pour la faire expulser",
+      "Appeler le 115, le Samu social"
+    ],
+    "bonne": 3,
+    "explication": "Le 115 est le numéro gratuit d'urgence pour les personnes sans abri. Il peut envoyer une équipe et trouver un hébergement. Si la personne semble en danger de mort, on appelle le 15.",
+    "reference": "Code de l'action sociale et des familles, art. L345-2"
+  },
+  {
+    "id": "sdr-029",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Dans votre immeuble, vous voyez de la fumée sortir d'un appartement. Que faites-vous ?",
+    "choix": [
+      "Vous appelez le 3919",
+      "Vous attendez que le propriétaire revienne",
+      "Vous prenez l'ascenseur pour aller voir",
+      "Vous appelez les pompiers au 18 ou le 112"
+    ],
+    "bonne": 3,
+    "explication": "En cas d'incendie, on appelle tout de suite le 18 (pompiers) ou le 112. On n'utilise jamais l'ascenseur pendant un incendie.",
+    "reference": "Numéros d'urgence"
+  },
+  {
+    "id": "sdr-030",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un journal local publie un article qui critique le maire. Le maire veut faire interdire ce journal. Que dit la loi ?",
+    "choix": [
+      "Le maire peut interdire tous les journaux de sa ville",
+      "Le maire ne peut pas interdire un journal qui le critique",
+      "Le journal doit demander l'accord du maire avant de publier",
+      "Seuls les journaux nationaux peuvent critiquer un élu"
+    ],
+    "bonne": 1,
+    "explication": "La liberté de la presse est protégée en France. Un journal peut critiquer les élus. S'il publie des propos faux et blessants, la personne visée peut aller devant un juge, mais personne ne peut le censurer à l'avance.",
+    "reference": "Loi du 29 juillet 1881 sur la liberté de la presse ; DDHC, art. 11"
+  },
+  {
+    "id": "sdr-031",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Votre frère est placé en garde à vue au commissariat. Quel droit a-t-il ?",
+    "choix": [
+      "Être assisté par un avocat dès le début",
+      "Rentrer dormir chez lui et revenir le lendemain",
+      "Choisir lui-même le policier qui va l'interroger",
+      "Refuser la garde à vue s'il se dit innocent"
+    ],
+    "bonne": 0,
+    "explication": "En garde à vue, la personne a des droits : être assistée par un avocat dès le début, garder le silence, faire prévenir un proche, voir un médecin et avoir un interprète si besoin.",
+    "reference": "Code de procédure pénale, art. 63-1 et 63-3-1"
+  },
+  {
+    "id": "sdr-032",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Vous devez aller au tribunal, mais vous avez de faibles revenus et ne pouvez pas payer un avocat. Que pouvez-vous faire ?",
+    "choix": [
+      "Demander une avance à la CAF",
+      "Renoncer, car un avocat est réservé à ceux qui peuvent payer",
+      "Demander l'aide juridictionnelle",
+      "Demander au maire de vous défendre"
+    ],
+    "bonne": 2,
+    "explication": "L'aide juridictionnelle permet aux personnes qui ont peu de revenus d'avoir un avocat payé en tout ou en partie par l'État. C'est une garantie de l'égalité devant la justice.",
+    "reference": "Loi n° 91-647 du 10 juillet 1991"
+  },
+  {
+    "id": "sdr-033",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Vous voulez porter plainte pour une agression, mais l'agent d'accueil du commissariat vous dit de revenir plus tard. Que dit la loi ?",
+    "choix": [
+      "La police peut refuser une plainte si elle a trop de travail",
+      "La police doit enregistrer la plainte de toute victime",
+      "Une plainte n'est possible qu'avec un certificat médical",
+      "Seul un avocat peut déposer une plainte"
+    ],
+    "bonne": 1,
+    "explication": "Les policiers et les gendarmes sont obligés de recevoir les plaintes des victimes, dans n'importe quel commissariat ou gendarmerie. On peut aussi écrire directement au procureur de la République.",
+    "reference": "Code de procédure pénale, art. 15-3"
+  },
+  {
+    "id": "sdr-034",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une femme dit que son mari ne la frappe pas, mais qu'il l'humilie, la menace et contrôle tout ce qu'elle fait. Que dit la loi ?",
+    "choix": [
+      "Sans coups, ce n'est pas une violence au sens de la loi française",
+      "C'est puni seulement si le couple n'est pas marié",
+      "C'est puni seulement s'il y a des témoins",
+      "Les violences psychologiques dans le couple sont aussi punies"
+    ],
+    "bonne": 3,
+    "explication": "La loi punit les violences psychologiques et le harcèlement dans le couple, pas seulement les coups. La victime peut appeler le 3919, porter plainte et demander une protection au juge.",
+    "reference": "Code pénal, art. 222-33-2-1"
+  },
+  {
+    "id": "sdr-035",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une femme victime de violences conjugales veut être protégée rapidement, sans attendre un procès pénal. Que peut-elle demander ?",
+    "choix": [
+      "Un divorce rapide prononcé par le maire",
+      "Une attestation de domicile à la préfecture",
+      "Une ordonnance de protection auprès du juge",
+      "Un certificat de bonne conduite au commissariat"
+    ],
+    "bonne": 2,
+    "explication": "Le juge aux affaires familiales peut délivrer une ordonnance de protection : il peut par exemple interdire au conjoint violent d'approcher la victime et lui attribuer le logement. Elle peut être demandée même sans plainte.",
+    "reference": "Code civil, art. 515-9 et suivants"
+  },
+  {
+    "id": "sdr-036",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une femme est menacée par son conjoint qui est dans la pièce à côté. Elle ne peut pas parler au téléphone sans être entendue. Que peut-elle faire ?",
+    "choix": [
+      "Envoyer un SMS au 114",
+      "Envoyer un courrier au commissariat",
+      "Attendre que son conjoint s'endorme pour appeler le 3919",
+      "Laisser un message sur le site de la mairie"
+    ],
+    "bonne": 0,
+    "explication": "Le 114 est un numéro d'urgence qui reçoit des SMS. Il est destiné aux personnes sourdes ou malentendantes, mais aussi aux victimes qui ne peuvent pas parler. Il transmet l'alerte à la police, aux pompiers ou au SAMU.",
+    "reference": "Numéro d'urgence 114"
+  },
+  {
+    "id": "sdr-037",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un homme pense qu'il peut imposer des relations sexuelles à sa femme parce qu'ils sont mariés. Que dit la loi ?",
+    "choix": [
+      "Le viol est un crime, même entre époux",
+      "Le mariage oblige les époux à accepter les relations sexuelles",
+      "C'est seulement interdit entre personnes non mariées",
+      "C'est une affaire privée que la justice ne juge pas"
+    ],
+    "bonne": 0,
+    "explication": "Toute relation sexuelle imposée sans consentement est un viol, que le couple soit marié ou non. Le mariage ne supprime jamais le droit de dire non.",
+    "reference": "Code pénal, art. 222-23 et 222-24"
+  },
+  {
+    "id": "sdr-038",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Au bord d'un lac, vous voyez quelqu'un en train de se noyer. Vous ne savez pas nager. Que vous demande la loi ?",
+    "choix": [
+      "De plonger quand même, sinon vous serez puni",
+      "Rien du tout, puisque vous ne savez pas nager",
+      "D'alerter les secours, sans vous mettre en danger",
+      "D'attendre de voir si quelqu'un d'autre réagit"
+    ],
+    "bonne": 2,
+    "explication": "La loi oblige à porter assistance à une personne en péril, par une action personnelle ou en provoquant un secours, si cela ne fait pas courir de risque à soi-même ou aux autres. Appeler le 112 ou le 18 et lancer un objet qui flotte, c'est déjà agir.",
+    "reference": "Code pénal, art. 223-6"
+  },
+  {
+    "id": "sdr-039",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "En faisant une manœuvre, vous abîmez une voiture garée. Personne ne vous a vu. Que devez-vous faire ?",
+    "choix": [
+      "Partir, puisque personne n'a été blessé",
+      "Vous arrêter et laisser vos coordonnées au propriétaire ou prévenir la police",
+      "Partir, puisque personne ne vous a vu",
+      "Attendre une heure puis partir si le propriétaire ne revient pas, sans rien laisser"
+    ],
+    "bonne": 1,
+    "explication": "Un conducteur qui cause un accident doit s'arrêter, même s'il n'y a que des dégâts matériels. Partir sans laisser ses coordonnées, c'est un délit de fuite.",
+    "reference": "Code de la route, art. L231-1 ; Code pénal, art. 434-10"
+  },
+  {
+    "id": "sdr-040",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Votre voisin a reçu une amende pour stationnement interdit. De quel type d'infraction s'agit-il ?",
+    "choix": [
+      "Un délit",
+      "Un crime",
+      "Une faute civile sans sanction",
+      "Une contravention"
+    ],
+    "bonne": 3,
+    "explication": "Il existe trois types d'infractions, de la moins grave à la plus grave : la contravention (ex. stationnement interdit), le délit (ex. vol), le crime (ex. meurtre).",
+    "reference": "Code pénal, art. 111-1"
+  },
+  {
+    "id": "sdr-041",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Vous venez de créer votre activité de micro-entrepreneur (auto-entrepreneur). Quelle est votre obligation ?",
+    "choix": [
+      "Rien, les micro-entrepreneurs n'ont aucune cotisation",
+      "Déclarer seulement si vous gagnez plus qu'un salarié",
+      "Déclarer seulement pendant la première année de votre activité",
+      "Déclarer votre chiffre d'affaires et payer vos cotisations"
+    ],
+    "bonne": 3,
+    "explication": "Un micro-entrepreneur doit déclarer régulièrement son chiffre d'affaires à l'Urssaf, même s'il est nul, et payer les cotisations correspondantes. Ces cotisations lui donnent des droits (santé, retraite).",
+    "reference": "Code de la sécurité sociale, art. L613-7"
+  },
+  {
+    "id": "sdr-042",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Vous recevez des aides de la CAF. Vous commencez à vivre en couple. Que devez-vous faire ?",
+    "choix": [
+      "Rien, la CAF le découvrira elle-même",
+      "Déclarer ce changement de situation à la CAF",
+      "Le déclarer seulement en cas de mariage",
+      "Attendre la fin de l'année pour voir"
+    ],
+    "bonne": 1,
+    "explication": "Il faut signaler tout changement de situation (couple, revenus, adresse). Ne pas le faire peut entraîner le remboursement des sommes reçues en trop, et une fraude volontaire est sanctionnée.",
+    "reference": "Code de la sécurité sociale, art. L114-17"
+  },
+  {
+    "id": "sdr-043",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un collègue trouve injuste de voir des cotisations retirées de son salaire brut. À quoi servent-elles ?",
+    "choix": [
+      "À financer la santé, la retraite et le chômage",
+      "À payer le salaire du patron de l'entreprise",
+      "À rembourser les dettes et les crédits de l'entreprise",
+      "À financer uniquement les partis politiques"
+    ],
+    "bonne": 0,
+    "explication": "Les cotisations sociales financent la Sécurité sociale (maladie, famille, retraite) et l'assurance chômage. C'est un système de solidarité : chacun cotise et chacun est protégé.",
+    "reference": "Code de la sécurité sociale"
+  },
+  {
+    "id": "sdr-044",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Votre employeur vous déclare 20 heures par semaine, mais vous travaillez 35 heures. Que pouvez-vous faire ?",
+    "choix": [
+      "Rien, puisque vous avez signé un contrat de 20 heures par semaine",
+      "Vous adresser au maire, qui fixe les horaires",
+      "Vous adresser à l'inspection du travail ou aux prud'hommes",
+      "Demander à la CAF de vous payer la différence"
+    ],
+    "bonne": 2,
+    "explication": "Ne pas déclarer une partie des heures travaillées, c'est aussi du travail dissimulé. Le salarié peut réclamer ses salaires aux prud'hommes et signaler la situation à l'inspection du travail.",
+    "reference": "Code du travail, art. L8221-5"
+  },
+  {
+    "id": "sdr-045",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Votre voisin veut brûler dans son jardin les branches et les feuilles qu'il a coupées. Que dit la règle ?",
+    "choix": [
+      "C'est toujours autorisé dans un jardin privé",
+      "C'est en principe interdit, à cause de la pollution",
+      "C'est autorisé si le feu reste petit et bien surveillé",
+      "C'est autorisé uniquement le dimanche matin"
+    ],
+    "bonne": 1,
+    "explication": "Brûler ses déchets verts (branches, feuilles, herbe) dans son jardin est interdit, sauf rares dérogations, car cela pollue l'air et peut provoquer des incendies. On peut les composter ou les déposer en déchetterie.",
+    "reference": "Code de l'environnement, art. L541-21-1 ; règlement sanitaire départemental"
+  },
+  {
+    "id": "sdr-046",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une petite entreprise de travaux jette ses gravats dans un champ pour ne pas payer la déchetterie. Que dit la loi ?",
+    "choix": [
+      "C'est autorisé si le champ n'est pas clôturé",
+      "C'est autorisé si les gravats sont des matériaux naturels",
+      "C'est autorisé si le maire n'est pas prévenu",
+      "C'est un dépôt sauvage interdit et sanctionné"
+    ],
+    "bonne": 3,
+    "explication": "Abandonner des déchets dans la nature est interdit et puni, plus sévèrement encore pour un professionnel. La Charte de l'environnement rappelle que chacun doit participer à la préservation de l'environnement.",
+    "reference": "Code de l'environnement, art. L541-3 et L541-46 ; Charte de l'environnement, art. 2"
+  },
+  {
+    "id": "sdr-047",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Après une séparation, l'ancien compagnon d'une femme menace de publier des photos intimes qu'elle lui avait envoyées. Que dit la loi ?",
+    "choix": [
+      "C'est autorisé puisqu'elle les lui a envoyées",
+      "C'est interdit seulement si les photos lui ont été volées",
+      "C'est un délit, même si elle les avait envoyées elle-même",
+      "C'est autorisé si le compte est anonyme"
+    ],
+    "bonne": 2,
+    "explication": "Diffuser une image à caractère sexuel d'une personne sans son accord est un délit, même si elle avait accepté la photo au départ. La victime peut porter plainte et demander le retrait des images.",
+    "reference": "Code pénal, art. 226-2-1"
+  },
+  {
+    "id": "sdr-048",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Sur internet, vous voyez une vidéo qui appelle à la violence contre les personnes d'une religion. Où pouvez-vous la signaler ?",
+    "choix": [
+      "Sur la plateforme Pharos de l'État",
+      "À la caisse d'allocations familiales",
+      "Au service des impôts de votre ville",
+      "Au numéro d'urgence 115"
+    ],
+    "bonne": 0,
+    "explication": "Pharos (internet-signalement.gouv.fr) reçoit les signalements de contenus illégaux en ligne : appels à la haine, menaces, terrorisme, pédocriminalité. On peut aussi signaler le contenu à la plateforme qui l'héberge.",
+    "reference": "Ministère de l'Intérieur, plateforme Pharos"
+  },
+  {
+    "id": "sdr-049",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une personne publie sur un réseau social que vous avez volé de l'argent à votre employeur. C'est faux. Que pouvez-vous faire ?",
+    "choix": [
+      "Porter plainte pour diffamation",
+      "Rien, c'est la liberté d'expression",
+      "Publier à votre tour de fausses accusations contre elle",
+      "Demander au maire de fermer son compte"
+    ],
+    "bonne": 0,
+    "explication": "La liberté d'expression a des limites. Accuser publiquement quelqu'un d'un fait qui porte atteinte à son honneur, c'est de la diffamation, punie par la loi.",
+    "reference": "Loi du 29 juillet 1881, art. 29 et 32"
+  },
+  {
+    "id": "sdr-050",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Votre association veut organiser un défilé dans les rues de la ville pour défendre une cause. Que doit-elle faire ?",
+    "choix": [
+      "Rien, aucune démarche n'est jamais nécessaire",
+      "Obtenir l'accord écrit de chaque habitant de la rue",
+      "La déclarer à l'avance en mairie ou en préfecture",
+      "Payer une taxe à la police nationale avant le défilé"
+    ],
+    "bonne": 2,
+    "explication": "Les manifestations sur la voie publique doivent être déclarées par les organisateurs, au moins 3 jours francs et au plus 15 jours avant, à la mairie ou, dans certaines villes, à la préfecture. Les autorités peuvent l'interdire seulement en cas de risque grave pour l'ordre public.",
+    "reference": "Code de la sécurité intérieure, art. L211-1 et L211-2"
+  },
+  {
+    "id": "sdr-051",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Les agents d'un réseau de transports publics veulent faire grève. Quelle règle s'applique ?",
+    "choix": [
+      "La grève est interdite dans les services publics",
+      "Un préavis doit être déposé au moins 5 jours avant",
+      "Chaque agent doit demander l'accord du ministre des Transports",
+      "La grève ne peut durer qu'une heure par jour"
+    ],
+    "bonne": 1,
+    "explication": "Dans les services publics, le droit de grève existe mais il est encadré : un syndicat représentatif doit déposer un préavis au moins cinq jours francs avant le début de la grève.",
+    "reference": "Code du travail, art. L2512-2"
+  },
+  {
+    "id": "sdr-052",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un journaliste a révélé une affaire grâce à un informateur. La personne mise en cause exige qu'il donne le nom de cet informateur. Que dit la loi ?",
+    "choix": [
+      "Il est obligé de donner le nom dès qu'on le lui demande",
+      "Il doit donner le nom au maire de sa ville",
+      "Les journalistes n'ont pas le droit d'avoir des informateurs",
+      "Le secret des sources des journalistes est protégé"
+    ],
+    "bonne": 3,
+    "explication": "La protection des sources est une garantie de la liberté de la presse. On ne peut y porter atteinte qu'à titre exceptionnel, pour un motif très important d'intérêt public.",
+    "reference": "Loi du 29 juillet 1881, art. 2"
+  },
+  {
+    "id": "sdr-053",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un couple marié est d'accord pour divorcer et sur toutes les conséquences (enfants, logement, argent). Comment se passe en principe ce divorce par consentement mutuel ?",
+    "choix": [
+      "Les époux doivent obligatoirement passer devant un juge aux affaires familiales",
+      "Le maire prononce le divorce à la mairie",
+      "Un seul avocat pour les deux époux suffit toujours",
+      "Chaque époux a son avocat, puis l'accord est déposé chez un notaire"
+    ],
+    "bonne": 3,
+    "explication": "Depuis 2017, le divorce par consentement mutuel se fait en principe sans juge : chaque époux a son propre avocat, ils signent une convention qui est déposée chez un notaire. Le juge intervient si un enfant mineur demande à être entendu.",
+    "reference": "Code civil, art. 229-1 à 229-4"
+  },
+  {
+    "id": "sdr-054",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une jeune fille de 16 ans est enceinte et veut avorter. Elle ne veut pas en parler à ses parents. Que dit la loi ?",
+    "choix": [
+      "Elle doit avoir l'accord de ses deux parents",
+      "Elle peut avorter sans eux, avec un adulte de son choix",
+      "Elle doit attendre d'avoir 18 ans",
+      "Elle doit obtenir l'accord d'un juge des enfants avant l'IVG"
+    ],
+    "bonne": 1,
+    "explication": "Une mineure peut garder le secret vis-à-vis de ses parents. Elle doit alors être accompagnée par une personne majeure de son choix. L'IVG est prise en charge à 100 %.",
+    "reference": "Code de la santé publique, art. L2212-7"
+  },
+  {
+    "id": "sdr-055",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une femme se demande jusqu'à quand elle peut faire une IVG en France. Que dit la loi ?",
+    "choix": [
+      "Jusqu'à la fin de la 14e semaine de grossesse",
+      "Jusqu'à la fin de la 8e semaine de grossesse",
+      "Jusqu'à la fin de la 10e semaine de grossesse",
+      "Jusqu'à la fin du 6e mois de grossesse"
+    ],
+    "bonne": 0,
+    "explication": "Depuis la loi de 2022, l'IVG est possible jusqu'à la fin de la 14e semaine de grossesse. Depuis 2024, la Constitution garantit aux femmes la liberté d'y recourir.",
+    "reference": "Code de la santé publique, art. L2212-1 ; Constitution, art. 34"
+  },
+  {
+    "id": "sdr-056",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une voisine travaille 7 jours sur 7 chez une famille, sans salaire. Elle dort dans la cuisine et on lui a pris son passeport. Que faites-vous ?",
+    "choix": [
+      "Rien, puisqu'elle est nourrie et logée gratuitement",
+      "Rien, c'est une affaire entre elle et la famille",
+      "Vous alertez la police : c'est peut-être de la traite",
+      "Vous conseillez à la famille de la payer un peu"
+    ],
+    "bonne": 2,
+    "explication": "Exploiter une personne en la privant de salaire, de liberté et de ses papiers peut constituer la traite des êtres humains ou le travail forcé. Ces infractions sont très lourdement punies. On peut appeler le 17.",
+    "reference": "Code pénal, art. 225-4-1 et 225-14-1"
+  },
+  {
+    "id": "sdr-057",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Un propriétaire loue très cher une cave humide, sans fenêtre, à une famille sans papiers. Que dit la loi ?",
+    "choix": [
+      "C'est autorisé si la famille a accepté le prix",
+      "C'est un délit : c'est un logement contraire à la dignité",
+      "C'est autorisé dès que le bail est signé par la famille",
+      "C'est un simple désaccord entre propriétaire et locataire"
+    ],
+    "bonne": 1,
+    "explication": "La dignité humaine est protégée par la loi. Héberger une personne vulnérable ou dépendante dans des conditions contraires à la dignité est un délit : on parle de « marchand de sommeil ».",
+    "reference": "Code pénal, art. 225-14"
+  },
+  {
+    "id": "sdr-058",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Votre voisin, devenu français et inscrit sur les listes électorales, est tiré au sort pour être juré dans une cour d'assises. Que doit-il faire ?",
+    "choix": [
+      "Il peut refuser sans donner aucune raison au tribunal",
+      "Il doit payer pour participer au procès",
+      "Il peut envoyer quelqu'un à sa place",
+      "Y aller : être juré est un devoir civique"
+    ],
+    "bonne": 3,
+    "explication": "Les jurés sont des citoyens tirés au sort sur les listes électorales. À la cour d'assises, ils jugent les crimes les plus graves avec des magistrats. Refuser sans motif grave peut être puni d'une amende.",
+    "reference": "Code de procédure pénale, art. 254 et 288"
+  },
+  {
+    "id": "sdr-059",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Chaque jour, un chef humilie un salarié devant ses collègues et lui donne des tâches impossibles. Le salarié est épuisé. Que dit la loi ?",
+    "choix": [
+      "C'est normal, le chef a toute autorité",
+      "C'est interdit seulement si le salarié est en CDI",
+      "C'est du harcèlement moral, interdit par la loi",
+      "C'est autorisé pendant la période d'essai"
+    ],
+    "bonne": 2,
+    "explication": "Le harcèlement moral au travail est interdit et puni. La victime peut alerter l'employeur, le médecin du travail, l'inspection du travail ou les représentants du personnel, et porter plainte.",
+    "reference": "Code du travail, art. L1152-1 ; Code pénal, art. 222-33-2"
+  },
+  {
+    "id": "sdr-060",
+    "theme": "droits",
+    "notion": "situation",
+    "type": "situation",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Une famille qui vit en France prévoit de faire exciser sa fille pendant des vacances dans un autre pays. Que dit la loi française ?",
+    "choix": [
+      "C'est un crime puni en France, même à l'étranger",
+      "C'est autorisé si c'est fait hors de France",
+      "C'est autorisé si c'est une tradition familiale",
+      "C'est autorisé si c'est un médecin qui fait l'opération"
+    ],
+    "bonne": 0,
+    "explication": "L'excision est une mutilation grave, punie comme un crime. La loi française s'applique même si elle est faite à l'étranger sur une mineure qui vit habituellement en France. On peut alerter le 119.",
+    "reference": "Code pénal, art. 222-9, 222-10 et 222-16-2"
+  }
+]

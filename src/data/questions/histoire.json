@@ -1,0 +1,2174 @@
+[
+  {
+    "id": "his-001",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "En quelle année a débuté la Révolution française ?",
+    "choix": [
+      "1848",
+      "1715",
+      "1789",
+      "1914"
+    ],
+    "bonne": 2,
+    "explication": "La Révolution française commence en 1789. Le 14 juillet 1789, le peuple de Paris prend la Bastille.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-002",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui était Napoléon Ier ?",
+    "choix": [
+      "Le dernier roi de France",
+      "Un empereur des Français",
+      "Le premier président de la République",
+      "Un chef de la Résistance"
+    ],
+    "bonne": 1,
+    "explication": "Napoléon Bonaparte devient empereur des Français en 1804, sous le nom de Napoléon Ier. Il fait aussi adopter le Code civil en 1804.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-003",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Lequel de ces personnages historiques est français ?",
+    "choix": [
+      "Abraham Lincoln",
+      "Nelson Mandela",
+      "Christophe Colomb",
+      "Jeanne d'Arc"
+    ],
+    "bonne": 3,
+    "explication": "Jeanne d'Arc est une héroïne française du XVe siècle. Elle a combattu les Anglais pendant la guerre de Cent Ans.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-004",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Dans quelle République est-on aujourd'hui ?",
+    "choix": [
+      "La Ve République",
+      "La IIIe République",
+      "La IVe République",
+      "La VIe République"
+    ],
+    "bonne": 0,
+    "explication": "Depuis 1958, la France vit sous la Ve République. Sa Constitution date du 4 octobre 1958.",
+    "reference": "Constitution du 4 octobre 1958"
+  },
+  {
+    "id": "his-005",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est-ce que la Shoah ?",
+    "choix": [
+      "L'extermination des Juifs d'Europe par les nazis",
+      "Une bataille de la Première Guerre mondiale",
+      "Un traité de paix signé en 1945",
+      "Une fête religieuse juive"
+    ],
+    "bonne": 0,
+    "explication": "La Shoah est le génocide des Juifs d'Europe organisé par l'Allemagne nazie pendant la Seconde Guerre mondiale. Environ six millions de Juifs ont été assassinés.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-006",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel pays ou région du monde a été colonisé par la France ?",
+    "choix": [
+      "L'Algérie",
+      "Le Brésil",
+      "L'Australie",
+      "L'Argentine"
+    ],
+    "bonne": 0,
+    "explication": "L'Algérie a été colonisée par la France à partir de 1830. Elle est devenue indépendante en 1962.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-007",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui a rendu l’école gratuite, laïque et obligatoire ?",
+    "choix": [
+      "Napoléon Ier",
+      "Victor Hugo",
+      "Jules Ferry",
+      "Charles de Gaulle"
+    ],
+    "bonne": 2,
+    "explication": "Les lois de Jules Ferry de 1881 et 1882 ont rendu l'école primaire publique gratuite (1881), puis laïque et obligatoire (1882).",
+    "reference": "Lois du 16 juin 1881 et du 28 mars 1882"
+  },
+  {
+    "id": "his-008",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quand a eu lieu la Seconde Guerre mondiale ?",
+    "choix": [
+      "De 1939 à 1945",
+      "De 1914 à 1918",
+      "De 1870 à 1871",
+      "De 1954 à 1962"
+    ],
+    "bonne": 0,
+    "explication": "La Seconde Guerre mondiale a duré de 1939 à 1945. En Europe, elle se termine le 8 mai 1945.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-009",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quand a eu lieu la Première Guerre mondiale ?",
+    "choix": [
+      "De 1939 à 1945",
+      "De 1914 à 1918",
+      "De 1789 à 1799",
+      "De 1870 à 1871"
+    ],
+    "bonne": 1,
+    "explication": "La Première Guerre mondiale a duré de 1914 à 1918. L'armistice a été signé le 11 novembre 1918.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-010",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "En quelle année a été créée la Communauté Économique Européenne (CEE) ?",
+    "choix": [
+      "1957",
+      "1945",
+      "1992",
+      "2002"
+    ],
+    "bonne": 0,
+    "explication": "La CEE a été créée en 1957 par le traité de Rome, signé par six pays dont la France. L'Union européenne a été fondée en 1992 par le traité de Maastricht.",
+    "reference": "Traité de Rome, 25 mars 1957"
+  },
+  {
+    "id": "his-011",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Le 11 novembre est un jour férié. À quoi correspond cette date ?",
+    "choix": [
+      "À l'armistice de la Première Guerre mondiale",
+      "À la fin de la Seconde Guerre mondiale",
+      "À la prise de la Bastille",
+      "À la naissance de la Ve République"
+    ],
+    "bonne": 0,
+    "explication": "Le 11 novembre 1918, l'armistice met fin aux combats de la Première Guerre mondiale. Ce jour-là, on rend hommage aux morts pour la France.",
+    "reference": "Loi du 24 octobre 1922"
+  },
+  {
+    "id": "his-012",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui a été le premier Président élu sous la Ve République ?",
+    "choix": [
+      "François Mitterrand",
+      "Georges Pompidou",
+      "Jacques Chirac",
+      "Charles de Gaulle"
+    ],
+    "bonne": 3,
+    "explication": "Charles de Gaulle a été élu président de la République en décembre 1958. Il est le premier président de la Ve République.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-013",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "En quelle année l'esclavage a-t-il été aboli définitivement en France ?",
+    "choix": [
+      "1789",
+      "1905",
+      "1945",
+      "1848"
+    ],
+    "bonne": 3,
+    "explication": "L'esclavage a été aboli une première fois en 1794, puis rétabli par Napoléon Bonaparte en 1802. Il a été aboli définitivement en 1848, grâce notamment à Victor Schœlcher.",
+    "reference": "Décret du 27 avril 1848"
+  },
+  {
+    "id": "his-014",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Depuis quelle année l'école publique est-elle gratuite ?",
+    "choix": [
+      "1881",
+      "1789",
+      "1946",
+      "1968"
+    ],
+    "bonne": 0,
+    "explication": "La loi Jules Ferry du 16 juin 1881 a rendu l'école primaire publique gratuite. En 1882, elle est devenue laïque et obligatoire.",
+    "reference": "Loi du 16 juin 1881"
+  },
+  {
+    "id": "his-015",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Combien y a-t-il eu de républiques en France ?",
+    "choix": [
+      "Trois",
+      "Cinq",
+      "Quatre",
+      "Six"
+    ],
+    "bonne": 1,
+    "explication": "La France a connu cinq républiques. La première date de 1792 et nous vivons sous la Ve République depuis 1958.",
+    "reference": "Constitution du 4 octobre 1958"
+  },
+  {
+    "id": "his-016",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui était le roi de France au moment de la Révolution française ?",
+    "choix": [
+      "Louis XVI",
+      "Louis XIV",
+      "Henri IV",
+      "Charles X"
+    ],
+    "bonne": 0,
+    "explication": "Louis XVI était roi de France en 1789. Il a été jugé puis exécuté en 1793.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-017",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui a fondé la Ve République ?",
+    "choix": [
+      "Napoléon Ier",
+      "Jules Ferry",
+      "François Mitterrand",
+      "Charles de Gaulle"
+    ],
+    "bonne": 3,
+    "explication": "Le général de Gaulle est à l'origine de la Constitution de 1958 qui fonde la Ve République. Il en devient le premier président.",
+    "reference": "Constitution du 4 octobre 1958"
+  },
+  {
+    "id": "his-018",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Que célèbre-t-on le 14 juillet ?",
+    "choix": [
+      "La fête nationale, en souvenir de la prise de la Bastille",
+      "La fin de la Seconde Guerre mondiale",
+      "L'armistice de la Première Guerre mondiale",
+      "La création de l'Union européenne"
+    ],
+    "bonne": 0,
+    "explication": "Le 14 juillet est la fête nationale. Elle rappelle la prise de la Bastille le 14 juillet 1789 et la fête de la Fédération de 1790.",
+    "reference": "Loi du 6 juillet 1880"
+  },
+  {
+    "id": "his-019",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quelle guerre a eu lieu entre 1914 et 1918 ?",
+    "choix": [
+      "La Première Guerre mondiale",
+      "La Seconde Guerre mondiale",
+      "La guerre de Cent Ans",
+      "La guerre d'Algérie"
+    ],
+    "bonne": 0,
+    "explication": "La Première Guerre mondiale (1914-1918) a fait des millions de morts. On l'appelle aussi la « Grande Guerre ».",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-020",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Pourquoi l’année 1958 est importante pour la France ?",
+    "choix": [
+      "C'est la fin de la Seconde Guerre mondiale",
+      "C'est le début de la Ve République",
+      "C'est l'abolition de la peine de mort",
+      "C'est l'arrivée de l'euro"
+    ],
+    "bonne": 1,
+    "explication": "En 1958, une nouvelle Constitution est adoptée : c'est le début de la Ve République. Charles de Gaulle en devient le premier président.",
+    "reference": "Constitution du 4 octobre 1958"
+  },
+  {
+    "id": "his-021",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel fleuve coule en France ?",
+    "choix": [
+      "La Loire",
+      "Le Danube",
+      "La Tamise",
+      "Le Nil"
+    ],
+    "bonne": 0,
+    "explication": "La Loire est le plus long fleuve de France (environ 1 000 km). Les autres grands fleuves français sont la Seine, le Rhône et la Garonne.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-022",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quelle ville est française ?",
+    "choix": [
+      "Genève",
+      "Bruxelles",
+      "Milan",
+      "Lyon"
+    ],
+    "bonne": 3,
+    "explication": "Lyon est une grande ville française, dans le Centre-Est. Genève est en Suisse, Bruxelles en Belgique et Milan en Italie.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-023",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel océan borde la côte ouest française ?",
+    "choix": [
+      "L'océan Atlantique",
+      "L'océan Pacifique",
+      "L'océan Indien",
+      "L'océan Arctique"
+    ],
+    "bonne": 0,
+    "explication": "À l'ouest, la France métropolitaine est bordée par l'océan Atlantique, de la Bretagne au Pays basque.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-024",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est-ce que Paris ?",
+    "choix": [
+      "Le plus long fleuve de France",
+      "La capitale de la France",
+      "Une région d'outre-mer",
+      "Une île de la Méditerranée"
+    ],
+    "bonne": 1,
+    "explication": "Paris est la capitale de la France. C'est là que siègent le président de la République, le Gouvernement et le Parlement.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-025",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est la capitale de la France ?",
+    "choix": [
+      "Paris",
+      "Lyon",
+      "Marseille",
+      "Bordeaux"
+    ],
+    "bonne": 0,
+    "explication": "Paris est la capitale de la France. Lyon, Marseille et Bordeaux sont de grandes villes, mais pas la capitale.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-026",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Sur quel continent se situe la France métropolitaine ?",
+    "choix": [
+      "L'Afrique",
+      "L'Europe",
+      "L'Asie",
+      "L'Amérique"
+    ],
+    "bonne": 1,
+    "explication": "La France métropolitaine se trouve en Europe de l'Ouest. Certains territoires d'outre-mer sont situés sur d'autres continents.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-027",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quelle île est un département d'outre-mer français ?",
+    "choix": [
+      "La Sicile",
+      "Madagascar",
+      "La Martinique",
+      "Cuba"
+    ],
+    "bonne": 2,
+    "explication": "La Martinique, dans la mer des Caraïbes, est un département et région d'outre-mer. Les autres sont la Guadeloupe, la Guyane, La Réunion et Mayotte.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-028",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Combien y a-t-il de régions en France métropolitaine ?",
+    "choix": [
+      "22",
+      "18",
+      "101",
+      "13"
+    ],
+    "bonne": 3,
+    "explication": "Depuis 2016, la France métropolitaine compte 13 régions (dont la Corse). Avec les 5 régions d'outre-mer, il y a 18 régions en tout.",
+    "reference": "Loi du 16 janvier 2015"
+  },
+  {
+    "id": "his-029",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quelle ville est un grand port maritime ?",
+    "choix": [
+      "Lyon",
+      "Marseille",
+      "Toulouse",
+      "Dijon"
+    ],
+    "bonne": 1,
+    "explication": "Marseille, au bord de la Méditerranée, est le premier port maritime de France. Lyon, Toulouse et Dijon ne sont pas au bord de la mer.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-030",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est la mer au sud de la France métropolitaine ?",
+    "choix": [
+      "La mer Méditerranée",
+      "La mer du Nord",
+      "La Manche",
+      "La mer Baltique"
+    ],
+    "bonne": 0,
+    "explication": "La mer Méditerranée borde le sud de la France, du Roussillon à la Côte d'Azur, ainsi que la Corse.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-031",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quelle ville est située au bord de la mer Méditerranée ?",
+    "choix": [
+      "Bordeaux",
+      "Lille",
+      "Nice",
+      "Strasbourg"
+    ],
+    "bonne": 2,
+    "explication": "Nice se trouve sur la Côte d'Azur, au bord de la Méditerranée. Bordeaux est près de l'Atlantique, Lille et Strasbourg sont loin de la mer.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-032",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Où se situe la Corse ?",
+    "choix": [
+      "Dans l'océan Atlantique",
+      "Dans la mer Méditerranée",
+      "Dans la Manche",
+      "Dans l'océan Indien"
+    ],
+    "bonne": 1,
+    "explication": "La Corse est une île française située dans la mer Méditerranée, au sud-est de la France continentale.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-033",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quelle chaîne de montagnes est située entre la France et l'Italie ?",
+    "choix": [
+      "Les Alpes",
+      "Les Pyrénées",
+      "Les Vosges",
+      "Le Jura"
+    ],
+    "bonne": 0,
+    "explication": "Les Alpes séparent la France de l'Italie. Le mont Blanc, plus haut sommet de France, s'y trouve. Les Pyrénées sont à la frontière avec l'Espagne.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-034",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui était Molière ?",
+    "choix": [
+      "Un roi de France",
+      "Un auteur de théâtre",
+      "Un peintre",
+      "Un général"
+    ],
+    "bonne": 1,
+    "explication": "Molière est un célèbre auteur et comédien de théâtre du XVIIe siècle. On dit souvent que le français est « la langue de Molière ».",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-035",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui était Charles Baudelaire ?",
+    "choix": [
+      "Un président de la République",
+      "Un sculpteur",
+      "Un poète",
+      "Un explorateur"
+    ],
+    "bonne": 2,
+    "explication": "Charles Baudelaire est un poète français du XIXe siècle. Son œuvre la plus connue est le recueil « Les Fleurs du mal ».",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-036",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui était George Sand ?",
+    "choix": [
+      "Une écrivaine",
+      "Une reine de France",
+      "Une chanteuse",
+      "Une scientifique"
+    ],
+    "bonne": 0,
+    "explication": "George Sand est une écrivaine française du XIXe siècle. Elle a choisi un prénom d'homme pour signer ses livres.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-037",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui était Simone de Beauvoir ?",
+    "choix": [
+      "Une philosophe et écrivaine",
+      "Une ministre de la Santé",
+      "Une actrice de cinéma",
+      "Une reine de France"
+    ],
+    "bonne": 0,
+    "explication": "Simone de Beauvoir est une philosophe et écrivaine du XXe siècle. Son livre « Le Deuxième Sexe » (1949) a marqué la lutte pour les droits des femmes.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-038",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui était Albert Camus ?",
+    "choix": [
+      "Un écrivain",
+      "Un peintre",
+      "Un général",
+      "Un chanteur"
+    ],
+    "bonne": 0,
+    "explication": "Albert Camus est un écrivain français, auteur de « L'Étranger ». Il a reçu le prix Nobel de littérature en 1957.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-039",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui était Paul Cézanne ?",
+    "choix": [
+      "Un écrivain",
+      "Un peintre",
+      "Un homme politique",
+      "Un musicien"
+    ],
+    "bonne": 1,
+    "explication": "Paul Cézanne est un peintre français du XIXe siècle, né à Aix-en-Provence. Il a peint de nombreux paysages de Provence.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-040",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui était Marc Chagall ?",
+    "choix": [
+      "Un écrivain anglais",
+      "Un roi de France",
+      "Un résistant mort en 1943",
+      "Un peintre d'origine russe, devenu français"
+    ],
+    "bonne": 3,
+    "explication": "Marc Chagall est un peintre né en 1887 dans l'Empire russe. Installé en France, il est devenu français en 1937 et a vécu une grande partie de sa vie en France.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-041",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui était Joséphine Baker ?",
+    "choix": [
+      "Une reine de France",
+      "Une ministre de la Justice",
+      "Une scientifique",
+      "Une artiste et résistante"
+    ],
+    "bonne": 3,
+    "explication": "Joséphine Baker, née aux États-Unis, est devenue française en 1937. Chanteuse et danseuse, elle a été résistante pendant la Seconde Guerre mondiale. En 2021, elle est entrée au Panthéon.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-042",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui était une chanteuse française célèbre ?",
+    "choix": [
+      "Madonna",
+      "Adele",
+      "Édith Piaf",
+      "Shakira"
+    ],
+    "bonne": 2,
+    "explication": "Édith Piaf est une chanteuse française célèbre dans le monde entier, notamment pour « La Vie en rose ».",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-043",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est-ce que le Louvre ?",
+    "choix": [
+      "Une cathédrale à Reims",
+      "Un château en Bretagne",
+      "Un stade à Marseille",
+      "Un musée à Paris"
+    ],
+    "bonne": 3,
+    "explication": "Le Louvre est un ancien palais royal devenu un musée à Paris. C'est le musée le plus visité au monde ; on y voit la Joconde.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-044",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Qui était Jean de la Fontaine ?",
+    "choix": [
+      "Un roi de France",
+      "Un peintre",
+      "Un savant",
+      "Un poète, auteur de fables"
+    ],
+    "bonne": 3,
+    "explication": "Jean de La Fontaine est un poète du XVIIe siècle. Ses fables, comme « Le Corbeau et le Renard », sont apprises par les enfants à l'école.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-045",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quel écrivain est français ?",
+    "choix": [
+      "William Shakespeare",
+      "Miguel de Cervantes",
+      "Victor Hugo",
+      "Goethe"
+    ],
+    "bonne": 2,
+    "explication": "Victor Hugo est un grand écrivain français du XIXe siècle, auteur des « Misérables ». Shakespeare est anglais, Cervantes espagnol et Goethe allemand.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-046",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Dans quelle ville se trouve la tour Eiffel ?",
+    "choix": [
+      "Lyon",
+      "Marseille",
+      "Paris",
+      "Lille"
+    ],
+    "bonne": 2,
+    "explication": "La tour Eiffel se trouve à Paris. Elle a été construite pour l'Exposition universelle de 1889.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-047",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "csp"
+    ],
+    "officielle": true,
+    "enonce": "Quand célèbre-t-on Noël ?",
+    "choix": [
+      "Le 1er janvier",
+      "Le 25 décembre",
+      "Le 14 juillet",
+      "Le 1er novembre"
+    ],
+    "bonne": 1,
+    "explication": "Noël est célébré le 25 décembre. C'est un jour férié en France.",
+    "reference": "Code du travail, art. L3133-1"
+  },
+  {
+    "id": "his-048",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel était le surnom de Louis XIV ?",
+    "choix": [
+      "Le Roi-Lion",
+      "Le Roi-Soleil",
+      "Le Bon Roi",
+      "Le Roi de fer"
+    ],
+    "bonne": 1,
+    "explication": "Louis XIV, roi de 1643 à 1715, est surnommé le « Roi-Soleil ». Il a fait construire le château de Versailles.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-049",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel roi de France a été exécuté pendant la Révolution française ?",
+    "choix": [
+      "Louis XIV",
+      "Louis XVI",
+      "Henri IV",
+      "François Ier"
+    ],
+    "bonne": 1,
+    "explication": "Louis XVI a été jugé puis guillotiné le 21 janvier 1793, après la proclamation de la République en 1792.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-050",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "En quelle année Napoléon Ier est-il devenu empereur ?",
+    "choix": [
+      "1804",
+      "1789",
+      "1815",
+      "1848"
+    ],
+    "bonne": 0,
+    "explication": "Napoléon Bonaparte est sacré empereur des Français en 1804. La même année, il fait adopter le Code civil.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-051",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Lequel de ces personnages a un lien avec la République française ?",
+    "choix": [
+      "Louis XIV",
+      "Charlemagne",
+      "Charles de Gaulle",
+      "Vercingétorix"
+    ],
+    "bonne": 2,
+    "explication": "Charles de Gaulle a fondé la Ve République en 1958 et en a été le premier président. Louis XIV et Charlemagne étaient des rois ou empereurs, Vercingétorix un chef gaulois. Attention : Marianne, figure symbolique (non réelle) de la République, peut aussi être la réponse attendue.",
+    "reference": "Constitution du 4 octobre 1958 ; Référentiel, 1"
+  },
+  {
+    "id": "his-052",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "De quand date l'appel à la résistance du général de Gaulle ?",
+    "choix": [
+      "Du 11 novembre 1918",
+      "Du 8 mai 1945",
+      "Du 6 juin 1944",
+      "Du 18 juin 1940"
+    ],
+    "bonne": 3,
+    "explication": "Le 18 juin 1940, depuis Londres, le général de Gaulle appelle à la radio les Français à continuer le combat contre l'Allemagne nazie.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-053",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Pourquoi la Shoah est-elle étudiée à l'école ?",
+    "choix": [
+      "Pour apprendre une langue étrangère",
+      "Pour préparer les élèves au service militaire",
+      "Pour transmettre sa mémoire et lutter contre l'antisémitisme",
+      "Pour étudier une religion en particulier"
+    ],
+    "bonne": 2,
+    "explication": "La Shoah, génocide des Juifs d'Europe par les nazis, est étudiée pour ne pas oublier les victimes et pour lutter contre l'antisémitisme et le racisme.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-054",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel pays a été colonisé par la France ?",
+    "choix": [
+      "Le Kenya",
+      "Le Nigeria",
+      "Le Ghana",
+      "Le Sénégal"
+    ],
+    "bonne": 3,
+    "explication": "Le Sénégal a été une colonie française. Il est devenu indépendant en 1960. Le Kenya, le Nigeria et le Ghana étaient des colonies britanniques.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-055",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Depuis quand les Français élisent-ils le président de la République au suffrage universel direct ?",
+    "choix": [
+      "Depuis la Révolution de 1789",
+      "Depuis la fin de la guerre en 1945",
+      "Depuis le référendum de 1962",
+      "Depuis l'élection de 1981"
+    ],
+    "bonne": 2,
+    "explication": "Le référendum de 1962 a décidé que le président serait élu directement par les citoyens. La première élection de ce type a eu lieu en 1965.",
+    "reference": "Loi constitutionnelle du 6 novembre 1962"
+  },
+  {
+    "id": "his-056",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est la première étape de la construction européenne en 1951 ?",
+    "choix": [
+      "La Communauté européenne du charbon et de l'acier (CECA)",
+      "La création de l'euro",
+      "Le traité de Rome créant la CEE",
+      "La création de l'Union européenne"
+    ],
+    "bonne": 0,
+    "explication": "En 1951, six pays dont la France créent la CECA pour mettre en commun le charbon et l'acier. La CEE suit en 1957 et l'Union européenne en 1992.",
+    "reference": "Traité de Paris, 18 avril 1951"
+  },
+  {
+    "id": "his-057",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Durant le mandat de quel président la peine de mort a-t-elle été abolie ?",
+    "choix": [
+      "François Mitterrand",
+      "Charles de Gaulle",
+      "Jacques Chirac",
+      "Valéry Giscard d'Estaing"
+    ],
+    "bonne": 0,
+    "explication": "La peine de mort a été abolie en 1981, sous la présidence de François Mitterrand. La loi a été portée par le ministre de la Justice Robert Badinter.",
+    "reference": "Loi du 9 octobre 1981"
+  },
+  {
+    "id": "his-058",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel régime politique a été mis en place pendant la Révolution française en 1792 ?",
+    "choix": [
+      "L'Empire",
+      "La monarchie absolue",
+      "La dictature militaire",
+      "La République"
+    ],
+    "bonne": 3,
+    "explication": "En septembre 1792, la royauté est abolie et la Ire République est proclamée.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-059",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qui était une figure de la Résistance française pendant la Seconde Guerre mondiale ?",
+    "choix": [
+      "Louis XIV",
+      "Jean Moulin",
+      "Jules Ferry",
+      "Napoléon Ier"
+    ],
+    "bonne": 1,
+    "explication": "Jean Moulin a unifié les mouvements de la Résistance à la demande du général de Gaulle. Arrêté en 1943, il est mort des suites des tortures. Il repose au Panthéon.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-060",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "En 1944, qu'est-ce qui a changé pour les femmes ?",
+    "choix": [
+      "Elles ont obtenu le droit de travailler",
+      "Elles ont pu aller à l'école",
+      "Elles ont obtenu le droit de vote",
+      "Elles ont obtenu le droit de se marier"
+    ],
+    "bonne": 2,
+    "explication": "En 1944, les femmes obtiennent le droit de voter et d'être élues. Elles votent pour la première fois en 1945.",
+    "reference": "Ordonnance du 21 avril 1944"
+  },
+  {
+    "id": "his-061",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle organisation internationale a été créée en 1945 après la Seconde Guerre mondiale ?",
+    "choix": [
+      "L'Union européenne",
+      "L'Organisation des Nations unies (ONU)",
+      "L'Organisation internationale de la Francophonie",
+      "La Communauté économique européenne"
+    ],
+    "bonne": 1,
+    "explication": "L'ONU a été créée en 1945 pour maintenir la paix dans le monde. La France est membre permanent de son Conseil de sécurité.",
+    "reference": "Charte des Nations unies, 1945"
+  },
+  {
+    "id": "his-062",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle peine a été supprimée en 1981 ?",
+    "choix": [
+      "La prison à vie",
+      "L'amende",
+      "Le travail d'intérêt général",
+      "La peine de mort"
+    ],
+    "bonne": 3,
+    "explication": "La loi du 9 octobre 1981 a aboli la peine de mort en France. Depuis 2007, cette interdiction est inscrite dans la Constitution.",
+    "reference": "Loi du 9 octobre 1981 ; Constitution, art. 66-1"
+  },
+  {
+    "id": "his-063",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "En quelle année l'euro est-elle devenue la monnaie utilisée en France ?",
+    "choix": [
+      "1992",
+      "1985",
+      "2010",
+      "2002"
+    ],
+    "bonne": 3,
+    "explication": "Les pièces et billets en euros sont utilisés en France depuis le 1er janvier 2002. Ils ont remplacé le franc.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-064",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "En quelle année a commencé la Première Guerre mondiale ?",
+    "choix": [
+      "1914",
+      "1918",
+      "1939",
+      "1870"
+    ],
+    "bonne": 0,
+    "explication": "La Première Guerre mondiale a commencé en 1914 et s'est terminée en 1918.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-065",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Où a eu lieu le débarquement en 1944 ?",
+    "choix": [
+      "En Normandie",
+      "En Bretagne",
+      "Dans le Pas-de-Calais",
+      "Au Pays basque"
+    ],
+    "bonne": 0,
+    "explication": "Le 6 juin 1944, les Alliés débarquent sur les plages de Normandie. C'est le « D-Day », une étape majeure vers la libération de la France.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-066",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel continent a été le plus concerné par la décolonisation française après la Seconde Guerre mondiale ?",
+    "choix": [
+      "L'Europe",
+      "L'Amérique du Sud",
+      "L'Afrique",
+      "L'Océanie"
+    ],
+    "bonne": 2,
+    "explication": "Après 1945, la plupart des colonies françaises devenues indépendantes étaient en Afrique, surtout autour de 1960. L'Algérie est devenue indépendante en 1962.",
+    "reference": "Référentiel, 4.1"
+  },
+  {
+    "id": "his-067",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Que fête-t-on le 8 mai ?",
+    "choix": [
+      "L'armistice de la Première Guerre mondiale",
+      "La prise de la Bastille",
+      "La victoire de 1945 et la fin de la Seconde Guerre mondiale en Europe",
+      "La fête du Travail"
+    ],
+    "bonne": 2,
+    "explication": "Le 8 mai 1945, l'Allemagne nazie capitule : c'est la fin de la Seconde Guerre mondiale en Europe. Ce jour est férié.",
+    "reference": "Code du travail, art. L3133-1"
+  },
+  {
+    "id": "his-068",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle mer ou océan borde la France métropolitaine ?",
+    "choix": [
+      "L'océan Pacifique",
+      "La mer Baltique",
+      "L'océan Atlantique",
+      "La mer Noire"
+    ],
+    "bonne": 2,
+    "explication": "La France métropolitaine est bordée par l'océan Atlantique, la Manche, la mer du Nord et la mer Méditerranée.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-069",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel pays a une frontière terrestre avec la France métropolitaine ?",
+    "choix": [
+      "Le Portugal",
+      "L'Autriche",
+      "Le Danemark",
+      "La Belgique"
+    ],
+    "bonne": 3,
+    "explication": "La France métropolitaine a une frontière terrestre avec la Belgique, le Luxembourg, l'Allemagne, la Suisse, l'Italie, Monaco, l'Espagne et Andorre.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-070",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle ville française est un port maritime ?",
+    "choix": [
+      "Lyon",
+      "Grenoble",
+      "Clermont-Ferrand",
+      "Le Havre"
+    ],
+    "bonne": 3,
+    "explication": "Le Havre, en Normandie, est un grand port maritime sur la Manche, à l'embouchure de la Seine.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-071",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle mer se situe entre la France et l'Angleterre ?",
+    "choix": [
+      "La Manche",
+      "La mer Méditerranée",
+      "La mer Baltique",
+      "La mer Noire"
+    ],
+    "bonne": 0,
+    "explication": "La Manche sépare la France de l'Angleterre. Le tunnel sous la Manche relie les deux pays.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-072",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qu'est ce que la France d'outre-mer ?",
+    "choix": [
+      "Les territoires français situés loin de l'Europe",
+      "Les anciennes colonies devenues indépendantes",
+      "Les pays étrangers où l'on parle français",
+      "Les ambassades de France à l'étranger"
+    ],
+    "bonne": 0,
+    "explication": "La France d'outre-mer regroupe les territoires français situés hors d'Europe, comme la Guadeloupe, La Réunion ou la Nouvelle-Calédonie. Leurs habitants sont français.",
+    "reference": "Constitution, art. 72-3"
+  },
+  {
+    "id": "his-073",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle chaîne de montagnes est située entre la France et l’Espagne ?",
+    "choix": [
+      "Les Alpes",
+      "Le Massif central",
+      "Les Pyrénées",
+      "Les Vosges"
+    ],
+    "bonne": 2,
+    "explication": "Les Pyrénées forment la frontière entre la France et l'Espagne. Les Alpes sont à la frontière avec l'Italie et la Suisse.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-074",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle île française se trouve dans l'océan Indien ?",
+    "choix": [
+      "La Martinique",
+      "La Guadeloupe",
+      "La Corse",
+      "La Réunion"
+    ],
+    "bonne": 3,
+    "explication": "La Réunion est une île française de l'océan Indien, près de Madagascar. Mayotte se trouve aussi dans l'océan Indien. La Martinique et la Guadeloupe sont dans les Caraïbes.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-075",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle est la population approximative de la France en 2025 ?",
+    "choix": [
+      "Environ 68 millions d'habitants",
+      "Environ 45 millions d'habitants",
+      "Environ 85 millions d'habitants",
+      "Environ 120 millions d'habitants"
+    ],
+    "bonne": 0,
+    "explication": "La France compte environ 68 millions d'habitants en 2025, en métropole et en outre-mer.",
+    "reference": "Référentiel, 4.2 ; Insee"
+  },
+  {
+    "id": "his-076",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel fleuve traverse Paris ?",
+    "choix": [
+      "La Seine",
+      "La Loire",
+      "Le Rhône",
+      "La Garonne"
+    ],
+    "bonne": 0,
+    "explication": "La Seine traverse Paris puis se jette dans la Manche, entre Le Havre et Honfleur. La Loire, le Rhône et la Garonne sont d'autres grands fleuves.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-077",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Lequel de ces pays partage des frontières terrestres avec la France ?",
+    "choix": [
+      "Le Portugal",
+      "La Pologne",
+      "L'Espagne",
+      "L'Irlande"
+    ],
+    "bonne": 2,
+    "explication": "L'Espagne partage une frontière avec la France le long des Pyrénées. Le Portugal, la Pologne et l'Irlande n'ont pas de frontière avec la France.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-078",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel pays a une frontière avec la France métropolitaine au nord-est ?",
+    "choix": [
+      "L'Espagne",
+      "L'Italie",
+      "Andorre",
+      "L'Allemagne"
+    ],
+    "bonne": 3,
+    "explication": "Au nord-est, la France touche la Belgique, le Luxembourg et l'Allemagne. L'Espagne et Andorre sont au sud-ouest, l'Italie au sud-est.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-079",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Où se trouvent les principales activités économiques en France ?",
+    "choix": [
+      "Surtout dans les zones de montagne",
+      "Surtout dans les petits villages",
+      "Près des grandes villes et des grands axes de communication",
+      "Uniquement en bord de mer"
+    ],
+    "bonne": 2,
+    "explication": "Les entreprises et les emplois sont surtout concentrés autour des grandes villes, comme Paris ou Lyon, et le long des grands axes de transport.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-080",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Parmi ces pays, lequel attire le plus de visiteurs chaque année ?",
+    "choix": [
+      "L'Allemagne",
+      "Le Royaume-Uni",
+      "La Suisse",
+      "La France"
+    ],
+    "bonne": 3,
+    "explication": "La France est la première destination touristique du monde. Les visiteurs viennent pour Paris, les côtes, les montagnes et le patrimoine.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-081",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Où habite la majorité des Français ?",
+    "choix": [
+      "À la montagne",
+      "Dans les territoires d'outre-mer",
+      "En ville et autour des villes",
+      "Dans des villages isolés"
+    ],
+    "bonne": 2,
+    "explication": "Environ 9 personnes sur 10 vivent dans une aire urbaine, c'est-à-dire dans une ville ou dans sa périphérie.",
+    "reference": "Référentiel, 4.2 ; Insee"
+  },
+  {
+    "id": "his-082",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle région est la plus peuplée ?",
+    "choix": [
+      "L'Île-de-France",
+      "La Bretagne",
+      "La Corse",
+      "La Normandie"
+    ],
+    "bonne": 0,
+    "explication": "L'Île-de-France, autour de Paris, est la région la plus peuplée : plus de 12 millions d'habitants y vivent.",
+    "reference": "Référentiel, 4.2 ; Insee"
+  },
+  {
+    "id": "his-083",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle ville française fait partie des 10 plus grandes métropoles du pays ?",
+    "choix": [
+      "Vichy",
+      "Colmar",
+      "Biarritz",
+      "Toulouse"
+    ],
+    "bonne": 3,
+    "explication": "Toulouse est l'une des plus grandes métropoles de France, avec Paris, Lyon, Marseille, Lille, Bordeaux, Nantes, Nice, Strasbourg ou Montpellier.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-084",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Lequel de ces départements de France est le plus touristique ?",
+    "choix": [
+      "La Creuse",
+      "La Haute-Marne",
+      "Paris",
+      "La Meuse"
+    ],
+    "bonne": 2,
+    "explication": "Paris est la ville et le département qui accueille le plus de touristes, grâce à ses monuments et musées comme la tour Eiffel et le Louvre.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-085",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quand peut-on visiter gratuitement des lieux culturels en France ?",
+    "choix": [
+      "Uniquement le jour de Noël",
+      "Pendant les Journées européennes du patrimoine, en septembre",
+      "Seulement le 1er avril",
+      "Jamais, l'entrée est toujours payante"
+    ],
+    "bonne": 1,
+    "explication": "Chaque année en septembre, les Journées européennes du patrimoine permettent de visiter gratuitement de nombreux monuments. Certains musées sont aussi gratuits certains jours ou pour certains publics.",
+    "reference": "Ministère de la Culture"
+  },
+  {
+    "id": "his-086",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Combien de personnes parlent français dans le monde ?",
+    "choix": [
+      "Plus de 300 millions",
+      "Environ 30 millions",
+      "Environ 68 millions",
+      "Environ 2 milliards"
+    ],
+    "bonne": 0,
+    "explication": "Plus de 300 millions de personnes parlent français dans le monde, sur tous les continents, surtout en Afrique. Le référentiel officiel retient 321 millions ; le rapport 2026 de l'OIF en compte 396 millions.",
+    "reference": "OIF, La langue française dans le monde 2026 ; Référentiel, 4.3"
+  },
+  {
+    "id": "his-087",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qui était Marguerite Yourcenar ?",
+    "choix": [
+      "Une chanteuse",
+      "Une reine de France",
+      "Une peintre",
+      "Une écrivaine"
+    ],
+    "bonne": 3,
+    "explication": "Marguerite Yourcenar est une écrivaine, autrice des « Mémoires d'Hadrien ». En 1980, elle est la première femme élue à l'Académie française.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-088",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel peintre est français ?",
+    "choix": [
+      "Claude Monet",
+      "Vincent van Gogh",
+      "Rembrandt",
+      "Francisco de Goya"
+    ],
+    "bonne": 0,
+    "explication": "Claude Monet est un peintre français, grand nom de l'impressionnisme. Van Gogh et Rembrandt sont néerlandais, Goya est espagnol.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-089",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel musée est situé à Paris ?",
+    "choix": [
+      "Le musée du Prado",
+      "Le musée d'Orsay",
+      "Le British Museum",
+      "Le Rijksmuseum"
+    ],
+    "bonne": 1,
+    "explication": "Le musée d'Orsay se trouve à Paris, dans une ancienne gare. Le Prado est à Madrid, le British Museum à Londres et le Rijksmuseum à Amsterdam.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-090",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qui était Auguste Rodin ?",
+    "choix": [
+      "Un roi de France",
+      "Un écrivain",
+      "Un sculpteur",
+      "Un homme politique"
+    ],
+    "bonne": 2,
+    "explication": "Auguste Rodin est un sculpteur français. Sa statue la plus connue est « Le Penseur ».",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-091",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quel est le classement de la langue française parmi les langues les plus parlées dans le monde ?",
+    "choix": [
+      "La 1re",
+      "Parmi les cinq premières",
+      "Autour de la 15e",
+      "Après la 30e"
+    ],
+    "bonne": 1,
+    "explication": "Le français fait partie des cinq langues les plus parlées au monde. Le référentiel officiel indique la 5e place (321 millions de locuteurs) ; selon le rapport 2026 de l'OIF, il est passé à la 4e place (396 millions).",
+    "reference": "OIF, La langue française dans le monde 2026 ; Référentiel, 4.3"
+  },
+  {
+    "id": "his-092",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle cathédrale célèbre a été en partie détruite par un incendie en 2019 ?",
+    "choix": [
+      "La cathédrale de Chartres",
+      "Notre-Dame de Paris",
+      "La cathédrale de Strasbourg",
+      "La cathédrale de Reims"
+    ],
+    "bonne": 1,
+    "explication": "Le 15 avril 2019, un incendie a détruit la toiture et la flèche de Notre-Dame de Paris. Après les travaux, la cathédrale a rouvert en décembre 2024.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-093",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qui était une écrivaine française célèbre ?",
+    "choix": [
+      "Jane Austen",
+      "Agatha Christie",
+      "Virginia Woolf",
+      "Colette"
+    ],
+    "bonne": 3,
+    "explication": "Colette (1873-1954) est une écrivaine française célèbre, autrice de « Claudine » et de « Sido ». Jane Austen, Agatha Christie et Virginia Woolf sont anglaises.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-094",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qui était un célèbre musicien français ?",
+    "choix": [
+      "Wolfgang Amadeus Mozart",
+      "Ludwig van Beethoven",
+      "Giuseppe Verdi",
+      "Claude Debussy"
+    ],
+    "bonne": 3,
+    "explication": "Claude Debussy est un compositeur français de la fin du XIXe et du début du XXe siècle. Mozart est autrichien, Beethoven allemand et Verdi italien.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-095",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Qui était Auguste Renoir ?",
+    "choix": [
+      "Un sculpteur",
+      "Un écrivain",
+      "Un roi de France",
+      "Un peintre"
+    ],
+    "bonne": 3,
+    "explication": "Auguste Renoir est un peintre français impressionniste. Il est connu pour ses scènes de fête et ses portraits lumineux.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-096",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "cr"
+    ],
+    "officielle": true,
+    "enonce": "Quelle fête est française ?",
+    "choix": [
+      "Le 14 Juillet",
+      "Thanksgiving",
+      "Le 4 Juillet",
+      "La Saint-Patrick"
+    ],
+    "bonne": 0,
+    "explication": "Le 14 Juillet est la fête nationale française. Thanksgiving et le 4 Juillet sont des fêtes américaines, la Saint-Patrick est irlandaise.",
+    "reference": "Loi du 6 juillet 1880"
+  },
+  {
+    "id": "his-097",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Sous quel dirigeant le Code civil a-t-il été adopté en 1804 ?",
+    "choix": [
+      "Louis XIV",
+      "Napoléon Bonaparte",
+      "Jules Ferry",
+      "Charles de Gaulle"
+    ],
+    "bonne": 1,
+    "explication": "Le Code civil a été adopté en 1804 sous Napoléon Bonaparte. Il rassemble les règles sur la famille, le mariage et la propriété. On l'appelle aussi « Code Napoléon ».",
+    "reference": "Code civil, 21 mars 1804"
+  },
+  {
+    "id": "his-098",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "En quelle année l'école primaire est-elle devenue obligatoire et laïque ?",
+    "choix": [
+      "1789",
+      "1804",
+      "1958",
+      "1882"
+    ],
+    "bonne": 3,
+    "explication": "La loi Jules Ferry du 28 mars 1882 rend l'école primaire obligatoire et laïque. Elle était déjà gratuite depuis 1881.",
+    "reference": "Loi du 28 mars 1882"
+  },
+  {
+    "id": "his-099",
+    "theme": "histoire",
+    "notion": "periodes",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Quel homme politique est associé à l'abolition définitive de l'esclavage en 1848 ?",
+    "choix": [
+      "Jules Ferry",
+      "Jean Jaurès",
+      "Georges Clemenceau",
+      "Victor Schœlcher"
+    ],
+    "bonne": 3,
+    "explication": "Victor Schœlcher a préparé le décret du 27 avril 1848 qui abolit définitivement l'esclavage dans les colonies françaises. Il repose au Panthéon.",
+    "reference": "Décret du 27 avril 1848"
+  },
+  {
+    "id": "his-100",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Lequel de ces territoires est un département et région d'outre-mer (DROM) ?",
+    "choix": [
+      "La Polynésie française",
+      "La Nouvelle-Calédonie",
+      "La Guyane",
+      "Wallis-et-Futuna"
+    ],
+    "bonne": 2,
+    "explication": "Il y a 5 départements et régions d'outre-mer : la Guadeloupe, la Martinique, la Guyane, La Réunion et Mayotte. Les autres territoires ont un statut différent.",
+    "reference": "Constitution, art. 73"
+  },
+  {
+    "id": "his-101",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Combien y a-t-il de départements et régions d'outre-mer (DROM) ?",
+    "choix": [
+      "3",
+      "5",
+      "8",
+      "13"
+    ],
+    "bonne": 1,
+    "explication": "Les 5 DROM sont la Guadeloupe, la Martinique, la Guyane, La Réunion et Mayotte.",
+    "reference": "Constitution, art. 73"
+  },
+  {
+    "id": "his-102",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Quel est le plus long fleuve de France ?",
+    "choix": [
+      "La Seine",
+      "Le Rhône",
+      "La Garonne",
+      "La Loire"
+    ],
+    "bonne": 3,
+    "explication": "La Loire est le plus long fleuve de France : elle mesure environ 1 000 km et se jette dans l'océan Atlantique. Le Rhône est plus court et prend sa source en Suisse.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-103",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Quel est le plus haut sommet de France ?",
+    "choix": [
+      "Le puy de Dôme",
+      "Le mont Ventoux",
+      "Le mont Blanc",
+      "Le Canigou"
+    ],
+    "bonne": 2,
+    "explication": "Le mont Blanc, dans les Alpes, est le plus haut sommet de France et d'Europe de l'Ouest : il culmine à plus de 4 800 mètres.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-104",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Quel massif montagneux se trouve au centre de la France ?",
+    "choix": [
+      "Les Alpes",
+      "Les Pyrénées",
+      "Le Jura",
+      "Le Massif central"
+    ],
+    "bonne": 3,
+    "explication": "Le Massif central occupe le centre et le sud du pays. On y trouve d'anciens volcans, comme le puy de Dôme en Auvergne.",
+    "reference": "Référentiel, 4.2"
+  },
+  {
+    "id": "his-105",
+    "theme": "histoire",
+    "notion": "geographie",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Quelle part de la population française vit dans une aire urbaine (une ville et ses environs) ?",
+    "choix": [
+      "Environ 1 personne sur 10",
+      "Environ 3 personnes sur 10",
+      "Environ 9 personnes sur 10",
+      "Environ 5 personnes sur 10"
+    ],
+    "bonne": 2,
+    "explication": "Environ 9 personnes sur 10 vivent dans une aire urbaine, c'est-à-dire une ville et les communes autour.",
+    "reference": "Référentiel, 4.2 ; Insee"
+  },
+  {
+    "id": "his-106",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Lequel de ces plats est un plat traditionnel français ?",
+    "choix": [
+      "La paella",
+      "Le risotto",
+      "Le goulash",
+      "Le pot-au-feu"
+    ],
+    "bonne": 3,
+    "explication": "Le pot-au-feu est un plat traditionnel français à base de viande de bœuf et de légumes. La paella est espagnole, le risotto italien et le goulash hongrois.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-107",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Qu'est-ce que l'OIF ?",
+    "choix": [
+      "L'Office international des frontières",
+      "L'Organisation internationale de la Francophonie",
+      "L'Organisation des industries françaises",
+      "L'Observatoire international de la famille"
+    ],
+    "bonne": 1,
+    "explication": "L'Organisation internationale de la Francophonie (OIF) rassemble des États et gouvernements qui ont le français en partage. Elle défend la langue française et la coopération.",
+    "reference": "Référentiel, 4.3"
+  },
+  {
+    "id": "his-108",
+    "theme": "histoire",
+    "notion": "patrimoine",
+    "type": "connaissance",
+    "niveaux": [
+      "csp",
+      "cr"
+    ],
+    "officielle": false,
+    "enonce": "Dans quelle région se trouve le Mont-Saint-Michel ?",
+    "choix": [
+      "La Provence-Alpes-Côte d'Azur",
+      "La Normandie",
+      "Le Grand Est",
+      "L'Auvergne-Rhône-Alpes"
+    ],
+    "bonne": 1,
+    "explication": "Le Mont-Saint-Michel, avec son abbaye sur un rocher entouré par la mer, se trouve en Normandie, dans le département de la Manche. C'est l'un des sites les plus visités de France.",
+    "reference": "Référentiel, 4.3"
+  }
+]
