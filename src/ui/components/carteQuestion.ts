@@ -5,6 +5,11 @@ import type { QuestionPosee } from '../../core/types';
 
 const LETTRES = ['A', 'B', 'C', 'D'] as const;
 
+/** Typographie française : espace insécable avant « ? ! : ; » et à l'intérieur des guillemets. */
+export function typo(t: string): string {
+  return t.replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
+}
+
 export interface OptionsCarte {
   readonly qp: QuestionPosee;
   /** choix affiché sélectionné */
@@ -40,7 +45,7 @@ export function listeChoix(o: OptionsCarte): HTMLElement {
           onclick: o.onChoisir ? () => o.onChoisir?.(i) : null,
         },
         h('span', { class: 'lettre' }, LETTRES[i]),
-        h('span', null, qp.question.choix[iOrigine]),
+        h('span', null, typo(qp.question.choix[iOrigine] ?? '')),
         fin ?? h('span')));
     }));
 }
@@ -50,8 +55,8 @@ export function verdict(qp: QuestionPosee, juste: boolean | null): HTMLElement {
   const titre = juste === null ? 'Sans réponse' : juste ? 'Bonne réponse' : 'Ce n’est pas ça';
   return h('div', { class: `verdict ${juste ? 'ok' : 'ko'}`, role: 'status', 'aria-live': 'polite' },
     h('h3', null, svg(juste ? ICONES.coche : ICONES.croix), titre),
-    juste ? null : h('p', { style: 'font-weight:600;margin-bottom:6px' }, `Réponse : ${q.choix[q.bonne]}`),
-    h('p', null, q.explication),
+    juste ? null : h('p', { style: 'font-weight:600;margin-bottom:6px' }, typo(`Réponse : ${q.choix[q.bonne]}`)),
+    h('p', null, typo(q.explication)),
     q.reference ? h('p', { class: 'ref' }, `Référence : ${q.reference}`) : null);
 }
 

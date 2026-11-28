@@ -11,6 +11,7 @@ import { vraieBanque } from './aide';
 vi.mock('../src/assets/embleme.svg?raw', () => ({ default: '<svg viewBox="0 0 64 64"></svg>' }));
 
 const T = new Date('2026-11-28T10:00:00').getTime();
+const n = (t: string | null | undefined) => (t ?? '').replace(/\u00a0/g, ' ');
 const attendre = () => new Promise((r) => setTimeout(r, 0));
 
 function monter(niveau: 'csp' | 'cr' | null = 'csp') {
@@ -54,28 +55,28 @@ describe('interface', () => {
   it('série : répondre affiche la correction, enregistre la carte et avance', async () => {
     const { app, etat } = monter();
     await allerA('#/serie?mode=theme&theme=institutions&graine=12');
-    const enonce = app.querySelector('#enonce')!.textContent!;
+    const enonce = n(app.querySelector('#enonce')!.textContent);
     const q = etat.banque.toutes.find((x) => x.enonce === enonce)!;
     const boutons = [...app.querySelectorAll<HTMLButtonElement>('.choix button')];
-    const bon = boutons.find((b) => b.textContent!.includes(q.choix[q.bonne]))!;
+    const bon = boutons.find((b) => n(b.textContent).includes(q.choix[q.bonne]))!;
     bon.click();
     expect(app.querySelector('.verdict.ok')).not.toBeNull();
     expect(etat.sauvegarde.cartes[q.id]?.derniereJuste).toBe(true);
     (app.querySelector('#suivant') as HTMLButtonElement).click();
     expect(app.querySelector('.verdict')).toBeNull();
-    expect(app.querySelector('#enonce')!.textContent).not.toBe(enonce);
+    expect(n(app.querySelector('#enonce')!.textContent)).not.toBe(enonce);
   });
 
   it('série : une mauvaise réponse montre la bonne réponse et l’explication', async () => {
     const { app, etat } = monter();
     await allerA('#/serie?mode=situations&graine=3');
-    const enonce = app.querySelector('#enonce')!.textContent!;
+    const enonce = n(app.querySelector('#enonce')!.textContent);
     const q = etat.banque.toutes.find((x) => x.enonce === enonce)!;
-    const mauvais = [...app.querySelectorAll<HTMLButtonElement>('.choix button')].find((b) => !b.textContent!.includes(q.choix[q.bonne]))!;
+    const mauvais = [...app.querySelectorAll<HTMLButtonElement>('.choix button')].find((b) => !n(b.textContent).includes(q.choix[q.bonne]))!;
     mauvais.click();
     const v = app.querySelector('.verdict.ko')!;
-    expect(v.textContent).toContain(q.choix[q.bonne]);
-    expect(v.textContent).toContain(q.explication);
+    expect(n(v.textContent)).toContain(q.choix[q.bonne]);
+    expect(n(v.textContent)).toContain(q.explication);
   });
 
   it('examen : démarre, persiste les réponses, et peut être repris', async () => {
@@ -130,5 +131,13 @@ describe('utilitaires d’interface', () => {
     expect(serieJours(['2026-11-26', '2026-11-27', '2026-11-28'], T)).toBe(3);
     expect(serieJours(['2026-11-26', '2026-11-27'], T)).toBe(2);
     expect(serieJours(['2026-11-25'], T)).toBe(0);
+  });
+});
+
+describe('typographie', () => {
+  it('insère une espace insécable avant la ponctuation haute', async () => {
+    const { typo } = await import('../src/ui/components/carteQuestion');
+    expect(typo('Qui est Marianne ?')).toBe('Qui est Marianne ?');
+    expect(typo('« Liberté »')).toBe('« Liberté »');
   });
 });

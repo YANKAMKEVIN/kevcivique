@@ -1,6 +1,6 @@
 import { h, jauge, svg } from '../dom';
 import { EMBLEME, ICONES } from '../icones';
-import { enteteQuestion, listeChoix, verdict } from '../components/carteQuestion';
+import { enteteQuestion, listeChoix, typo, verdict } from '../components/carteQuestion';
 import { aller, type Route } from '../routeur';
 import { sonVictoire } from '../sons';
 import type { Etat } from '../etat';
@@ -50,7 +50,7 @@ export function ecranResultat(etat: Etat, route: Route): HTMLElement {
           h('summary', { style: 'cursor:pointer;list-style:none' },
             h('span', { class: 'rangee', style: 'flex-wrap:nowrap;align-items:flex-start' },
               h('span', { class: `pastille ${juste ? 'verte' : 'rouge'}` }, String(k + 1)),
-              h('b', null, qp.question.enonce))),
+              h('b', null, typo(qp.question.enonce)))),
           h('div', { class: 'pile', style: 'margin-top:12px' }, enteteQuestion(qp), listeChoix({ qp, choisi: rep, corrige: true }), verdict(qp, rep === null ? null : juste)));
       }))
     : null;

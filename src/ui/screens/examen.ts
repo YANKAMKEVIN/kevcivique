@@ -1,6 +1,6 @@
 import { confirmer, h, svg, vider } from '../dom';
 import { ICONES } from '../icones';
-import { enteteQuestion, listeChoix, toucheVersChoix } from '../components/carteQuestion';
+import { enteteQuestion, listeChoix, toucheVersChoix, typo } from '../components/carteQuestion';
 import { aller } from '../routeur';
 import type { Etat } from '../etat';
 import { reposer } from '../../core/banque';
@@ -148,7 +148,7 @@ function passation(etat: Etat, plan: PlanExamen, depart: ExamenEnCours): HTMLEle
         chrono),
       h('article', { class: 'pile', style: 'gap:16px' },
         enteteQuestion(qp),
-        h('h2', { class: 'enonce', id: 'enonce' }, qp.question.enonce),
+        h('h2', { class: 'enonce', id: 'enonce' }, typo(qp.question.enonce)),
         listeChoix({ qp, choisi: reponses[index] ?? null, corrige: false, onChoisir: choisir })),
       h('div', { class: 'rangee', style: 'justify-content:space-between' },
         h('button', { class: 'btn btn-fantome', disabled: index === 0 ? true : null, onclick: () => aller_(index - 1) }, svg(ICONES.retour), 'Précédente'),

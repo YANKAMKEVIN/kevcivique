@@ -43,9 +43,10 @@ try {
   await capture('03-serie-question');
   for (let i = 0; i < 10; i++) {
     const bonne = await page.evaluate(() => {
-      const enonce = document.querySelector('#enonce').textContent;
+      const n = (t) => t.replace(/\u00a0/g, ' ');
+      const enonce = n(document.querySelector('#enonce').textContent);
       const q = window.__laurier.banque.toutes.find((x) => x.enonce === enonce);
-      const textes = [...document.querySelectorAll('.choix button span:nth-child(2)')].map((s) => s.textContent);
+      const textes = [...document.querySelectorAll('.choix button span:nth-child(2)')].map((s) => n(s.textContent));
       return textes.indexOf(q.choix[q.bonne]);
     });
     verifier(bonne >= 0, `série : bonne réponse localisée (question ${i + 1})`);

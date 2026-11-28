@@ -1,6 +1,6 @@
 import { h, jauge, svg, vider } from '../dom';
 import { ICONES } from '../icones';
-import { enteteQuestion, listeChoix, toucheVersChoix, verdict } from '../components/carteQuestion';
+import { enteteQuestion, listeChoix, toucheVersChoix, typo, verdict } from '../components/carteQuestion';
 import { aller, type Route } from '../routeur';
 import { sonFaux, sonJuste, sonVictoire } from '../sons';
 import type { Etat } from '../etat';
@@ -85,7 +85,7 @@ export function ecranSerie(etat: Etat, route: Route): HTMLElement {
       barreHaut(titreMode(mode), index + 1, questions.length, (index + (corrige ? 1 : 0)) / questions.length),
       h('article', { class: 'pile', style: 'gap:16px', 'aria-labelledby': 'enonce' },
         enteteQuestion(qp),
-        h('h2', { class: 'enonce', id: 'enonce' }, qp.question.enonce),
+        h('h2', { class: 'enonce', id: 'enonce' }, typo(qp.question.enonce)),
         listeChoix({ qp, choisi, corrige, onChoisir: corrige ? undefined : repondre }),
         corrige ? verdict(qp, choisi === qp.bonneAffichee) : null),
       corrige ? h('div', { class: 'collant-bas' },
