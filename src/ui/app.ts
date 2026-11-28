@@ -36,7 +36,8 @@ const ONGLETS: { chemin: string; libelle: string; icone: string; actifs: string[
 export function appliquerReglages(etat: Etat): void {
   const r = etat.sauvegarde.reglages;
   const racine = document.documentElement;
-  if (r.theme === 'auto') racine.removeAttribute('data-theme');
+  // En mode auto, on laisse un éventuel thème imposé par l'hôte (data-theme="dark" | "light").
+  if (r.theme === 'auto') { if (racine.dataset.theme === 'clair' || racine.dataset.theme === 'sombre') racine.removeAttribute('data-theme'); }
   else racine.dataset.theme = r.theme;
   racine.dataset.texte = r.texte;
   racine.dataset.animations = r.animations ? 'oui' : 'non';

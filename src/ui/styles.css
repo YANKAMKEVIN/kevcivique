@@ -27,9 +27,9 @@
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme='clair']) { --papier: #0f1623; --papier-2: #141d2d; --carte: #182235; --encre: #efe9dc; --encre-2: #b9c0cc; --encre-3: #8a93a3; --trait: #263248; --laurier: #5fb08a; --laurier-fonce: #7cc6a2; --laurier-clair: #1b3329; --or: #d9ab4f; --or-clair: #3a2f17; --corail: #e57a6c; --corail-clair: #3d2220; --bleu: #8aa6e0; --bleu-clair: #1c2843; --ombre: 0 1px 0 rgba(0,0,0,.2), 0 10px 30px -14px rgba(0,0,0,.6); --ombre-forte: 0 18px 40px -16px rgba(0,0,0,.7); color-scheme: dark; }
+  :root:not([data-theme='clair']):not([data-theme='light']) { --papier: #0f1623; --papier-2: #141d2d; --carte: #182235; --encre: #efe9dc; --encre-2: #b9c0cc; --encre-3: #8a93a3; --trait: #263248; --laurier: #5fb08a; --laurier-fonce: #7cc6a2; --laurier-clair: #1b3329; --or: #d9ab4f; --or-clair: #3a2f17; --corail: #e57a6c; --corail-clair: #3d2220; --bleu: #8aa6e0; --bleu-clair: #1c2843; --ombre: 0 1px 0 rgba(0,0,0,.2), 0 10px 30px -14px rgba(0,0,0,.6); --ombre-forte: 0 18px 40px -16px rgba(0,0,0,.7); color-scheme: dark; }
 }
-:root[data-theme='sombre'] { --papier: #0f1623; --papier-2: #141d2d; --carte: #182235; --encre: #efe9dc; --encre-2: #b9c0cc; --encre-3: #8a93a3; --trait: #263248; --laurier: #5fb08a; --laurier-fonce: #7cc6a2; --laurier-clair: #1b3329; --or: #d9ab4f; --or-clair: #3a2f17; --corail: #e57a6c; --corail-clair: #3d2220; --bleu: #8aa6e0; --bleu-clair: #1c2843; --ombre: 0 1px 0 rgba(0,0,0,.2), 0 10px 30px -14px rgba(0,0,0,.6); --ombre-forte: 0 18px 40px -16px rgba(0,0,0,.7); color-scheme: dark; }
+:root[data-theme='sombre'], :root[data-theme='dark'] { --papier: #0f1623; --papier-2: #141d2d; --carte: #182235; --encre: #efe9dc; --encre-2: #b9c0cc; --encre-3: #8a93a3; --trait: #263248; --laurier: #5fb08a; --laurier-fonce: #7cc6a2; --laurier-clair: #1b3329; --or: #d9ab4f; --or-clair: #3a2f17; --corail: #e57a6c; --corail-clair: #3d2220; --bleu: #8aa6e0; --bleu-clair: #1c2843; --ombre: 0 1px 0 rgba(0,0,0,.2), 0 10px 30px -14px rgba(0,0,0,.6); --ombre-forte: 0 18px 40px -16px rgba(0,0,0,.7); color-scheme: dark; }
 :root[data-texte='grand'] { --taille: 18.5px; }
 
 * { box-sizing: border-box; }
