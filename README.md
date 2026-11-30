@@ -59,3 +59,11 @@ npm run e2e        # parcours complet dans Chromium, captures dans e2e/out
 ```
 
 La CI GitHub Actions bloque sur chaque étape et déploie sur GitHub Pages depuis `main`.
+
+## Vente (Premium à 19,99 €) et applis mobiles
+
+- Offre gratuite (20 questions par jour, 1 examen blanc, fiches) et Premium en achat unique. Tout reste gratuit tant que la vente n'est pas configurée : voir [docs/VENTE.md](docs/VENTE.md).
+- Page de vente (`index.html`), appli (`app/`), CGV, mentions légales et confidentialité générées depuis les variables du vendeur.
+- Serveur de licence Stripe sans base de données : `serveur/` (Cloudflare Worker).
+- Applis iOS et Android (Capacitor, achat intégré via RevenueCat) : `npm run natif`. Voir [docs/STORES.md](docs/STORES.md).
+- `npm run e2e:vente` joue tout le parcours d'achat dans un navigateur, avec un paiement simulé.

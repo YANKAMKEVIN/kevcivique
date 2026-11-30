@@ -3,19 +3,196 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Laurier · Prépa examen civique</title>
-    <meta name="description" content="Préparez l’examen civique (carte de séjour pluriannuelle, carte de résident) : toutes les questions officielles corrigées, mises en situation, examens blancs de 40 questions." />
-    <meta name="theme-color" content="#15243b" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0f1623" media="(prefers-color-scheme: dark)" />
-    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>Laurier · Préparer l’examen civique (carte de séjour, carte de résident)</title>
+    <meta name="description" content="Entraînez-vous à l’examen civique obligatoire depuis 2026 : toutes les questions officielles CSP et CR corrigées et expliquées, 120 mises en situation, examens blancs de 40 questions. Essai gratuit, sans inscription." />
+    <meta name="theme-color" content="#15243b" />
     <link rel="icon" href="./icone.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./icone-180.png" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-title" content="Laurier" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:title" content="Laurier · Réussir l’examen civique" />
+    <meta property="og:description" content="Questions officielles corrigées, mises en situation et examens blancs de 40 questions. Essai gratuit." />
+    <meta property="og:image" content="{{VITE_SITE}}/site/partage.png" />
+    <meta property="og:url" content="{{VITE_SITE}}/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="{{VITE_SITE}}/" />
+    <script>
+      // Un utilisateur déjà inscrit (ou un ancien lien #/…) va directement dans l'appli.
+      (function () {
+        try {
+          var aSauvegarde = /"niveau":"(csp|cr)"/.test(localStorage.getItem('laurier.sauvegarde') || '');
+          var appInstallee = window.matchMedia('(display-mode: standalone)').matches;
+          if (location.hash.indexOf('#/') === 0 || location.search.indexOf('session_id=') !== -1) {
+            location.replace('./app/' + location.search + location.hash);
+          } else if ((aSauvegarde || appInstallee) && location.search.indexOf('vitrine') === -1) {
+            location.replace('./app/#/accueil');
+          }
+        } catch (e) { /* stockage bloqué : on reste sur la page */ }
+      })();
+    </script>
+    <script type="module" src="./src/site/site.ts"></script>
   </head>
-  <body>
-    <div id="app" aria-live="polite"></div>
-    <noscript>Laurier a besoin de JavaScript pour fonctionner.</noscript>
-    <script type="module" src="./src/main.ts"></script>
+  <body class="site">
+    <a class="sr-focus" href="#contenu">Aller au contenu</a>
+    <header class="barre">
+      <div class="conteneur barre-int">
+        <a class="logo" href="./" aria-label="Laurier, accueil"><img src="./icone.svg" alt="" width="34" height="34" />Laurier</a>
+        <nav aria-label="Sections">
+          <a href="#examen">L’examen</a>
+          <a href="#fonctions">Fonctions</a>
+          <a href="#tarif">Tarif</a>
+          <a href="#faq">Questions</a>
+        </nav>
+        <a class="bouton petit-bouton" href="./app/">Essayer</a>
+      </div>
+    </header>
+
+    <main id="contenu">
+      <section class="heros">
+        <div class="conteneur heros-grille">
+          <div class="heros-texte">
+            <p class="etiquette">Examen civique 2026 · CSP et carte de résident</p>
+            <h1>L’examen civique, préparé <em>sérieusement</em>.</h1>
+            <p class="chapeau">Depuis le 1<sup>er</sup> janvier 2026, il faut réussir l’examen civique pour obtenir une carte de séjour pluriannuelle ou une carte de résident. Laurier vous entraîne sur toutes les questions officielles, avec des corrections expliquées en français simple.</p>
+            <div class="actions">
+              <a class="bouton bouton-or" href="./app/" id="cta-heros">Commencer gratuitement</a>
+              <a class="bouton bouton-clair" href="#tarif">Voir le tarif</a>
+            </div>
+            <ul class="confiance">
+              <li>Sans inscription</li>
+              <li>Fonctionne hors ligne</li>
+              <li>Vos données restent sur votre téléphone</li>
+            </ul>
+          </div>
+          <div class="heros-visuel" aria-hidden="true">
+            <div class="telephone incline-g"><img src="./site/ecran-question.webp" alt="" width="390" height="844" loading="eager" /></div>
+            <div class="telephone"><img src="./site/ecran-accueil.webp" alt="" width="390" height="844" loading="eager" /></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="examen" class="bande">
+        <div class="conteneur">
+          <h2>L’examen en quatre chiffres</h2>
+          <p class="intro">Le format est fixé par l’arrêté du 10 octobre 2025. Laurier le reproduit à l’identique.</p>
+          <div class="chiffres">
+            <div><b>40</b><span>questions à choix multiple</span></div>
+            <div><b>45</b><span>minutes maximum</span></div>
+            <div><b>32</b><span>bonnes réponses pour réussir (80 %)</span></div>
+            <div><b>12</b><span>mises en situation de la vie quotidienne</span></div>
+          </div>
+          <p class="note">Les questions de connaissance sont publiées par le ministère de l’Intérieur. Les mises en situation ne le sont pas : Laurier en propose 120, rédigées à partir du programme officiel.</p>
+        </div>
+      </section>
+
+      <section id="fonctions">
+        <div class="conteneur">
+          <h2>Tout ce qu’il faut, rien de superflu</h2>
+          <div class="cartes">
+            <article><span class="pastille-num">1</span><h3>Toutes les questions officielles</h3><p>Les 366 énoncés publiés pour la carte de séjour pluriannuelle et la carte de résident, chacun avec quatre propositions et une explication.</p></article>
+            <article><span class="pastille-num">2</span><h3>120 mises en situation</h3><p>Travail, école, mairie, hôpital, voisinage : des scènes concrètes pour savoir réagir comme la loi le prévoit.</p></article>
+            <article><span class="pastille-num">3</span><h3>Examens blancs au vrai format</h3><p>40 questions réparties par thème comme le jour J, chronomètre de 45 minutes, correction détaillée à la fin.</p></article>
+            <article><span class="pastille-num">4</span><h3>Révisions intelligentes</h3><p>Les questions ratées reviennent au bon moment, celles que vous maîtrisez s’effacent. Vous travaillez ce qui compte.</p></article>
+            <article><span class="pastille-num">5</span><h3>Votre niveau, estimé</h3><p>Laurier calcule votre score probable et vos chances d’atteindre 32/40, thème par thème.</p></article>
+            <article><span class="pastille-num">6</span><h3>Pensé pour tous</h3><p>Phrases courtes, grand texte en option, mode sombre. Utilisable dans le métro, même sans réseau.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="bande galerie-bande" aria-label="Aperçu de l’application">
+        <div class="conteneur">
+          <h2>Un coup d’œil</h2>
+          <div class="galerie">
+            <figure><div class="telephone"><img src="./site/ecran-serie.webp" alt="Question d’entraînement corrigée, avec l’explication" width="390" height="844" loading="lazy" /></div><figcaption>Correction immédiate et expliquée</figcaption></figure>
+            <figure><div class="telephone"><img src="./site/ecran-resultat.webp" alt="Résultat d’un examen blanc : 35 sur 40, réussi" width="390" height="844" loading="lazy" /></div><figcaption>Résultat détaillé par thème</figcaption></figure>
+            <figure><div class="telephone"><img src="./site/ecran-entrainer.webp" alt="Choix de l’entraînement par thème et par notion" width="390" height="844" loading="lazy" /></div><figcaption>Entraînement par thème</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="tarif">
+        <div class="conteneur">
+          <h2>Un tarif simple</h2>
+          <!--si-vente-->
+          <p class="intro">Essayez sans payer. Passez à Premium quand vous êtes convaincu.</p>
+          <div class="offres">
+            <div class="offre">
+              <h3>Gratuit</h3>
+              <p class="prix">0 €</p>
+              <ul>
+                <li>20 questions d’entraînement par jour</li>
+                <li>1 examen blanc complet</li>
+                <li>Toutes les fiches « L’essentiel »</li>
+              </ul>
+              <a class="bouton bouton-clair" href="./app/">Commencer</a>
+            </div>
+            <div class="offre offre-phare">
+              <p class="ruban">Paiement unique</p>
+              <h3>Premium</h3>
+              <p class="prix">{{VITE_PRIX}}</p>
+              <ul>
+                <li>Entraînement illimité</li>
+                <li>Examens blancs illimités</li>
+                <li>Toutes les mises en situation</li>
+                <li>Mises à jour des questions incluses</li>
+              </ul>
+              <a class="bouton bouton-or" href="./app/#/premium" id="cta-premium">Débloquer Premium</a>
+              <p class="petit">Sans abonnement. Paiement sécurisé par Stripe. Pour comparer : repasser l’examen coûte de 60 à 80 € selon les centres.</p>
+            </div>
+          </div>
+          <!--/si-vente-->
+          <!--sinon-vente-->
+          <div class="offres une">
+            <div class="offre offre-phare">
+              <p class="ruban">Lancement</p>
+              <h3>Gratuit pendant le lancement</h3>
+              <p class="prix">0 €</p>
+              <ul>
+                <li>Entraînement et examens blancs illimités</li>
+                <li>Toutes les mises en situation</li>
+                <li>Toutes les fiches « L’essentiel »</li>
+              </ul>
+              <a class="bouton bouton-or" href="./app/">Commencer</a>
+            </div>
+          </div>
+          <!--/sinon-vente-->
+        </div>
+      </section>
+
+      <section id="faq" class="bande">
+        <div class="conteneur etroit">
+          <h2>Questions fréquentes</h2>
+          <details><summary>Laurier est-il une application officielle ?</summary><p>Non. Laurier est une application indépendante, qui n’est ni éditée ni validée par le ministère de l’Intérieur. Les énoncés des questions de connaissance viennent des listes officielles publiées sur formation-civique.interieur.gouv.fr ; les propositions, les réponses et les explications sont rédigées et relues par Laurier. Les fiches et les listes officielles sont consultables gratuitement sur le site du ministère : Laurier y ajoute l’entraînement, les corrections et les examens blancs.</p></details>
+          <details><summary>Pour quel titre de séjour ?</summary><p>Laurier couvre les deux listes officielles publiées : la carte de séjour pluriannuelle (CSP) et la carte de résident (CR). Vous choisissez votre titre au premier lancement, et vous pouvez en changer à tout moment.</p></details>
+          <details><summary>Et pour la naturalisation ?</summary><p>L’examen civique concerne aussi la naturalisation, avec le même format. La liste de questions propre à la naturalisation n’est pas encore intégrée : elle arrivera dans une mise à jour.</p></details>
+          <details><summary>Je ne parle pas encore très bien français. Est-ce adapté ?</summary><p>Oui. Les explications sont écrites avec des phrases courtes et des mots courants. Vous pouvez agrandir le texte dans le profil.</p></details>
+          <details><summary>Où sont mes données ?</summary><p>Uniquement sur votre téléphone. Pas de compte, pas de publicité, pas de suivi. Vous pouvez exporter votre progression pour changer d’appareil.</p></details>
+          <!--si-vente-->
+          <details><summary>Premium, c’est un abonnement ?</summary><p>Non : vous payez une seule fois {{VITE_PRIX}}, sans renouvellement. Après le paiement, vous recevez un code qui permet aussi d’activer Premium sur un autre téléphone.</p></details>
+          <!--/si-vente-->
+          <details><summary>Comment s’inscrire à l’examen officiel ?</summary><p>L’examen se passe dans un centre agréé. Les informations à jour (centres, inscription, documents) sont sur le site du ministère : formation-civique.interieur.gouv.fr.</p></details>
+        </div>
+      </section>
+
+      <section class="final">
+        <div class="conteneur">
+          <h2>Commencez votre préparation aujourd’hui.</h2>
+          <p>Dix questions suffisent pour savoir où vous en êtes.</p>
+          <a class="bouton bouton-or" href="./app/">Faire mon premier test</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pied">
+      <div class="conteneur pied-int">
+        <p><b>Laurier</b> · application indépendante, non affiliée au ministère de l’Intérieur.</p>
+        <nav aria-label="Informations légales">
+          <a href="./mentions-legales.html">Mentions légales</a>
+          <!--si-vente--><a href="./cgv.html">Conditions générales de vente</a><!--/si-vente-->
+          <a href="./confidentialite.html">Confidentialité</a>
+        </nav>
+      </div>
+    </footer>
   </body>
 </html>

@@ -1,0 +1,11 @@
+# Serveur de licence Laurier — Cloudflare Workers (offre gratuite : 100 000 requêtes/jour).
+# Déploiement : voir docs/VENTE.md. Les secrets se posent avec `npx wrangler secret put NOM`.
+name = "laurier-licence"
+main = "src/licence-serveur.ts"
+compatibility_date = "2026-11-01"
+
+[vars]
+ORIGINES = "https://yankamkevin.github.io,http://localhost:5173,http://localhost:4173"
+
+# Secrets (à définir, jamais dans ce fichier) :
+#   STRIPE_SECRET_KEY, STRIPE_PRICE_ID, LICENCE_CLE_PRIVEE

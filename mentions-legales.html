@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Mentions légales · Laurier</title>
+    <meta name="description" content="Mentions légales du site et de l’application Laurier." />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="./icone.svg" type="image/svg+xml" />
+    <script type="module" src="./src/site/site.ts"></script>
+  </head>
+  <body class="site legal">
+    <header class="barre">
+      <div class="conteneur barre-int">
+        <a class="logo" href="./?vitrine" aria-label="Laurier, accueil"><img src="./icone.svg" alt="" width="34" height="34" />Laurier</a>
+        <a class="bouton petit-bouton" href="./app/">Ouvrir l’appli</a>
+      </div>
+    </header>
+    <main>
+      <div class="conteneur etroit">
+        <h1>Mentions légales</h1>
+        <p class="maj">Dernière mise à jour : 30 novembre 2026</p>
+        <h2>Éditeur</h2>
+        <p><!--si-vente-->{{VITE_EDITEUR_NOM}}, {{VITE_EDITEUR_STATUT}}, SIRET {{VITE_EDITEUR_SIRET}}, {{VITE_EDITEUR_ADRESSE}}. Contact : {{VITE_CONTACT}}.<!--/si-vente--><!--sinon-vente-->Laurier est un projet indépendant et non commercial pendant sa phase de lancement gratuite. L’identité complète de l’éditeur sera publiée ici avant l’ouverture de toute offre payante.<!--/sinon-vente--></p>
+        <!--si-vente--><p>Directeur de la publication : {{VITE_EDITEUR_NOM}}.</p><!--/si-vente-->
+        <h2>Hébergement</h2>
+        <p>Site et application web : GitHub Pages, GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+        <!--si-vente--><p>Serveur de licence : Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis.</p><!--/si-vente-->
+        <h2>Indépendance</h2>
+        <p>Laurier n’est ni édité, ni validé, ni financé par le ministère de l’Intérieur ou un organisme public. Les énoncés des questions de connaissance reprennent les listes officielles publiées sur formation-civique.interieur.gouv.fr. Les propositions de réponse, les corrections, les explications, les mises en situation et les fiches sont rédigées par Laurier.</p>
+        <h2>Propriété intellectuelle</h2>
+        <p>Les textes rédigés par Laurier, le logo, les illustrations et le code de l’application sont protégés. Toute reproduction sans autorisation est interdite. Les textes officiels (Constitution, lois, arrêté du 10 octobre 2025, listes publiées par le ministère) restent librement réutilisables.</p>
+        <h2>Contenu et exactitude</h2>
+        <p>Les réponses sont vérifiées à partir de sources officielles, mais la loi évolue. Si vous repérez une erreur, signalez-la<!--si-vente--> à {{VITE_CONTACT}}<!--/si-vente-->. Laurier aide à se préparer et ne garantit pas la réussite à l’examen.</p>
+      </div>
+    </main>
+    <footer class="pied">
+      <div class="conteneur pied-int">
+        <p><b>Laurier</b> · application indépendante, non affiliée au ministère de l’Intérieur.</p>
+        <nav aria-label="Informations légales">
+          <a href="./mentions-legales.html">Mentions légales</a>
+          <!--si-vente--><a href="./cgv.html">Conditions générales de vente</a><!--/si-vente-->
+          <a href="./confidentialite.html">Confidentialité</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

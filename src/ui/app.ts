@@ -10,6 +10,8 @@ import { ecranFiches } from './screens/fiches';
 import { ecranProfil } from './screens/profil';
 import { ecranResultat } from './screens/resultat';
 import { ecranSerie } from './screens/serie';
+import { ecranPremium } from './screens/premium';
+import { ecranMerci } from './screens/merci';
 
 type Ecran = (etat: Etat, route: Route) => HTMLElement;
 
@@ -22,7 +24,19 @@ const ECRANS: Record<string, Ecran> = {
   resultat: ecranResultat,
   fiches: ecranFiches,
   profil: ecranProfil,
+  premium: ecranPremium,
+  merci: ecranMerci,
+  activer: ecranMerci,
 };
+
+/**
+ * Stripe renvoie vers l'appli avec ?session_id=… dans l'adresse (pas dans le fragment, plus robuste).
+ * On le convertit en route #/merci et on nettoie l'adresse pour qu'un rechargement ne relance rien.
+ */
+export function routeRetourPaiement(loc: Pick<Location, 'search' | 'pathname' | 'hash'>): string | null {
+  const session = new URLSearchParams(loc.search).get('session_id');
+  return session ? `${loc.pathname}#/merci?session_id=${encodeURIComponent(session)}` : null;
+}
 
 const ONGLETS: { chemin: string; libelle: string; icone: string; actifs: string[] }[] = [
   { chemin: 'accueil', libelle: 'Accueil', icone: ICONES.accueil, actifs: ['accueil'] },
@@ -44,16 +58,19 @@ export function appliquerReglages(etat: Etat): void {
 }
 
 export function demarrerApp(etat: Etat, conteneur: HTMLElement): void {
+  const retour = routeRetourPaiement(location);
+  if (retour) history.replaceState(null, '', retour);
   const nav = h('nav', { class: 'nav', 'aria-label': 'Navigation principale' },
     h('ul', null, ONGLETS.map((o) => h('li', null, h('a', { href: `#/${o.chemin}`, 'data-onglet': o.chemin }, svg(o.icone), o.libelle)))));
   document.body.appendChild(nav);
 
   function rendre(): void {
     const route = lireRoute();
-    if (!etat.sauvegarde.niveau && route.chemin !== 'bienvenue') return aller('bienvenue');
+    const sansProfil = ['bienvenue', 'merci', 'activer'];
+    if (!etat.sauvegarde.niveau && !sansProfil.includes(route.chemin)) return aller('bienvenue');
     const ecran = ECRANS[route.chemin] ?? ecranAccueil;
     const enExamen = route.chemin === 'examen' && etat.sauvegarde.enCours !== null;
-    document.body.classList.toggle('mode-examen', enExamen || route.chemin === 'serie' || route.chemin === 'bienvenue');
+    document.body.classList.toggle('mode-examen', enExamen || route.chemin === 'serie' || route.chemin === 'bienvenue' || route.chemin === 'merci' || route.chemin === 'activer');
     nav.querySelectorAll('a').forEach((a) => {
       const o = ONGLETS.find((x) => x.chemin === a.dataset.onglet);
       if (o?.actifs.includes(route.chemin)) a.setAttribute('aria-current', 'page');

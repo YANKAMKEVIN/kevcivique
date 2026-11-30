@@ -18,7 +18,7 @@ concurrency:
 jobs:
   verifier:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -32,25 +32,94 @@ jobs:
         run: npm run typecheck
       - name: Lint
         run: npm run lint
-      - name: Tests unitaires, données et interface
+      - name: Tests unitaires, données, vente, serveur de licence et interface
         run: npm test
-      - name: Build
+      - name: Build de test (vente désactivée)
         run: npm run build
       - name: Navigateur Chromium
         run: npx playwright install --with-deps chromium
-      - name: Parcours complet dans le navigateur (onboarding → série → examen 40 questions → hors ligne)
+      - name: Parcours complet (vitrine → onboarding → série → examen 40 questions → hors ligne)
         run: npm run e2e
+      - name: Parcours de vente (quota → Premium → paiement simulé → licence → falsification refusée)
+        run: npm run e2e:vente
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: captures-e2e
           path: e2e/out
+      # Build publié : la vente ne s'active que si les variables du dépôt sont renseignées (voir docs/VENTE.md).
+      # Le build échoue si la vente est activée sans les informations légales du vendeur.
+      - name: Build de production
+        run: npm run build
+        env:
+          VITE_LICENCE_CLE_PUBLIQUE: ${{ vars.VITE_LICENCE_CLE_PUBLIQUE }}
+          VITE_API_VENTE: ${{ vars.VITE_API_VENTE }}
+          VITE_PRIX: ${{ vars.VITE_PRIX }}
+          VITE_SITE: ${{ vars.VITE_SITE }}
+          VITE_CONTACT: ${{ vars.VITE_CONTACT }}
+          VITE_EDITEUR_NOM: ${{ vars.VITE_EDITEUR_NOM }}
+          VITE_EDITEUR_STATUT: ${{ vars.VITE_EDITEUR_STATUT }}
+          VITE_EDITEUR_SIRET: ${{ vars.VITE_EDITEUR_SIRET }}
+          VITE_EDITEUR_ADRESSE: ${{ vars.VITE_EDITEUR_ADRESSE }}
+          VITE_MENTION_TVA: ${{ vars.VITE_MENTION_TVA }}
+          VITE_MEDIATEUR: ${{ vars.VITE_MEDIATEUR }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
 
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: npm ci
+      - name: Build natif + synchronisation Capacitor
+        run: npx vite build --mode natif && npx cap sync android
+        env:
+          VITE_LICENCE_CLE_PUBLIQUE: ${{ vars.VITE_LICENCE_CLE_PUBLIQUE }}
+          VITE_REVENUECAT_ANDROID: ${{ vars.VITE_REVENUECAT_ANDROID }}
+          VITE_SITE: ${{ vars.VITE_SITE }}
+          VITE_CONTACT: ${{ vars.VITE_CONTACT }}
+          VITE_EDITEUR_NOM: ${{ vars.VITE_EDITEUR_NOM }}
+          VITE_EDITEUR_STATUT: ${{ vars.VITE_EDITEUR_STATUT }}
+          VITE_EDITEUR_SIRET: ${{ vars.VITE_EDITEUR_SIRET }}
+          VITE_EDITEUR_ADRESSE: ${{ vars.VITE_EDITEUR_ADRESSE }}
+          VITE_MENTION_TVA: ${{ vars.VITE_MENTION_TVA }}
+          VITE_MEDIATEUR: ${{ vars.VITE_MEDIATEUR }}
+          VITE_API_VENTE: ${{ vars.VITE_API_VENTE }}
+      - name: APK Android (debug, installable pour tester)
+        working-directory: android
+        run: ./gradlew assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: laurier-android-debug
+          path: android/app/build/outputs/apk/debug/*.apk
+
+  ios:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build natif + synchronisation Capacitor
+        run: npx vite build --mode natif && npx cap sync ios
+      - name: Compilation iOS (simulateur, sans signature)
+        run: xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
+
   deployer:
-    needs: verifier
+    needs: [verifier, android]
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     environment:

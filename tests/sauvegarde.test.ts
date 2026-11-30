@@ -28,7 +28,7 @@ describe('sauvegarde versionnée', () => {
   it('migre une sauvegarde v1 du prototype', () => {
     const v1 = JSON.stringify({ version: 1, niveau: 'csp', creeLe: 123, progression: { 'his-001': { boite: 3, vues: 4, justes: 3 } }, examens: [] });
     const s = decoder(v1, T)!;
-    expect(s.version).toBe(2);
+    expect(s.version).toBe(VERSION_SAUVEGARDE);
     expect(s.niveau).toBe('csp');
     expect(s.cartes['his-001']).toMatchObject({ boite: 3, vues: 4, justes: 3, derniereJuste: true });
     expect(s.reglages.theme).toBe('auto');
@@ -76,7 +76,7 @@ describe('sauvegarde versionnée', () => {
 
   it('stockage indisponible (navigation privée, quota) : l’app continue', () => {
     const casse: Stockage = { getItem: () => { throw new Error('refusé'); }, setItem: () => { throw new Error('plein'); }, removeItem: () => undefined };
-    expect(charger(casse, T).sauvegarde.version).toBe(2);
+    expect(charger(casse, T).sauvegarde.version).toBe(VERSION_SAUVEGARDE);
     expect(ecrire(casse, sauvegardeNeuve(T))).toBe(false);
   });
 

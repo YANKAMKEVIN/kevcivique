@@ -202,3 +202,25 @@ svg { flex: none; }
 .heros-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
 .heros-actions .btn { flex: 1 1 140px; padding: 0 16px; }
 @media (max-width: 380px) { .anneau { width: 108px; height: 108px; } }
+
+/* Offre Premium */
+.bandeau-premium { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; text-decoration: none; color: inherit; padding: 12px 14px; }
+.carte-prix { align-items: stretch; text-align: center; border: 1.5px solid color-mix(in srgb, var(--or) 55%, transparent); background: linear-gradient(180deg, var(--or-clair), var(--carte) 60%); }
+.prix-geant { font-family: var(--serif); font-size: 2.6rem; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+.consentement { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: start; text-align: left; background: var(--papier-2); border-radius: var(--rayon-s); padding: 12px; cursor: pointer; }
+.consentement input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--laurier); }
+.btn[disabled] { opacity: .45; cursor: not-allowed; filter: saturate(.6); }
+.btn[aria-busy='true'] { opacity: .7; pointer-events: none; }
+.comparatif { width: 100%; border-collapse: collapse; font-size: .95em; }
+.comparatif th, .comparatif td { padding: 10px 6px; border-bottom: 1px solid var(--trait); text-align: center; }
+.comparatif th[scope='row'] { text-align: left; font-weight: 500; }
+.comparatif thead th { font-family: var(--serif); font-weight: 650; }
+.comparatif td:last-child { color: var(--laurier-fonce); }
+details.carte summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+details.carte summary::after { content: '＋'; color: var(--encre-3); }
+details.carte[open] summary::after { content: '－'; }
+details.carte textarea { font: 500 .85rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; width: 100%; padding: 10px; border-radius: var(--rayon-s); border: 1px solid var(--trait); background: var(--papier); color: var(--encre); resize: vertical; }
+.code-licence { font: 500 .78rem/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; word-break: break-all; background: var(--papier-2); border: 1px dashed var(--trait); border-radius: var(--rayon-s); padding: 12px; text-align: left; user-select: all; width: 100%; }
+.chargement { width: 34px; height: 34px; border-radius: 50%; border: 3px solid var(--trait); border-top-color: var(--laurier); animation: tourne 0.9s linear infinite; }
+@keyframes tourne { to { transform: rotate(360deg); } }
+.offre-limite .glyphe, #deja-premium .glyphe, #ecran-merci .glyphe { width: 52px; height: 52px; }

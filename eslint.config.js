@@ -3,10 +3,10 @@ import globals from 'globals';
 import tseslint from 'typescript-eslint';
 
 export default tseslint.config(
-  { ignores: ['dist', 'node_modules', 'e2e/out'] },
+  { ignores: ['dist', 'dist-natif', 'dist-vente', 'node_modules', 'e2e/out', 'android', 'ios'] },
   js.configs.recommended,
   ...tseslint.configs.recommended,
-  { files: ['scripts/**/*.{js,mjs}', 'e2e/**/*.mjs'], languageOptions: { globals: { ...globals.node, ...globals.browser } } },
+  { files: ['scripts/**/*.{js,mjs,ts}', 'e2e/**/*.mjs'], languageOptions: { globals: { ...globals.node, ...globals.browser } } },
   { files: ['scripts/sw-modele.js'], languageOptions: { globals: { ...globals.serviceworker, __FICHIERS__: 'readonly' } } },
   {
     rules: {

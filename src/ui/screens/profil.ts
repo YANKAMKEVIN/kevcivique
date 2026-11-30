@@ -41,6 +41,9 @@ export function ecranProfil(etat: Etat): HTMLElement {
     h('section', { class: 'carte pile' },
       segment<Niveau>('Titre demandé', [['csp', NIVEAUX_LIBELLES.csp.long], ['cr', NIVEAUX_LIBELLES.cr.long]], etat.niveau, (v) => etat.modifier((x) => { x.niveau = v; })),
       h('label', { class: 'champ', for: 'profil-date' }, h('span', { class: 'petit', style: 'font-weight:600' }, 'Date de l’examen'), date)),
+    etat.venteActive ? h('a', { class: 'carte cliquable rangee', id: 'lien-premium', href: '#/premium', style: 'justify-content:space-between;text-decoration:none;color:inherit' },
+      h('span', { class: 'pile', style: 'gap:2px' }, h('b', null, 'Laurier Premium'), h('span', { class: 'petit' }, etat.premium ? 'Actif sur cet appareil' : 'Offre gratuite · passer en illimité')),
+      h('span', { class: `pastille ${etat.premium ? 'verte' : 'or'}` }, etat.premium ? 'Actif' : 'Découvrir')) : null,
     h('section', { class: 'carte pile' }, h('h2', null, 'Historique des examens blancs'),
       historique.length
         ? historique.map((e, k) => h('a', { href: `#/resultat/${indexReel(k)}?fete=non`, class: 'rangee', style: 'justify-content:space-between;text-decoration:none;color:inherit;padding:8px 0;border-bottom:1px solid var(--trait)' },

@@ -4,7 +4,9 @@ import { enteteQuestion, listeChoix, toucheVersChoix, typo, verdict } from '../c
 import { aller, type Route } from '../routeur';
 import { sonFaux, sonJuste, sonVictoire } from '../sons';
 import type { Etat } from '../etat';
-import { composerSerie, type ModeEntrainement } from '../../core/entrainement';
+import { composerSerie, TAILLE_SERIE, type ModeEntrainement } from '../../core/entrainement';
+import { QUOTA_QUESTIONS_JOUR, tailleSerieAutorisee } from '../../core/acces';
+import { carteLimite } from '../components/offre';
 import { creerRng, graineAleatoire } from '../../core/rng';
 import { theme, libelleNotion, THEMES } from '../../core/themes';
 import type { NotionId, QuestionPosee, ThemeId } from '../../core/types';
@@ -33,8 +35,13 @@ export function titreMode(m: ModeEntrainement): string {
 export function ecranSerie(etat: Etat, route: Route): HTMLElement {
   const mode = modeDepuisRoute(route);
   const graine = Number(route.params.get('graine')) || graineAleatoire();
-  const questions = composerSerie(etat.banque, etat.niveau, mode, etat.sauvegarde.cartes, etat.maintenant(), creerRng(graine));
   const racine = h('main', { class: 'ecran', id: 'ecran-serie' });
+  const taille = tailleSerieAutorisee(etat.acces(), TAILLE_SERIE);
+  if (taille === 0) {
+    racine.append(barreHaut(titreMode(mode), 0, 0, 0), carteLimite('questions'));
+    return racine;
+  }
+  const questions = composerSerie(etat.banque, etat.niveau, mode, etat.sauvegarde.cartes, etat.maintenant(), creerRng(graine), taille);
   const resultats: { qp: QuestionPosee; juste: boolean }[] = [];
   let index = 0;
   let choisi: number | null = null;
@@ -95,6 +102,7 @@ export function ecranSerie(etat: Etat, route: Route): HTMLElement {
   }
 
   function bilan(): void {
+    const acces = etat.acces();
     const justes = resultats.filter((r) => r.juste).length;
     const rates = resultats.filter((r) => !r.juste);
     if (justes === resultats.length) sonVictoire(sons());
@@ -110,6 +118,11 @@ export function ecranSerie(etat: Etat, route: Route): HTMLElement {
           h('b', null, r.qp.question.enonce),
           h('p', { style: 'color:var(--laurier-fonce);font-weight:600' }, `✓ ${r.qp.question.choix[r.qp.question.bonne]}`),
           h('p', { class: 'petit' }, r.qp.question.explication)))) : '',
+      acces.premium ? '' : h('p', { class: 'carte petit', id: 'reste-gratuit', style: 'text-align:center' },
+        acces.questionsRestantes > 0
+          ? `Offre gratuite : encore ${acces.questionsRestantes} question${acces.questionsRestantes > 1 ? 's' : ''} sur ${QUOTA_QUESTIONS_JOUR} aujourd’hui. `
+          : `Vous avez utilisé vos ${QUOTA_QUESTIONS_JOUR} questions gratuites du jour. `,
+        h('a', { href: '#/premium' }, 'Passer en illimité')),
       h('div', { class: 'pile' },
         h('button', { class: 'btn btn-primaire btn-large', id: 'encore', onclick: () => aller(`${route.segments.join('/')}?${nouveauxParams(route)}`) }, 'Nouvelle série'),
         h('button', { class: 'btn btn-secondaire btn-large', onclick: () => aller('accueil') }, 'Retour à l’accueil')));

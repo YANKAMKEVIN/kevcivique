@@ -10,6 +10,7 @@ import { repondre as repondreCarte } from '../../core/srs';
 import { NB_DETAILS_CONSERVES, type ExamenEnCours } from '../../core/sauvegarde';
 import { DUREE_EXAMEN_MS, NB_QUESTIONS_EXAMEN, NIVEAUX_LIBELLES, SEUIL_REUSSITE, THEMES } from '../../core/themes';
 import type { ReponseDonnee } from '../../core/types';
+import { carteLimite } from '../components/offre';
 
 export function formaterDuree(ms: number): string {
   const s = Math.max(0, Math.ceil(ms / 1000));
@@ -44,11 +45,14 @@ function introduction(etat: Etat): HTMLElement {
       h('span', { class: 'glyphe', style: 'width:40px;height:40px' }, svg(ICONES.coche)), h('div', null, h('b', null, t), h('p', { class: 'petit' }, d))))),
     h('div', { class: 'carte pile', style: 'gap:6px' }, h('b', null, 'Répartition des 40 questions'),
       THEMES.map((t) => h('div', { class: 'rangee', style: 'justify-content:space-between' }, h('span', { class: 'petit' }, t.libelle), h('b', null, String(t.notions.reduce((a, n) => a + n.nbExamen, 0)))))),
-    h('button', { class: 'btn btn-primaire btn-large', id: 'demarrer-examen', onclick: () => demarrer(etat) }, svg(ICONES.examen), 'Commencer l’examen'),
+    etat.acces().examensRestants > 0
+      ? h('button', { class: 'btn btn-primaire btn-large', id: 'demarrer-examen', onclick: () => demarrer(etat) }, svg(ICONES.examen), 'Commencer l’examen')
+      : carteLimite('examen'),
     h('p', { class: 'petit', style: 'text-align:center' }, 'Source : arrêté du 10 octobre 2025, article 3.'));
 }
 
 function demarrer(etat: Etat): void {
+  if (etat.acces().examensRestants <= 0) return aller('premium');
   const plan = construireExamen(etat.banque, etat.niveau, creerRng(graineAleatoire()));
   etat.modifier((s) => {
     s.enCours = {
