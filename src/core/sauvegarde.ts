@@ -6,7 +6,7 @@ import type { Niveau, ThemeId } from './types';
  * (MIGRATIONS) et un test. Les données invalides ne font jamais planter l'application :
  * on tente la copie de secours, puis on repart d'un état neuf en conservant la copie corrompue.
  */
-export const VERSION_SAUVEGARDE = 2;
+export const VERSION_SAUVEGARDE = 3;
 export const CLE = 'laurier.sauvegarde';
 export const CLE_SECOURS = 'laurier.sauvegarde.secours';
 export const CLE_CORROMPUE = 'laurier.sauvegarde.corrompue';
@@ -41,6 +41,13 @@ export interface Reglages {
   animations: boolean;
 }
 
+/** Accès Premium enregistré sur l'appareil. Le jeton (achat web ou code) est revérifié à chaque lancement. */
+export interface LicenceStockee {
+  readonly jeton: string | null;
+  readonly source: 'web' | 'code' | 'store';
+  readonly activeeLe: number;
+}
+
 export interface Sauvegarde {
   version: typeof VERSION_SAUVEGARDE;
   creeLe: number;
@@ -52,6 +59,9 @@ export interface Sauvegarde {
   /** jours (AAAA-MM-JJ) où l'utilisateur s'est entraîné, pour la série */
   joursActifs: string[];
   reglages: Reglages;
+  /** questions d'entraînement répondues aujourd'hui (offre gratuite) */
+  quota: { jour: string; questions: number };
+  licence: LicenceStockee | null;
 }
 
 export interface Stockage {
@@ -75,6 +85,8 @@ export function sauvegardeNeuve(maintenant: number): Sauvegarde {
     enCours: null,
     joursActifs: [],
     reglages: reglagesParDefaut(),
+    quota: { jour: '', questions: 0 },
+    licence: null,
   };
 }
 
@@ -101,7 +113,28 @@ function migrerV1(v1: Brut): Brut {
   };
 }
 
-const MIGRATIONS: Record<number, (b: Brut) => Brut> = { 1: migrerV1 };
+/** v2 → v3 : ajout de l'offre gratuite (quota du jour) et de la licence Premium. */
+function migrerV2(v2: Brut): Brut {
+  return { ...v2, version: 3, quota: { jour: '', questions: 0 }, licence: null };
+}
+
+const MIGRATIONS: Record<number, (b: Brut) => Brut> = { 1: migrerV1, 2: migrerV2 };
+
+function lireLicence(x: unknown): LicenceStockee | null {
+  if (typeof x !== 'object' || x === null) return null;
+  const o = x as Brut;
+  const source = o.source === 'web' || o.source === 'code' || o.source === 'store' ? o.source : null;
+  const jeton = typeof o.jeton === 'string' && o.jeton.length < 2000 ? o.jeton : null;
+  if (!source || (source !== 'store' && !jeton)) return null;
+  return { jeton, source, activeeLe: typeof o.activeeLe === 'number' ? o.activeeLe : 0 };
+}
+
+function lireQuota(x: unknown): { jour: string; questions: number } {
+  const o = (typeof x === 'object' && x !== null ? x : {}) as Brut;
+  const jour = typeof o.jour === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(o.jour) ? o.jour : '';
+  const questions = typeof o.questions === 'number' && Number.isFinite(o.questions) && o.questions >= 0 ? Math.floor(o.questions) : 0;
+  return jour ? { jour, questions } : { jour: '', questions: 0 };
+}
 
 function estCarte(c: unknown): c is EtatCarte {
   if (typeof c !== 'object' || c === null) return false;
@@ -137,6 +170,8 @@ function normaliser(b: Brut, maintenant: number): Sauvegarde {
       sons: typeof r.sons === 'boolean' ? r.sons : true,
       animations: typeof r.animations === 'boolean' ? r.animations : true,
     },
+    quota: lireQuota(b.quota),
+    licence: lireLicence(b.licence),
   };
 }
 

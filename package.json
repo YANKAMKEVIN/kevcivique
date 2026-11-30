@@ -13,9 +13,17 @@
     "test": "vitest run",
     "valider": "node scripts/valider-questions.mjs src/data/questions/*.json",
     "e2e": "node e2e/parcours.mjs",
-    "ci": "npm run valider && npm run typecheck && npm run lint && npm test && npm run build && npm run e2e"
+    "ci": "npm run valider && npm run typecheck && npm run lint && npm test && npm run build && npm run e2e && npm run e2e:vente",
+    "natif": "tsc --noEmit && vite build --mode natif && cap sync",
+    "natif:icones": "node scripts/generer-icones.mjs && capacitor-assets generate --android --ios --iconBackgroundColor '#2c6a4c' --iconBackgroundColorDark '#2c6a4c' --splashBackgroundColor '#f6f1e6' --splashBackgroundColorDark '#0f1623'",
+    "e2e:vente": "node e2e/vente.mjs",
+    "licence": "vite-node scripts/licence.ts"
   },
   "devDependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^8.6.3",
+    "@capacitor/ios": "^8.6.3",
     "@eslint/js": "^9.15.0",
     "@types/node": "^22.20.7",
     "eslint": "^9.15.0",
@@ -28,7 +36,10 @@
     "vitest": "^2.1.8"
   },
   "dependencies": {
+    "@capacitor/core": "^8.6.3",
     "@fontsource/fraunces": "^5.1.0",
-    "@fontsource/inter": "^5.1.0"
+    "@fontsource/inter": "^5.1.0",
+    "@noble/ed25519": "^3.2.0",
+    "@revenuecat/purchases-capacitor": "^15.0.0"
   }
 }

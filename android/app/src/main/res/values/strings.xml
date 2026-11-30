@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Laurier</string>
+    <string name="title_activity_main">Laurier</string>
+    <string name="package_name">com.yankamkevin.laurier</string>
+    <string name="custom_url_scheme">com.yankamkevin.laurier</string>
+</resources>

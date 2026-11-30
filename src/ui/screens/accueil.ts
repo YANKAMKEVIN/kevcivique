@@ -4,6 +4,7 @@ import { anneau } from '../components/anneau';
 import { aller } from '../routeur';
 import { serieJours, type Etat } from '../etat';
 import { maitriseParNotion, maitriseParTheme, nbDues, probabiliteReussite } from '../../core/progression';
+import { bandeauGratuit } from '../components/offre';
 import { NIVEAUX_LIBELLES, SEUIL_REUSSITE, THEMES, theme } from '../../core/themes';
 
 function joursAvant(dateIso: string | null, maintenant: number): number | null {
@@ -71,7 +72,7 @@ export function ecranAccueil(etat: Etat): HTMLElement {
           h('span', { class: 'petit' }, `${nb} questions à l’examen · ${m.vues}/${m.total} vues`)));
     }));
 
-  return h('main', { class: 'ecran', id: 'ecran-accueil' }, enteteMarque(etat), stats.childElementCount ? stats : null, heros, raccourcis, listeThemes);
+  return h('main', { class: 'ecran', id: 'ecran-accueil' }, enteteMarque(etat), stats.childElementCount ? stats : null, heros, bandeauGratuit(etat), raccourcis, listeThemes);
 }
 
 function tuile(icone: string, titre: string, texte: string, actif: boolean, action: () => void): HTMLElement {

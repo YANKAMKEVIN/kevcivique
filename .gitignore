@@ -3,3 +3,9 @@ dist
 e2e/out
 *.log
 .DS_Store
+dist-natif
+dist-vente
+.env.local
+.env.production.local
+.dev.vars
+serveur/.wrangler

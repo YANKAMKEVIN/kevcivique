@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Confidentialité · Laurier</title>
+    <meta name="description" content="Politique de confidentialité de Laurier : aucune donnée collectée par l’application." />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="./icone.svg" type="image/svg+xml" />
+    <script type="module" src="./src/site/site.ts"></script>
+  </head>
+  <body class="site legal">
+    <header class="barre">
+      <div class="conteneur barre-int">
+        <a class="logo" href="./?vitrine" aria-label="Laurier, accueil"><img src="./icone.svg" alt="" width="34" height="34" />Laurier</a>
+        <a class="bouton petit-bouton" href="./app/">Ouvrir l’appli</a>
+      </div>
+    </header>
+    <main>
+      <div class="conteneur etroit">
+        <h1>Confidentialité</h1>
+        <p class="maj">Dernière mise à jour : 30 novembre 2026</p>
+        <h2>En résumé</h2>
+        <p>Laurier ne vous demande pas de compte, n’affiche pas de publicité et n’utilise aucun outil de suivi ni cookie publicitaire. Votre progression est enregistrée uniquement sur votre appareil.</p>
+        <h2>Responsable du traitement</h2>
+        <p><!--si-vente-->{{VITE_EDITEUR_NOM}}, {{VITE_EDITEUR_STATUT}}, SIRET {{VITE_EDITEUR_SIRET}}, {{VITE_EDITEUR_ADRESSE}}. Contact : {{VITE_CONTACT}}.<!--/si-vente--><!--sinon-vente-->Laurier est un projet indépendant et non commercial pendant sa phase de lancement gratuite. L’identité complète de l’éditeur sera publiée ici avant l’ouverture de toute offre payante.<!--/sinon-vente--></p>
+        <h2>Données stockées sur votre appareil</h2>
+        <p>Votre titre de séjour visé, la date de votre examen, vos réponses, vos examens blancs, vos réglages et, si vous avez acheté Premium, votre code d’accès sont enregistrés dans le stockage local de votre navigateur ou de l’application. Ils ne nous sont pas transmis. Vous pouvez les exporter ou les effacer à tout moment depuis le profil.</p>
+        <!--si-vente-->
+        <h2>Achat de Premium</h2>
+        <p>Sur le site, le paiement est traité par Stripe Payments Europe, Ltd. (Irlande). Stripe nous communique les informations nécessaires à la vente et à la comptabilité (adresse e-mail, pays, montant, date). Elles sont conservées dix ans au titre des obligations comptables. Base légale : exécution du contrat et obligation légale.</p>
+        <p>Pour délivrer votre code, notre serveur de licence (Cloudflare) interroge Stripe avec l’identifiant de votre paiement. Il ne conserve aucune donnée.</p>
+        <p>Dans les applications mobiles, l’achat est traité par Apple ou Google. Le service RevenueCat (États-Unis) vérifie l’achat avec un identifiant anonyme, sans nom ni e-mail.</p>
+        <!--/si-vente-->
+        <h2>Hébergement</h2>
+        <p>Comme tout site, l’hébergeur (GitHub Pages) peut enregistrer techniquement votre adresse IP lors du chargement des pages, pour la sécurité du service.</p>
+        <h2>Vos droits</h2>
+        <p>Vous disposez d’un droit d’accès, de rectification, d’effacement et d’opposition<!--si-vente--> en écrivant à {{VITE_CONTACT}}<!--/si-vente-->. Vous pouvez aussi adresser une réclamation à la CNIL (cnil.fr).</p>
+      </div>
+    </main>
+    <footer class="pied">
+      <div class="conteneur pied-int">
+        <p><b>Laurier</b> · application indépendante, non affiliée au ministère de l’Intérieur.</p>
+        <nav aria-label="Informations légales">
+          <a href="./mentions-legales.html">Mentions légales</a>
+          <!--si-vente--><a href="./cgv.html">Conditions générales de vente</a><!--/si-vente-->
+          <a href="./confidentialite.html">Confidentialité</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

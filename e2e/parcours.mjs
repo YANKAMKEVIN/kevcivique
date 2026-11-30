@@ -6,7 +6,8 @@ import { spawn } from 'node:child_process';
 import { mkdirSync } from 'node:fs';
 
 const PORT = 4179;
-const URL_APP = `http://localhost:${PORT}/`;
+const URL_SITE = `http://localhost:${PORT}/`;
+const URL_APP = `${URL_SITE}app/`;
 const OUT = 'e2e/out';
 mkdirSync(OUT, { recursive: true });
 
@@ -27,20 +28,30 @@ try {
   page.on('console', (m) => { if (m.type() === 'error') erreurs.push(m.text()); });
   const capture = (nom, pleine = false) => page.screenshot({ path: `${OUT}/${nom}.png`, fullPage: pleine });
 
+  // 0. Page de vente : visiteur sans progression → la vitrine, puis l'appli
+  await page.goto(URL_SITE);
+  await page.waitForSelector('#cta-heros');
+  verifier((await page.textContent('#tarif')).includes('Gratuit pendant le lancement'), 'vitrine : vente désactivée → offre de lancement gratuite');
+  verifier(!(await page.content()).includes('{{VITE_'), 'vitrine : aucun champ de gabarit oublié');
+  await capture('00-vitrine');
+  await page.click('#cta-heros');
+
   // 1. Onboarding
-  await page.goto(URL_APP);
+  await page.waitForURL(/\/app\//);
   await page.waitForSelector('#ecran-bienvenue');
   await capture('01-bienvenue');
   await page.click('[data-niveau="csp"]');
   await page.click('text=Commencer');
   await page.waitForSelector('#ecran-accueil');
   verifier(await page.evaluate(() => window.__laurier.sauvegarde.niveau === 'csp'), 'le niveau CSP est enregistré');
+  verifier(await page.evaluate(() => !document.querySelector('#bandeau-premium')), 'vente désactivée : aucun bandeau Premium');
   await capture('02-accueil-vide');
 
   // 2. Série rapide de 10 questions
   await page.click('#cta-serie');
   await page.waitForSelector('#ecran-serie .choix button');
   await capture('03-serie-question');
+  await page.screenshot({ path: `${OUT}/site-question.png` });
   for (let i = 0; i < 10; i++) {
     const bonne = await page.evaluate(() => {
       const n = (t) => t.replace(/\u00a0/g, ' ');
@@ -52,7 +63,7 @@ try {
     verifier(bonne >= 0, `série : bonne réponse localisée (question ${i + 1})`);
     await page.click(`.choix button[data-choix="${i === 2 ? (bonne + 1) % 4 : bonne}"]`);
     await page.waitForSelector('.verdict');
-    if (i === 0) await capture('04-serie-juste');
+    if (i === 0) { await capture('04-serie-juste'); await page.screenshot({ path: `${OUT}/site-serie.png` }); }
     if (i === 2) await capture('05-serie-faux');
     await page.click('#suivant');
   }
@@ -98,6 +109,7 @@ try {
   verifier((await page.textContent('#resultat-examen')).includes('35'), 'résultat : 35/40');
   verifier((await page.textContent('#resultat-examen')).includes('réussi'), 'résultat : examen réussi (≥ 32)');
   await capture('09-resultat');
+  await page.screenshot({ path: `${OUT}/site-resultat.png` });
   await capture('10-resultat-complet', true);
   verifier(await page.evaluate(() => window.__laurier.sauvegarde.enCours === null && window.__laurier.sauvegarde.historique.length === 1), 'historique enregistré, examen en cours vidé');
 
@@ -105,9 +117,15 @@ try {
   await page.goto(`${URL_APP}#/accueil`);
   await page.waitForSelector('#ecran-accueil');
   await capture('11-accueil-progression', true);
+  await page.screenshot({ path: `${OUT}/site-accueil.png` });
+  await page.goto(URL_SITE);
+  await page.waitForURL(/\/app\/#\/accueil/);
+  verifier(true, 'vitrine : un utilisateur déjà inscrit est envoyé directement dans l’appli');
+  await page.waitForSelector('#ecran-accueil');
   await page.goto(`${URL_APP}#/entrainer`);
   await page.waitForSelector('#ecran-entrainer');
   await capture('12-entrainer', true);
+  await page.screenshot({ path: `${OUT}/site-entrainer.png` });
   await page.goto(`${URL_APP}#/fiches/principes`);
   await page.waitForSelector('#ecran-fiche');
   await capture('13-fiche', true);
@@ -138,6 +156,14 @@ try {
   await bureau.goto(URL_APP);
   await bureau.waitForSelector('#ecran-bienvenue');
   await bureau.screenshot({ path: `${OUT}/16-bureau-bienvenue.png` });
+  const vitrine = await navigateur.newPage({ viewport: { width: 1280, height: 860 } });
+  await vitrine.goto(`${URL_SITE}?vitrine`);
+  await vitrine.waitForSelector('#cta-heros');
+  await vitrine.screenshot({ path: `${OUT}/17-bureau-vitrine.png`, fullPage: true });
+  for (const page of ['mentions-legales.html', 'confidentialite.html']) {
+    await vitrine.goto(`${URL_SITE}${page}`);
+    verifier(!(await vitrine.content()).includes('{{VITE_') && (await vitrine.textContent('h1')).length > 3, `${page} : page légale rendue`);
+  }
 
   verifier(erreurs.length === 0, `aucune erreur console (${erreurs.join(' | ')})`);
 } finally {
